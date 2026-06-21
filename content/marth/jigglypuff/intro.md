@@ -1,0 +1,1 @@
+>"Jigglypuff is, in general, a character of extremes. She has the slowest dash speed (tied with Zelda), the fastest air speed, the second lightest weight (along with Mr. Game & Watch), and the slowest falling speed. All of these properties gives Jigglypuff among the most unusual, but versatile, approaches in the game. " - FDL
