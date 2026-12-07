@@ -1,6 +1,7 @@
 title: Ness
 banner: https://www.kotaku.com.au/wp-content/uploads/2017/03/15/e3jsmgwplwdjs7wqrmbu.jpg?quality=75
 avatar: https://media.cookbook.gg/melee/ness.png
+hidden: true
 guides:
   - slug: basic
     title: Basic

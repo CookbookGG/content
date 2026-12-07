@@ -1,5 +1,6 @@
 title: Marth
 avatar: https://media.cookbook.gg/melee/marth.png
+hidden: true
 guides:
   - slug: ganondorf
     title: Ganondorf
