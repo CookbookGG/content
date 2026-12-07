@@ -5,6 +5,7 @@
       "cookbooks/**/*.yaml",
       "!cookbooks/*/cookbook.yaml"
     ],
-    "https://raw.githubusercontent.com/CookbookGG/content-tools/v1/schemas/redirects.schema.json": "redirects.yaml"
+    "https://raw.githubusercontent.com/CookbookGG/content-tools/v1/schemas/redirects.schema.json": "redirects.yaml",
+    "https://raw.githubusercontent.com/CookbookGG/content-tools/v1/schemas/authors.schema.json": "authors.yaml"
   }
 }

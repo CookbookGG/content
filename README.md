@@ -13,6 +13,8 @@ cookbooks/<cookbook>/<folder>.yaml                      (optional, next to the f
 cookbooks/<cookbook>/<folder>/<page>.md                 (pages and folders nest to any depth, up to 6 levels)
 cookbooks/<cookbook>/<folder>/<subfolder>/<page>.md
 redirects.yaml
+authors.yaml                                             (post authors, see Posts)
+posts/<cookbook>/<yyyy-mm-dd>-<slug>.md                 (posts, see Posts)
 ```
 
 Nesting rules:
@@ -68,6 +70,54 @@ Unknown yaml fields are errors. A `.yaml` file needs a sibling `.md` page or a f
 - Prefer `media.cookbook.gg`. Discord CDN links expire.
 - A media failing to load shows a "Media unavailable" placeholder.
 - `gif:`, `vid:` and `tweet:` lines are rejected by the validator.
+
+## Posts
+
+Posts are short tagged notes (the clips feed of a cookbook). Guides use a sibling `.yaml` for metadata; posts use frontmatter inside the `.md` file.
+
+```
+posts/<cookbook>/<yyyy-mm-dd>-<slug>.md
+authors.yaml
+```
+
+File naming:
+- One file per post, in `posts/<cookbook>/`. The cookbook needs a `cookbooks/<cookbook>/cookbook.yaml`.
+- The name is the UTC day of the post, a hyphen and a slug (`^[a-z0-9]+(-[a-z0-9]+)*$`), for example `2023-07-23-1a9b375.md`. Imported posts use the last 7 hex characters of their legacy id as the slug.
+- The day in the file name must equal the day of `date`.
+
+Frontmatter (unknown fields are errors):
+- `date` (required): `YYYY-MM-DD` or `YYYY-MM-DDTHH:MM:SSZ`. It cannot be more than a day in the future.
+- `author` (required): a key of `authors.yaml`.
+- `tags`: up to 12 unique tags, default none.
+- `draft` (boolean): `true` hides the post from the built site.
+
+```md
+---
+date: 2023-07-23T14:30:12Z
+author: geoux
+tags: [neutral, falco]
+---
+"At this range Marth can dash forward nair ..." - Arc
+
+https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64bff36876487479d1a9b375.mp4
+```
+
+`authors.yaml` maps an author key (a slug) to a profile:
+- `name` (required, 1 to 40 characters)
+- `avatar` (optional https URL of a self-hosted image; initials are shown when missing)
+- `links` (optional): `twitch`, `twitter`, `youtube`, `website`, each an https URL
+- Privacy: never put a Discord id, an admin flag, a user id or a Discord CDN avatar URL here. Remove an author on request.
+
+Tags are lowercase slugs: letters and digits separated by single hyphens (`edge-guard`, not `Edge Guard`). They display as `#edge-guard` and each one gets its own listing page.
+
+Media lines follow the Media rules above: a URL on its own line, with a blank line around it. `gif:`, `vid:` and `tweet:` lines are rejected. A post body cannot be empty, and two posts of the same cookbook cannot have the same text.
+
+Order and pagination: posts are listed newest first by `date`, then by file name descending, 20 per page. The landing page of a cookbook with posts is its first page, `/<cookbook>/clips/<n>` the next ones. A cookbook without posts keeps redirecting to its first guide. The root name `clips` is reserved, so no root guide folder or page can be named `clips`.
+
+Add a post:
+1. Add the author to `authors.yaml` if they are new.
+2. Create `posts/<cookbook>/<yyyy-mm-dd>-<slug>.md` with the frontmatter above and the body.
+3. Run the validator (see Local development) before pushing.
 
 ## Local development
 
