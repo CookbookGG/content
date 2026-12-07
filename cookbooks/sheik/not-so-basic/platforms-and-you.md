@@ -16,7 +16,8 @@ https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c023f076487479d1a9bce0.mp4
 
 on pokemon stadium and yoshis, sheik's short hop will automatically make her NIL on the platform, which gives her interesting follow ups and mixups
 
-gif`:https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c023f076487479d1a9bce5.mp4,https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c023f076487479d1a9bce2.mp4
+https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c023f076487479d1a9bce5.mp4
+https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c023f076487479d1a9bce2.mp4
 
 on battlefield you can waveland off side plat into edgecancel ff bair. You can then either grab ledge or go for another bair
 
