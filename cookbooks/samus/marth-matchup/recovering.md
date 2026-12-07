@@ -2,11 +2,11 @@
 
 Marth can very easily punish you as you try to get to the ledge. HOWEVER, it is important to remember that, with practice, you can always sweetspot your UpB to ledge underneath Marth's Dtilt and FSmash (except on Yoshi's Story, where the slant lets him hit an FSmash)
 
-vid: https://youtu.be/nKkSi-boBrQ
+https://youtu.be/nKkSi-boBrQ
 
 ## Getting off of ledge
 
-vid:https://youtu.be/Y2K-WI-loyM
+https://youtu.be/Y2K-WI-loyM
 
 Marth likes to spam Dtilt at ledge when you're holding ledge, and it can seem overwhelming. 
 

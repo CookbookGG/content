@@ -24,4 +24,4 @@ Less commonly used because it's not actually that much faster to be necessary fo
 ![](https://raw.githubusercontent.com/cassgarfield/Puff-Cookbook/main/CPU0.png)
 
 
-:vid:https://www.youtube.com/watch?v=_9z6m8Y0HEw 
+https://www.youtube.com/watch?v=_9z6m8Y0HEw

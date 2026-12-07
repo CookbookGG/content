@@ -1,7 +1,7 @@
 
 ## Downthrow Chargeshot
 
-vid: https://youtu.be/_bJ4qUtcBqE
+https://youtu.be/_bJ4qUtcBqE
 
 Downthrow Short-Hop forward into react works from like 40 to 200%. React options:
 
@@ -12,4 +12,4 @@ The old approach was dthrow full hop into shoot doesn't cover DI away.
 
 Here's a more detailed explanation from Violence:
 
-vid: https://youtu.be/7UTLza1uJ_E
+https://youtu.be/7UTLza1uJ_E

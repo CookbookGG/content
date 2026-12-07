@@ -4,7 +4,7 @@ Falcon's moves on block
 
 Nair
 
-gif:http://i.imgur.com/B4nRJIX.gif
+![](https://i.imgur.com/B4nRJIX.gif)
 
 Total: 44
 Hit: 7-12, 20-29
@@ -19,7 +19,7 @@ Auto cancel: <6 21>
 Landlag: 18
 Lcanceled: 9
 
-gif:http://i.imgur.com/aGTb1Gf.gif 
+![](https://i.imgur.com/aGTb1Gf.gif)
 
 Uair
 
@@ -30,7 +30,7 @@ Auto cancel: 22>
 Landlag: 15
 Lcanceled: 7
 
-gif:http://i.imgur.com/8pKFzhJ.gif 
+![](https://i.imgur.com/8pKFzhJ.gif)
 
 Knee
 Total: 39
@@ -40,7 +40,7 @@ Auto cancel: <6 35>
 Landlag: 19
 Lcanceled: 9
 
-gif:http://i.imgur.com/D6rpYZg.gif 
+![](https://i.imgur.com/D6rpYZg.gif)
 
 Stomp
 Total: 44
@@ -50,22 +50,23 @@ Auto cancel: ❤️ 36>
 Landlag: 24
 Lcanceled: 12
 
-gif:http://i.imgur.com/A2pT969.gif 
+![](https://i.imgur.com/A2pT969.gif)
 
 Ftilt
 Total: 29
 Hit: 9-11
 
-gif:http://i.imgur.com/k8eeq0x.gif 
+![](https://i.imgur.com/k8eeq0x.gif)
 
 Ftilt-up
 
-gif:http://i.imgur.com/gQWvQDL.gif
+![](https://i.imgur.com/gQWvQDL.gif)
 
 Total: 29
 Hit: 9-11 
 Ftilt-down
-gif:http://i.imgur.com/M2rqwYB.gif
+
+![](https://i.imgur.com/M2rqwYB.gif)
 
 Total: 29
 Hit: 9-11 
@@ -74,14 +75,14 @@ Total: 39
 Hit: 17-21
 IASA: 38
 
-gif:http://i.imgur.com/zjph93X.gif 
+![](https://i.imgur.com/zjph93X.gif)
 
 Dtilt
 Total: 35
 Hit: 10-15
 IASA: 35
 
-gif:http://i.imgur.com/kEPdg99.gif 
+![](https://i.imgur.com/kEPdg99.gif)
 
 Fsmash
 Total: 64
@@ -89,7 +90,7 @@ Hit: 18-21
 IASA: 60
 Charge frame: 10
 
-gif:http://i.imgur.com/lU6OK8w.gif 
+![](https://i.imgur.com/lU6OK8w.gif)
 
 Usmash
 Total: 54
@@ -97,11 +98,11 @@ Hit: 21-22, 27-28
 IASA: 40
 Charge frame: 8
 
-gif:http://i.imgur.com/ZXvagys.gif 
+![](https://i.imgur.com/ZXvagys.gif)
 
 Dsmash
 
-gif:http://i.imgur.com/F4zYrSx.gif
+![](https://i.imgur.com/F4zYrSx.gif)
 
 
 Total: 49
@@ -110,7 +111,7 @@ IASA: 45
 Charge frame: 14 
 Jab1
 
-gif:http://i.imgur.com/vAvXVRk.gif
+![](https://i.imgur.com/vAvXVRk.gif)
 
 
 Total: 21
@@ -119,7 +120,7 @@ Window of the second punch: 3-25
 Second punch starts: 9 
 Jab2
 
-gif:http://i.imgur.com/ncYdCDy.gif
+![](https://i.imgur.com/ncYdCDy.gif)
 
 Total: 20
 Hit: 5-7
@@ -131,21 +132,21 @@ Hit: 6-12
 IASA: 23
 Rapid Jabs Start: 13
 
-gif:http://i.imgur.com/LyAAUi4.gif 
+![](https://i.imgur.com/LyAAUi4.gif)
 
 Dash Attack
 Total: 39
 Hit: 7-16
 IASA: 38
 
-gif:http://i.imgur.com/GgT2TWU.gif
+![](https://i.imgur.com/GgT2TWU.gif)
 
 Grab
 
-gif:http://i.imgur.com/zawtbvU.gif
+![](https://i.imgur.com/zawtbvU.gif)
 
 
-gif:http://i.imgur.com/T0oLTsR.gif
+![](https://i.imgur.com/T0oLTsR.gif)
 
 standing: Total: 30
 Grab: 7-8
@@ -154,7 +155,7 @@ dash grab: Total: 40
 Grab: 11-12
 Up-B
 
-gif:http://i.imgur.com/HBGHmLn.gif
+![](https://i.imgur.com/HBGHmLn.gif)
 
 Grab: 13-33
 Can grab edges as soon as: 38
@@ -177,11 +178,11 @@ Lag from hitting (ground): 25
 Landlag: 20
 landfallspeciallag: 20
 
-gif:http://i.imgur.com/ZGJ0Eq3.gif 
+![](https://i.imgur.com/ZGJ0Eq3.gif)
 
 Falcon Punch
 
-gif:http://i.imgur.com/e57zKyv.gif
+![](https://i.imgur.com/e57zKyv.gif)
 
 Total: 99
 Hit: 52-56

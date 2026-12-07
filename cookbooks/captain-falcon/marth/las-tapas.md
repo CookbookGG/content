@@ -1,2 +1,2 @@
-vid:https://youtu.be/LK_Dd91Nks8
+https://youtu.be/LK_Dd91Nks8
  

@@ -22,41 +22,41 @@ Because moves are active for more than one frame, they can cover a large area. T
 
 This applies vertically too, critical for weak knee edge guards
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9cf.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9cf.gif)
 
 
 
 
 Proper usage of Falcon's air mobility and large hitboxes means a single read can cover a lot of your opponent's options options with the same option from you. Here it is shown that you can beat Fox's utilt/usmash/spot dodge with the same stomp timing/drift/spacing
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9c9.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9c9.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9cc.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9cc.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d0.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d0.gif)
 
 
 
 This shows the same stomp covering both roll and dash shffls
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d4.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d4.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d2.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d2.gif)
 
 
 This is really important for using stomp to get your hands on otherwise slippery players. Here's an example vs Marth who has just done an AC nair in a spot where Falcon is not able to true punish it from. The same stomp beats dash attack, wd dtilt or dash through. This is just an example, the idea of covering multiple options with the same move is an important concept to understand!
 
 https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9ca.gif https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d1.gif  https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9cb.gif
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9ca.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9ca.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d1.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d1.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9cb.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9cb.gif)
 
 
 another example of why you need to have the hitbox OUT as you enter range. A problem many falcons have is putting hitboxes out too late so they don't get the trade in this spot for example, it's a classic mistake
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9cd.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9cd.mp4
 
 https://twitter.com/SetchiSSBM/status/1384870532676571136 

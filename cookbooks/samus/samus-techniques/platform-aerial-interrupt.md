@@ -9,6 +9,6 @@ Full-hopping is the fastest way to get there, but can be tough to time getting y
 
 Short hopping adds some frames, but also gives you a lot of leniency on when to input your upair. As outlined in the videos below, this gives you more timing mixup options and the ability to wait and react to your opponent before choosing when and where to AI onto the platform. 
 
-vid:https://www.youtube.com/watch?v=xO1wLA1KUbI&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=197
+https://www.youtube.com/watch?v=xO1wLA1KUbI&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=197
 
-vid:https://www.youtube.com/watch?v=ZYEiffNaCNI&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=197
+https://www.youtube.com/watch?v=ZYEiffNaCNI&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=197

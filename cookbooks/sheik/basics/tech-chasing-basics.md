@@ -4,10 +4,10 @@
 
 ## Videos
 
-vid:https://youtu.be/qni9KUAjoAU
+https://youtu.be/qni9KUAjoAU
 
-vid:https://youtu.be/VMP_h2rTlik
+https://youtu.be/VMP_h2rTlik
 
-vid:https://www.youtube.com/watch?v=zQSPMgGX1LU&t=97s
+https://www.youtube.com/watch?v=zQSPMgGX1LU&t=97s
 
-vid:https://www.youtube.com/watch?v=ZmRZd_CrBS0&list=PLoU3TQBakHOrn94XikCyPaqrlBiFKuv8m&index=15
+https://www.youtube.com/watch?v=ZmRZd_CrBS0&list=PLoU3TQBakHOrn94XikCyPaqrlBiFKuv8m&index=15

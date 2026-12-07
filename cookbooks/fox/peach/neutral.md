@@ -1,4 +1,4 @@
-vid:https://youtu.be/p4bAz1OLQ70
+https://youtu.be/p4bAz1OLQ70
 
 ## Peach Low percent
 

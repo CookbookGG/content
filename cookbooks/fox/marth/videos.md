@@ -1,6 +1,6 @@
-vid:https://youtu.be/Rlpm2hLxAwA 
+https://youtu.be/Rlpm2hLxAwA
 
-vid:https://youtu.be/Fu-zkKQ-uS8
+https://youtu.be/Fu-zkKQ-uS8
 
-vid:https://www.youtube.com/watch?v=gGsxOlV8aBw
+https://www.youtube.com/watch?v=gGsxOlV8aBw
  

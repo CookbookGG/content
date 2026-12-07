@@ -8,6 +8,6 @@ To counter this, you can airdodge diagonally up towards Sheik without tethering.
 
 It's not a good option for Sheik, but can be frustrating if you haven't thought about it before
 
-vid:https://youtu.be/Yp266AYB8Rg
+https://youtu.be/Yp266AYB8Rg
 
 Basically, just don't panic. You can recover through her chain. Just mashing UpB will do it. 

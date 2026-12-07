@@ -2,22 +2,22 @@ Doc's full up-b is generally not the best move outside of recovery. It has a mas
 
 Here, doc escapes the corner of FOD by drifting after using up-b to the edge of side plat. If you arent sure you can manage an upbc in the moment, full upb is a far easier input, and here it achieves a similar effect.
 
-gif:https://imgur.com/qAvC3F3
+https://i.imgur.com/qAvC3F3.mp4
 
-gif:https://imgur.com/UKsWIrH
+https://i.imgur.com/UKsWIrH.mp4
 
 Here, doc avoids a combo follow up and takes center through a upb edge cancel:
 
-gif:https://imgur.com/KgiEvzd
+https://i.imgur.com/KgiEvzd.mp4
 
 If you want to disrupt a bad position on a platform, you can also drop through upb and then edge cancel it to essentially"eject" from the situation:
 
-gif:https://imgur.com/7BQMN9V
+https://i.imgur.com/7BQMN9V.mp4
 
 If you get stuck in a trade war (say, jab), upb is a great choice to break out:
 
-gif:https://imgur.com/d3WCQM6
+https://i.imgur.com/d3WCQM6.mp4
 
 The possibilites of edge cancel setups and their use has yet to be fully explored. See the following for a niche but further example of an edge cancel setup:
 
-gif:https://imgur.com/lgTZJz6
+https://i.imgur.com/lgTZJz6.mp4

@@ -4,8 +4,8 @@ You can hold diagonal down-forward, and then Samus will immediately move slightl
 
 You can also dash forward out of a CC, though this takes better timing than buffering a walk. This can be an invaluable way to punish a getup attack, as seen in the videos below.
 
-vid:https://www.youtube.com/watch?v=DxsexvcL768&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=212
+https://www.youtube.com/watch?v=DxsexvcL768&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=212
 
-vid:https://www.youtube.com/watch?v=roF7B95wRkQ&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=212&t=105s
+https://www.youtube.com/watch?v=roF7B95wRkQ&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=212&t=105s
 
 [Also, here is a link with a guide explaining the mechanics of CCBW](https://churchofsp.netlify.app/post/cc-walk-os/)

@@ -1,6 +1,6 @@
 Dash-wavedash is Samus's fastest way to get across a stage. Here is some information on doing it:
 
-vid:https://www.youtube.com/watch?v=1BkJwnZKZUA&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=151
+https://www.youtube.com/watch?v=1BkJwnZKZUA&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=151
 
 Elaboration from Violence:
 Dash 1 frame 
@@ -14,11 +14,11 @@ It's a good wavedash but not perfect perfect 17 degrees is perfect The takeaway 
 
 You can also dash with a slight down-forward that makes the following wavedash input a little easier, as seen in the following video:
 
-vid:https://www.youtube.com/watch?v=XZEcuvOPak0&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=151
+https://www.youtube.com/watch?v=XZEcuvOPak0&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=151
 
 ## Dash or Wavedash?
 
-vid:https://www.youtube.com/watch?v=D9tboQsOeDo&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=216
+https://www.youtube.com/watch?v=D9tboQsOeDo&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=216
 
 Wavedash back has Samus's hurtbox further forward for longer than using a dashback, however, wavedash gets better distance. 
 

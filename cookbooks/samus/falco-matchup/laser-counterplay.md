@@ -18,11 +18,11 @@ Another interesting option is to shorthop backwards, as  Samus curling in a ball
 
 One other thing to remember is that you can buffer a walk forward out of the CC. This may give you the micro-spacing needed to close the ground in between you and Falco to land a Dtilt or dash attack.
 
-vid:https://youtu.be/EEp_Zm4rCa8
+https://youtu.be/EEp_Zm4rCa8
 
-vid:https://youtu.be/x6rkRAWOM0k
+https://youtu.be/x6rkRAWOM0k
 
-vid:https://youtu.be/R2voqV4fMeo
+https://youtu.be/R2voqV4fMeo
 
 Here are some save states for use in UnclePunch for practicing against Falco lasers with crouch-take-laser options: 
 

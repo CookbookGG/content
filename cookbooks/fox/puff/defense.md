@@ -9,7 +9,9 @@ Say you are at ~12% and puff up throws you on the platform. At the apex, or slig
 Puff is not able to rest your SDI up until higher percents where you should just focus on DI’ing up-air properly anyway. In order to counter this puff has to read your tech with rest, or reaction tech-chase you with something else. This setup should no longer be a free 50-50. 
 
 
-gif:https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b576.mp4,https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b573.mp4
+https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b576.mp4
+https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b573.mp4
 
-gif:https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b574.mp4,https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b575.mp4
+https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b574.mp4
+https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b575.mp4
  

@@ -1,15 +1,15 @@
-vid:https://youtu.be/OFiEvfJEvsM
+https://youtu.be/OFiEvfJEvsM
 
-vid:https://youtu.be/qyamgMmPVgU
+https://youtu.be/qyamgMmPVgU
 
-vid:https://youtu.be/IrAbbx2Mh1E
+https://youtu.be/IrAbbx2Mh1E
 
-vid:https://youtu.be/Rz_Bb2a5olA
+https://youtu.be/Rz_Bb2a5olA
 
-vid:https://youtu.be/YtmkCzJvQAY
+https://youtu.be/YtmkCzJvQAY
 
-vid:https://youtu.be/oi4OeOQptIk
+https://youtu.be/oi4OeOQptIk
 
-vid:https://youtu.be/tJHkyHM259g
+https://youtu.be/tJHkyHM259g
 
-vid: https://youtu.be/NGTHeKHyhA4
+https://youtu.be/NGTHeKHyhA4

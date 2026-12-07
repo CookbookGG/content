@@ -1,6 +1,6 @@
 ### Vs. Laser - Dtilt kill confirm
 
-vid:https://youtu.be/_Tr0kEX7qQU
+https://youtu.be/_Tr0kEX7qQU
 
 - ASDI and Smash DI away might cause the Dtilt to whiff
 - Crouch Take Laser can give you a few extra frames to act
@@ -16,7 +16,7 @@ If he spaces it, though, the only thing you can do is UpB which is.... ok. But n
 
 However, there are mixups:
 
-vid:https://youtu.be/dkNiqyKGR90
+https://youtu.be/dkNiqyKGR90
 
 SHFF Dair OoS will hit Falco right after the spotdodge that they almost always do after landing an FSmash on your shield. If they start holding shield in reaction to being hit by this, then you can start shield grabbing. 
 
@@ -24,5 +24,5 @@ I actually kind of like doing a wavedash back and then grabbing. You'll lose to 
 
 ### Using Powershield SDI vs dair into shine
 
-vid:https://youtu.be/yA6MOUqkcAE
+https://youtu.be/yA6MOUqkcAE
 

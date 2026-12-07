@@ -175,7 +175,7 @@ Fox
 At every long spacing where you think it’s safe, Fox can defend himself with lasers, forcing you to move. He is the quickest character in the game and can punish you for making mistakes very easily. However, you can also do the same.
 
 
-vid: https://youtu.be/OUuanW6fNJ4?t=1m1s
+https://youtu.be/OUuanW6fNJ4?t=1m1s
 
 * @ 1:48,2:34 Sheik's bair stuffs a dash approach and leads to a good combo
 * @ 2:58 Druggedfox re-spaces but makes a mistake by throwing needles at a not optimal range
@@ -284,11 +284,11 @@ This matchup may be an exception to the rule that Sheik should not approach. Giv
 
 Listen to PP talk about it from a Falco perspective:
 
-vid:https://youtu.be/42mtLRlaSE4?t=11m12s
+https://youtu.be/42mtLRlaSE4?t=11m12s
 
 Example video:
 
-vid:https://www.youtube.com/watch?v=42mtLRlaSE4
+https://www.youtube.com/watch?v=42mtLRlaSE4
 
 * @ 4:54 Despite Plup taking a lot of damage, observe the range he chooses to fight Falco. 
 * @ 6:02 Plup instantly goes for a close range fight. He picks a bad move but it hits, and then Falco tries to move out because he knows it is dangerous for him. 

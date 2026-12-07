@@ -2,9 +2,9 @@ Falco tech rolls too far for us to be able to truly reaction tech chase, so it's
 
 If he's landing behind you, do a turnaround DSmash:
 
-vid:https://youtu.be/lHaAVLkQDQw
+https://youtu.be/lHaAVLkQDQw
 
 If Falco's landing in front of you, you need to do a dash-pivot and then react to either tech in place with DSmash, or if he techs away dash again and run cancel DSmash.
 
-vid:https://youtu.be/c_hP9HwYQws
+https://youtu.be/c_hP9HwYQws
 

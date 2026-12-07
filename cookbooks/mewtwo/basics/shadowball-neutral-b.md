@@ -92,8 +92,8 @@ As you can see in this gif, the hitbox moves in a 12 frame cycle, 6 frames forwa
 
 The change in oscillation velocity is always 1/6 the initial velocity so that by frame 6 the current velocity is 0, and then by frame 12 its back to its initial position relative to the JObj/bone it is attached to. After 12 frames a change in angle between +/-45deg  is rolled and a random whooshing sound effect gets played.
 
-gif:https://cdn.discordapp.com/attachments/198509058305556480/855449581617938472/shadowball.gif
+![](https://cdn.discordapp.com/attachments/198509058305556480/855449581617938472/shadowball.gif)
 
 This gfy further illustrates the random initital trajectory with which shadowball can be thrown:
 
-gif:https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c0282176487479d1a9be53.mp4
+https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c0282176487479d1a9be53.mp4

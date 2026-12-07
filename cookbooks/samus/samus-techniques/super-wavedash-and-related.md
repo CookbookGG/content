@@ -4,10 +4,10 @@ If you're determined to use it neutral and not be predictable, you have to regul
 
 Below is a video from Goomy going over the mechanics behind it. 
 
-vid:https://youtu.be/8GZelT0GuPs
+https://youtu.be/8GZelT0GuPs
 
 If you want, here's the [old Smashboards guide](https://smashboards.com/threads/official-super-wavedash-discussion-please-read-and-post-here.55424/) on how to pull off the SWD... And plenty of arguing over its usefulness. 
 
 There is also the "zoomy leap." You can hold down to crouch out of your first SWD, and then do another bomb with down-slightly back and B and hold that angle to launch Samus a second time. 
 
-gif:https://media.cookbook.gg/62754faba1d144ac682cecf1/64c01deb76487479d1a9bab4.mp4
+https://media.cookbook.gg/62754faba1d144ac682cecf1/64c01deb76487479d1a9bab4.mp4

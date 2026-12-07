@@ -1,5 +1,5 @@
-vid:https://youtu.be/OZsURGY7vug
+https://youtu.be/OZsURGY7vug
  
-vid:https://youtu.be/NMRvAAm2xlc
+https://youtu.be/NMRvAAm2xlc
 
-vid:https://youtu.be/9kcuofZq1qs
+https://youtu.be/9kcuofZq1qs

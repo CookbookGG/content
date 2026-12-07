@@ -2,13 +2,15 @@
 
 Due to the lean back -> lean in nature of falcon fsmash it'll nearly always dodge -> punish or trade with a puff bair. Note that you need to read the bair happening but it's a gigantic punish if you do get it!
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc2e.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc31.gif 
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc2e.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc31.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc2d.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc2d.gif)
 
 ## **DI horizontal away and down**
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc33.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc2f.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc33.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc2f.mp4
 
 ## **Concept**
 
@@ -24,6 +26,7 @@ Bair is probably worse than uair because:
 + Doesn't combo as well
 + Gives more space if wrong to stuff fade in decision.
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc30.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc32.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc30.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc32.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc34.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0216f76487479d1a9bc34.mp4

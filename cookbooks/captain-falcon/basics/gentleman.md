@@ -6,22 +6,22 @@ Alternatively watch this video
 
 https://smashboards.com/threads/frame-data-the-way-gentleman-works.394171/ 
 
-vid:https://youtu.be/njdKFFUMjSM 
+https://youtu.be/njdKFFUMjSM
 
 
 learn gentleman on whiff it's extremely useful. Just walk for at least 1 frame between one of the jabs
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01b9e76487479d1a9b9c4.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01b9e76487479d1a9b9c4.mp4
 
 
 Examples of gentleman -> gentleman being useful
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01b9e76487479d1a9b9c6.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01b9e76487479d1a9b9c6.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01a8376487479d1a9b978.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01a8376487479d1a9b978.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01b9e76487479d1a9b9c5.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01b9e76487479d1a9b9c5.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01b9f76487479d1a9b9c7.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01b9f76487479d1a9b9c7.mp4
 
 

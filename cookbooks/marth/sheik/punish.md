@@ -16,7 +16,7 @@ Once the guaranteed combo window is past, I usually mix up between fthrow/dthrow
 
 You can also try this against her at higher percents: 
 
-vid:https://www.youtube.com/watch?v=WVNWvZDZOPk
+https://www.youtube.com/watch?v=WVNWvZDZOPk
 
 
 

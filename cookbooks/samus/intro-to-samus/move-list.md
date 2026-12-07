@@ -4,4 +4,4 @@ I won't add too much commentary here. This link shows all of Samus's moves with 
 
 I also suggest looking at this video to visualize Samus's hitboxes for edgeguarding
 
-vid:https://www.youtube.com/watch?v=sg_a9w0Lj5U&list=PLaD5cxNYm3ByKcabh8Y
+https://www.youtube.com/watch?v=sg_a9w0Lj5U&list=PLaD5cxNYm3ByKcabh8Y

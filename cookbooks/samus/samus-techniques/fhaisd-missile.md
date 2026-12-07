@@ -2,4 +2,4 @@ This is a way to get out a smash missile comparatively as fast as a SHFFMC. Full
 
 You can also do other aerial attacks out of this. 
 
-vid:https://www.youtube.com/watch?v=TCsWCDTcD2w&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=16
+https://www.youtube.com/watch?v=TCsWCDTcD2w&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=16

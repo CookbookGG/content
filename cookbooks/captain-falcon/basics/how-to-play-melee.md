@@ -9,7 +9,7 @@ The Super Smash Bros. Melee. hub for playing, learning, and creating.
 
 You CAN play melee on your keyboard, in fact many people are switching to it even if they've played melee on a gamecube controller for years! Even I'm switching to it, it's arguably the way to go regardless of access! And there are similar controllers that have the same layout that you can use at IRL tournaments, once you feel ready for those! 
 
-vid:https://youtu.be/LU_Lge6ql9o 
+https://youtu.be/LU_Lge6ql9o
 
 here's a video by Leffen on the topic 
 
@@ -22,6 +22,6 @@ https://pastebin.com/raw/ZUhZ5106
 
 It'll look like this when you get it set up
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01b5376487479d1a9b9ad.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01b5376487479d1a9b9ad.mp4
 
 

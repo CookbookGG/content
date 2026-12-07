@@ -16,10 +16,10 @@ If you get homing missile, your B input is late.
 
 If you get a smash missile with no fast fall, then you either started too early (before you're able to short hop), or you didn't actually hit the down-forward gate. 
 
-vid:https://www.youtube.com/watch?v=CmYCUA_jKek
+https://www.youtube.com/watch?v=CmYCUA_jKek
 
-vid:https://www.youtube.com/watch?v=Uhyu5evJ0UE
+https://www.youtube.com/watch?v=Uhyu5evJ0UE
 
-vid:https://www.youtube.com/watch?v=F8Bfg00Xi2w&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=14
+https://www.youtube.com/watch?v=F8Bfg00Xi2w&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=14
 
 This final one is from Violence: This video compares the frame data of different missiles. In short, the full hop fast fall missile cancel is the same total speed as a short hop (non fast fall) missile cancel. Instant Double jump FFMC also adds a few frames compared to SHFFMC, but with an easier input. 

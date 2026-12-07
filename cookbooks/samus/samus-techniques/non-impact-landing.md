@@ -4,7 +4,7 @@ Potential uses include going from one platform to another (seen in the video bel
 
 This is often manipulated by Samus's with missiles, such as the short hop missiles on Pokemon Stadium. 
 
-vid:https://www.youtube.com/watch?v=VuSc5BiwAWk&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=149
+https://www.youtube.com/watch?v=VuSc5BiwAWk&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=149
 
 Instruction: You run off the platform and DJ on frame 2, 3, or 4 
 

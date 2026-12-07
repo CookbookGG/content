@@ -14,12 +14,12 @@ Using Unclepunch's ledgedash training, you can practice this all the time.
 
 It will be shown in many microsituations for character matchups in this guide... But there are a lot of applications on this. It is almost required to learn it to get off of ledge against Marth. 
 
-vid:https://www.youtube.com/watch?v=57ei7S_ULQ4
+https://www.youtube.com/watch?v=57ei7S_ULQ4
 
-vid:https://www.youtube.com/watch?v=3G8aqWQxXBY&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=21
+https://www.youtube.com/watch?v=3G8aqWQxXBY&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=21
 
-vid:https://www.youtube.com/watch?v=ZWPYkga0Wfc&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=23
+https://www.youtube.com/watch?v=ZWPYkga0Wfc&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=23
 
 You can also let go of ledge by pressing away, similar to how you likely learned to ledgedash or ledgehop. However, using this method wastes some Galint frames. Below is a video from Pacifist looking at the pros and cons of doing it this way
 
-vid: https://youtu.be/gkVwY3f6A10
+https://youtu.be/gkVwY3f6A10

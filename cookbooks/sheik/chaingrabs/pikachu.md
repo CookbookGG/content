@@ -47,13 +47,13 @@ Shows how sheik can regrab specific DIs at different percents. Courtesty of the 
 
 [High Quality Version HERE](https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c0239c76487479d1a9bcbb.mp4)
 
-gif:https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c0239c76487479d1a9bcbb.mp4
+https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c0239c76487479d1a9bcbb.mp4
 
 ### Sheik has port priority for throws:
 
 [High Quality Version HERE](https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c0239c76487479d1a9bcba.mp4)
 
-gif:https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c0239c76487479d1a9bcba.mp4
+https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c0239c76487479d1a9bcba.mp4
 
 ## Credits
 

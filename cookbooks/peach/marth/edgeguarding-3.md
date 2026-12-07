@@ -11,31 +11,31 @@ Here are some examples of using this bair to hit Marth recovering
 
 1) Using float bair to hit DJ to ledge
 
-gif:https://imgur.com/vHMXJM3.gif
+![](https://i.imgur.com/vHMXJM3.gif)
 
 2) Using float bair to hit Marth drifting to ledge
 
-gif:https://imgur.com/HfqynxH.gif
+![](https://i.imgur.com/HfqynxH.gif)
 
 3) Using float bair to hit Marth's forward B (make sure to aim for his legs)
 
-gif:https://imgur.com/bKReSQP.gif
+![](https://i.imgur.com/bKReSQP.gif)
 
 What seperates this flowchart from just a bair edgeguard is what comes after the bair if you miss. After the bair misses, Peach can drift offstage a bit so that when Marth up bs, it will be in front of her. This is useful because not only will you avoid Marth's up-b hitbox, you can grab the ledge from this position and even grab before Marth. 
 
 Here are some clips of what this looks like in practice:
 
-gif:https://imgur.com/3JGwu0m.gif
+![](https://i.imgur.com/3JGwu0m.gif)
 
-gif:https://imgur.com/OfMMYIB.gif
+![](https://i.imgur.com/OfMMYIB.gif)
 
-gif:https://imgur.com/hNMyQsG.gif
+![](https://i.imgur.com/hNMyQsG.gif)
 
-gif:https://imgur.com/IAhaeS0.gif
+![](https://i.imgur.com/IAhaeS0.gif)
 
 If the Marth decides to not go to ledge and ends up on stage, you can still follow up by grabbing ledge and punishing after doing regular get up as shown in this clip.
 
-gif:https://media.cookbook.gg/60e1e8b969577ef8019355be/64bfeefe76487479d1a9b2b7.mp4
+https://media.cookbook.gg/60e1e8b969577ef8019355be/64bfeefe76487479d1a9b2b7.mp4
 
 If you get hit trying to do this edgeguard, most likely
 

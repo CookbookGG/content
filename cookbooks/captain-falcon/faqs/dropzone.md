@@ -4,8 +4,8 @@ These are some things for those of you wondering what to do in dropzone situatio
 
 Drop zone double uair works just fine to kill spacies on all DIs around this % 
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c027dd76487479d1a9be26.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c027dd76487479d1a9be26.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c027dd76487479d1a9be25.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c027dd76487479d1a9be25.gif)
 
-vid:https://www.youtube.com/watch?v=anxDW-wtifo
+https://www.youtube.com/watch?v=anxDW-wtifo

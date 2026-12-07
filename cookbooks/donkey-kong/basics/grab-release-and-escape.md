@@ -34,7 +34,7 @@ All tests will be done with DK as the higher port unless otherwise specified.
 
 DK has a unique property where he will experience 20 frames of hitstun instead of 30 if he escapes from a grab, meaning he will have a +9/+10 frame advantage over his opponent. There is enough time to safely dash away - and if the opponent is close enough - to counter attack. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7e.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7e.mp4
 
 ## Release
 
@@ -54,7 +54,8 @@ The formula calculating a grab's initial grip strength can be described as the f
 
 The counter will naturally decay by 1 unit every frame until it reaches zero. If the opponent mashes they can decrease grip strength by an extra 12 units each frame (6 units for a stick input + 6 units for a button) for a maximum of 13 units per frame. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7d.mp4,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7b.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7d.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7b.mp4
 
 If the opponent mashes optimally, the formula calculating the minimum amount of frames required to mash out of a grab can be described as the following: 
 
@@ -74,7 +75,8 @@ The formula calculating cargo's initial grip strength can be described as the fo
 
 Grip strength will not decay while in cargo. The opponent can decrease grip strength by a maximum of 2 units each frame (1 unit for a stick input + 1 unit for a button). 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc74.mp4,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc80.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc74.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc80.mp4
 
 If the opponent mashes optimally, the formula calculating the minimum amount of frames required to mash out of cargo can be described as the following: 
 
@@ -94,7 +96,8 @@ With this we can create a new optimal mashing formula:
 <!-- > Given the opponent's percent $p$, the minimum amount of frames required to mash out of aerial cargo will be
 > $$ O(p) = \left\lfloor \frac{C(p)}{3} \right\rfloor $$ -->
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc75.mp4,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc76.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc75.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc76.mp4
 
 #### Application
 
@@ -128,7 +131,8 @@ If DK cargos an opponent that has burned their second jump either by:
 
 then releases them, they won't get their jump back. It's a niche option that sets up easy gimps and regrab shenanigans. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc77.mp4,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc71.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc77.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc71.mp4
 
 #### Aerial Cargo Release
 
@@ -167,13 +171,13 @@ The amount of hitstun an opponent gets from a cargo release depends on their wei
 
 It's not much, but the extra time widens your margin of error for gimps, and since DK's upb is active and invincible on frame 2 it's theoretically possible to stuff most escape option.
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc79.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc79.mp4
 
 #### Grounded Cargo Release
 
 The numbers for initial hitstun are the same for grounded cargo release as aerial cargo release, but with a caveat; DK and the opponent pop into the air. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc73.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc73.mp4
  
 If the opponent lands on the ground they can cancel their initial hitstun with their landing lag. This can either decrease or increase their effective hitstun depending on their weight, ECB size, etc. The breakdown can be found in the table below. 
 
@@ -213,16 +217,17 @@ If the opponent lands on the ground they can cancel their initial hitstun with t
 
 Some characters are plus and can counter attack before DK's hitstun ends. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc78.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc78.mp4
 
 If the opponent times their mashing they can land on a platform and cancel most if not all their initial hitstun.
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7c.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7c.mp4
 
 Some characters are still airborne after their initial hitstun ends which can severely restricts their options. They either have to jump and risk being juggled or attack and risk getting CC'd. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7a.mp4,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7f.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7a.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc7f.mp4
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc72.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c022a776487479d1a9bc72.mp4
 
 This can be combined with jumpkeeping to further restrict the opponent's options. Some characters like Marth only have time to jump after their initial hitstun ends, but if they can't jump, they're forced to land and receive even more hitstun. More character specific labbing needs to be done. 

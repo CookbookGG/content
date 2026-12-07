@@ -10,7 +10,7 @@ Fox runs in to punish me but OH NO WHERE HAVE I GONE?
 Because i faded back i had just enough time to prepare for a punish, in falcon's case it's the "lord stomp" where you dash back, stomp, then fade back in as the hitbox comes out
 ends up looking like this
  
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c2a76487479d1a9ba02.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c2a76487479d1a9ba02.gif)
 
 So then just having that one option which beats the standard fox reaction, means I start using a second option which beats the things which beat what im currently doing
 Then when I nair I just have 2/3 things I try to do with it
@@ -31,9 +31,9 @@ Well he can basically do 3 main things.
 
 this basic mix up happens out of virtually anything that happens in this mu. Whether it be a spaced AC nair, dtilts, you name it virtually anything leads to this or a similar mix up! so you can really just turn all these spots into simple RPS to start with and build from there
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64bff0cb76487479d1a9b308.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64bff0cb76487479d1a9b308.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c2a76487479d1a9ba03.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c2a76487479d1a9ba03.gif)
 
 falco is about a roll range away. whether it be after shooting you with a laser or after one of you rolled, it's usually pretty similar. This creates a pretty simple mix up vs most (read: this is not enough to beat Mango...) Falcos
 1.) he could sit in place and laser/bair more which doesn't really do anything but get him a few % and let you get an easy call out once you know his patterns
@@ -45,9 +45,9 @@ If you think he'll approach with an aerial, try and whiff punish it. So, attack 
 
 The big key is recognizing how this happens out of virtually every spot and they're not as different from one another, in practice, as they might seem. Keep it simple at first, build off of simple, strong mix ups and figure out the exceptions as you encounter them
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c2a76487479d1a9ba01.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c2a76487479d1a9ba01.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c2a76487479d1a9ba00.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c2a76487479d1a9ba00.mp4
 
 
 

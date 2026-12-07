@@ -1,3 +1,3 @@
-vid:https://youtu.be/mYZuJdv9cIk
+https://youtu.be/mYZuJdv9cIk
 
-vid:https://youtu.be/NL12Tcv7ZWY
+https://youtu.be/NL12Tcv7ZWY

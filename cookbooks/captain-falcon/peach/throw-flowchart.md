@@ -33,26 +33,32 @@ You can take advantage of this by delaying an uair after dthrow to catch their D
 
 ## **Down Throw Uair Low %**
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac4.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac2.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac4.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac2.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac9.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bacc.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac9.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bacc.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac5.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac5.mp4
 
 ## **Down Throw Uair Mid %**
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9baca.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bacd.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9baca.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bacd.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac3.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac3.mp4
 
 ## **Down Throw Uair High %**
 at ledge and closer to center stage. Gist is that this almost always works if you can dash far enough
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac7.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac6.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac7.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac6.mp4
 
 ## **Down Throw Uair Regrab**
 On reaction to them DIing the uair away. Do more aerials if they DI the uair in as usual
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bace.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac1.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bace.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac1.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bacb.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac8.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bacb.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01df276487479d1a9bac8.mp4

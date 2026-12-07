@@ -16,7 +16,7 @@ Frames 19-28: Landing lag
 
 Frame 29: First actionable frame
 
-gif:https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d2976487479d1a9ba64.mp4
+https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d2976487479d1a9ba64.mp4
 
 **Nair AI (Up to 9 GALINT on BF and DL)**
 
@@ -30,7 +30,7 @@ Frame 13: Nair
 
 Frame 23: First actionable frame
 
-gif:https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d2976487479d1a9ba65.mp4
+https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d2976487479d1a9ba65.mp4
 
 **Nair AI 6 GALINT setup for all stages:**
 
@@ -48,4 +48,4 @@ Frame 22-25: Landing
 
 Frame 26: First actionable frame
 
-gif:https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d2976487479d1a9ba66.mp4
+https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d2976487479d1a9ba66.mp4

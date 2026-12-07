@@ -1,4 +1,4 @@
-gif:https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTI4aTJ0Y2pnejQ3dzZ4ZzN5Zm1ldnh5YzBsamo3emNzbTF4aWZhMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/owMxPpGQrLg3imC8zc/giphy.gif
+![](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTI4aTJ0Y2pnejQ3dzZ4ZzN5Zm1ldnh5YzBsamo3emNzbTF4aWZhMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/owMxPpGQrLg3imC8zc/giphy.gif)
 
 Game and Watch will have to play a strong evasion game between marth range to overcome the weaknesses of this matchup. While we know that Marth Completely outrange gnw' normals, it is not impossible for him to avoid attacks in the neutral game. With clever movement and reads on the timing between Marth's aerials, GnW can retaliate with an option behind what is coming after marth's options.
 
@@ -10,7 +10,7 @@ An important concept to understand in the matchup (and for Melee in general) is 
 
 Retaliating against marth options and his threatening range will only depend on your positioning.
 
-gif:https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXFkNWs1dzZtdGFwaWVtYnBrZHdmbDN0YjlkN3ZibWIycGo1NHV5ZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rZDEfw6YBoUG6O1W9v/giphy.gif
+![](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXFkNWs1dzZtdGFwaWVtYnBrZHdmbDN0YjlkN3ZibWIycGo1NHV5ZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rZDEfw6YBoUG6O1W9v/giphy.gif)
 
 This situation represent "neutral" where both characters are one dash away from entering the threat range of the other player. In real time, dashdancing in and out of that range will be more common. For marth, when he enters GnW range, he can use many options that can't be easily reactable for the gnw 
 - **Non-Committal options** (safe options that can't be easily punished by gnw without prediction) Jump cancel grab, Fair, Bair, spaced downtilt, and Ftilt (ineffective at low%) are his safe options that will most likely beat out gnw options without putting marth at risks from entering GnW range. 

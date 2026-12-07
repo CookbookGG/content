@@ -1,6 +1,6 @@
 ## Falcon is recovering from low
 
-vid:https://youtu.be/X-TsCu9aQB0
+https://youtu.be/X-TsCu9aQB0
 
 Falcon can tech most anything you try to clip them with as they wallride with UpB. 
 

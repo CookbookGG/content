@@ -16,8 +16,8 @@
 
 ## Videos
 
-vid:https://www.youtube.com/watch?v=7qLjcKpwvjA
+https://www.youtube.com/watch?v=7qLjcKpwvjA
 
-vid:https://www.youtube.com/watch?v=hQbvXBaC_Qk
+https://www.youtube.com/watch?v=hQbvXBaC_Qk
 
-vid:https://www.youtube.com/watch?v=-p3EKsExLX0
+https://www.youtube.com/watch?v=-p3EKsExLX0

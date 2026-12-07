@@ -13,16 +13,16 @@ End Condition 1) a tech chase is over if Fox grabs the ledge.
 
 End Condition 2) If Fox is actionable while you are not able to interact with him. This includes Fox being too far to touch, as well as Peach still being in lag once Fox's tech animation is complete.
 
-gif:https://imgur.com/UBvDkJC.gif
+![](https://i.imgur.com/UBvDkJC.gif)
 
 Sometimes, like in the clip above, a tech chase ending is beyond Peach's control. This is okay. Though she could not touch Fox after the Dsmash, she did get Win Condition 3) Get/Keep centre stage.
 
 One detail that we have to pay attention to in the first clip was the distance between Fox and Peach when Fox teched the ground. That distance is a key factor in whether Peach may follow up. In this next clip, we show how a smaller Fox Tech Location Distance (FTLD) may allow Peach to follow up.
 
-gif:https://imgur.com/J4DiCmQ.gif
+![](https://i.imgur.com/J4DiCmQ.gif)
 
 Sometimes, the end of the stage or a platform will prevent Fox from getting his full tech roll, also allowing Peach to follow up.
 
-gif:https://imgur.com/PjbNoec.gif 
+![](https://i.imgur.com/PjbNoec.gif)
 
 One thing to note about the clip above is that once Win Condition 2) Get Fox Offstage has been achieved, Peach players have to immediately be ready to edgeguard Fox.

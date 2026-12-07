@@ -6,29 +6,32 @@ The easiest route to punish falcon is to get him to ~50-60%, and then get him of
 
 ##Techchase ##
 
-gif:https://imgur.com/2KGmYuL,https://imgur.com/TOFyoo7
+https://i.imgur.com/2KGmYuL.mp4
+https://i.imgur.com/TOFyoo7.mp4
 
 After d-throwing falcon, their option to di out + tech roll out makes it near (or in some cases completely) unreactable to cover that much ground past ~40%. However, d-throw near a corner where they're still forced to land makes this a fully reactable techchase even at the higher percents. If they roll behind you it leads to a free backthrow offstage, while the other tech options leave them vulnerable to either another grab, d-tilt, or even djc fair to pop them up and start a combo right near the edge.
 
-gif:https://imgur.com/Eawx5x6
+https://i.imgur.com/Eawx5x6.mp4
 
 If they hold in on the downthrow, it can be a free grab or tilt, however make sure they aren't landing on a platform first.
 
 ## Platform Techchase ##
 
-gif:https://imgur.com/scpymfi
+https://i.imgur.com/scpymfi.mp4
 
 If you have time to get onto the plat in any way you can techchase with grab or tilts just like you would for the corner techchase, however you also have the option to fullhop fair or nair. fair is typically a more effective combo starter, however nair can cover all options effectively without even needing to react, and can still push them offstage with its final hit.
 
-gif:https://imgur.com/SpOjpQL,https://imgur.com/XxQ3nd4
+https://i.imgur.com/SpOjpQL.mp4
+https://i.imgur.com/XxQ3nd4.mp4
 
 If you don't have time to get to the platform with them, you can shark from below with uptilts or djc upairs on reaction and cover everything. upair also has a good chance at a shield poke if your timing is off. At worst these just serve to tack on some extra %, as the falcon has opportunities to get out after being hit by upair, but it's the best choice when you can't reach them otherwise.
 
 ## Soft Hit Upair and Bair ##
 
-gif:https://imgur.com/YChkqeM,https://imgur.com/PXibpnz
+https://i.imgur.com/YChkqeM.mp4
+https://i.imgur.com/PXibpnz.mp4
 
 soft upair at the higher %s can combo into almost anything under the right circumstance. React accordingly with bair, fair, another upair, or even disable to push them offstage or kill off the top. Meanwhile Bair links into itself on soft hits, or if they just hold in. This will primarily be used in edgeguarding.
 
-gif:https://imgur.com/m0sLpPq
+https://i.imgur.com/m0sLpPq.mp4
 

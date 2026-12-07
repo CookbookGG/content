@@ -2,15 +2,17 @@
 
 If you DI like this you won't have to tech but don't stay close enough to get comboed. If they nair you can grab them
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bba5.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bbab.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bba5.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bbab.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb9d.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb9d.gif)
  
 # **Uthrow Nair Slideoff**
 This is how far you can slide off vs uthrow nair to avoid getting tech chased. This is DI away on the 
 uthrow -> DI down and away on the nair. The second gfy is showing why dthrow on platforms doesn't work vs us 
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb97.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9eda.mp4
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb97.gif)
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9eda.mp4
 
 # **Escaping Uair Tech Chase**
 Simply holding away from the Fox (if they don't cross up)
@@ -19,64 +21,71 @@ Simply holding away from the Fox (if they don't cross up)
 
 Please note that the jump on PS is BUFFERABLE, which is why i chose to jump straight up, and therefore you can get it every time np. And yes, it probably only ledge cancels at this percent more or less, but at higher % you just go further so still do not get comboed
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb98.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9edb.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb98.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9edb.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9edf.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9edc.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9edf.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9edc.gif)
 
 # **Getup Waveshine**
 Things such as the grass on FOD make you elevated. This means Fox can't get up -> waveshine you there if you pay attention. Don't let him! Same idea if you get shined when you're airborne 
 
-gif:https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0039176487479d1a9b5fe.gif,https://media.cookbook.gg/60f48566a9fa0602242693f5/64bffa7b76487479d1a9b485.gif
+![](https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0039176487479d1a9b5fe.gif)
+![](https://media.cookbook.gg/60f48566a9fa0602242693f5/64bffa7b76487479d1a9b485.gif)
 
 # **Forward Throw Edge Guards**
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb96.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb9e.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb96.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb9e.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb9a.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb9a.gif)
 
 # **Forward Throw Edge Guards Mid Percents**
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9edd.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ede.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9edd.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ede.mp4
 
 # **DSDI vs Fox Uair Tech Chases at Low %**
 DI near the edge of a platform and either tech in place, or miss tech and get up attack/normal get up. Then input DSDI (towards the edge of the platform you're closer to with the grey stick, and down on the c stick simultaneously). The 2nd gfy is only possible in TAS I'm told
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c1376487479d1a9b9f7.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ee0.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c1376487479d1a9b9f7.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ee0.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c1376487479d1a9b9f6.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01c1376487479d1a9b9f6.gif)
 
 # **Side B Examples**
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ee1.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bba2.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ee1.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bba2.gif)
 
 # **Normal Getup Waveshine**
 example of practical "forbidden sdi" to counter normal get up -> waveshine kills
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bbae.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bbae.mp4
 
 # **Uthrow Dash Attack**
 
-vid:https://www.youtube.com/watch?v=XyxprocdlfQ
+https://www.youtube.com/watch?v=XyxprocdlfQ
 
 # **Without a Double Jump**
 When without a DJ, your options are limited. Recognize when you can counterhit uair and spam that out of hitstun when it's possible!
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bba4.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bba4.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bba3.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bba3.mp4
 
 # **Recovering from Shine Near a Wall**
 Just showing how you can recover from a shine near the wall on YS. Note that you also wanna mix in WJ aerial sometimes (usually uair or bair) to stage spike people who aren't careful in addition to just immediately recovering. Jabs were supposed to be turnaround uaft i think
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c83e70413ddee2b9ee6.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c83e70413ddee2b9ee6.mp4
 
 # **ASDI up vs Fox FH Uair When on Top Platform**
 
-vid:https://www.youtube.com/watch?v=JYm3z1M4JP8
+https://www.youtube.com/watch?v=JYm3z1M4JP8
 
 # **Stomp ASDI Up on Fox FH Uair on Top Platform**
 
-vid:https://www.youtube.com/watch?v=lC9UEhpcU2w
+https://www.youtube.com/watch?v=lC9UEhpcU2w
 
 # **Escaping Up Throw**
 If Fox uthrows you on FD, don't DJ necessarily. Just wiggle out and you won't have to tech! This way, you can avoid losing your DJ and getting tech chased. Previously on Slippi this was slightly unreliable without wiggling the stick like crazy. Now it's consistent! This is extra important since uthrow usmash from Fox usually catches our DJ out, leaving us in a combo without a DJ
@@ -89,11 +98,13 @@ Escaping fox uthrow punish flowchart: please note that wiggling out is now relia
 
 `37%+:` Uthrow nair combos and knocks down, DI for an edgecancel or to minimize the punish
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c83e70413ddee2b9ee5.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb9c.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c83e70413ddee2b9ee5.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb9c.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ee3.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb9d.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ee3.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bb9d.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bba5.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bba5.gif)
 
 # **Falcon Wiggle out Frames on Fox Upthrow**
 You have to input the wiggle out (smash turn) on the last frames before landing.
@@ -107,7 +118,7 @@ Make sure to reference the above setchi video to make this much more doable!
 | `4-10%` | **2f** | _in/out_ |
 | `4-10%` | **4f** | _none_ |
 
-vid:https://www.youtube.com/watch?v=B6wOKdGjAxs
+https://www.youtube.com/watch?v=B6wOKdGjAxs
 
 # ** Amsah Tech Waveshine Usmash at low %** 
 To be clear, you can tech it regardless of if he waveshines into it at low %, but the waveshine gives you a lot of time to recognize what's going on
@@ -116,12 +127,12 @@ need to retest exact %s for tech in place and put here
 
 it's 26% prehit if unstaled for the tech roll, but you wanna tech in place when you can since that leads to a guaranteed grab!
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ee4.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ee4.mp4
 
 While still riskier than sliding off, if you do want to jump out of his uthrow and be safe vs an uair read, jump up and away like this! 
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ee2.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c02c82e70413ddee2b9ee2.mp4
 
 Slide off whenever you can!
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bbb0.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0202276487479d1a9bbb0.mp4

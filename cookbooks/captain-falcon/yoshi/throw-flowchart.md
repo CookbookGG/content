@@ -13,11 +13,11 @@
 | `121-135%` | **Uthrow Dash FH DJ Uair** | _away_ |
 | `80-105%` | **Uthrow Dash FH Knee** | _away_ |
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c026d176487479d1a9bdba.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c026d176487479d1a9bdba.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c026d176487479d1a9bdbb.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c026d176487479d1a9bdbb.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c026d176487479d1a9bdbc.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c026d176487479d1a9bdbc.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c026d176487479d1a9bdbd.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c026d176487479d1a9bdbd.mp4
  

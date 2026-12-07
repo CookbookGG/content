@@ -1,4 +1,4 @@
-vid:https://youtu.be/ztP-ZZ2C1LQ
+https://youtu.be/ztP-ZZ2C1LQ
 
 This is faster than Hax dashing, and I believe is the fastest ledge refresh in the game. Unfortunately, you only get one shot at it. Still, this is a gamechanger in many matchups, such as when edgeguarding a low Marth.
 
@@ -12,8 +12,8 @@ This one uses airdodge in place instead.
 - Tether
 - Reel in
 
-vid:https://youtu.be/4QeN-cPZbHE
+https://youtu.be/4QeN-cPZbHE
 
 Finally, here's a video from Violence demonstrating the timing of the Grapple retraction with the success rate of getting a sweetspot:
 
-vid:https://www.youtube.com/watch?v=o0wXyRXPytw&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=26
+https://www.youtube.com/watch?v=o0wXyRXPytw&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=26

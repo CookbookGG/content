@@ -12,13 +12,13 @@ If Ganon does manage to tech the dtilt, if spaced half decently you will be too 
 
 I recently realized that you can just double down tilt Ganon Up-B instead of letting him walltech>Up-B the first dtilt. If you double dtilt there is little to no risk in doing so, as if Ganon Up-B’s too early he’ll be locked out of teching the second dtilt and he’ll still get hit without you getting hugged. Walltech bair will still not reach you either. This greatly improves the efficiency of the edgeguard, and it works against Falcon as well. Examples below:
 
-gif:https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64c018e876487479d1a9b8ed.mp4
+https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64c018e876487479d1a9b8ed.mp4
 
-gif:https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64c018e876487479d1a9b8eb.mp4
+https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64c018e876487479d1a9b8eb.mp4
 
-gif:https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64c018e876487479d1a9b8ec.mp4
+https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64c018e876487479d1a9b8ec.mp4
 
-gif:https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64c018e876487479d1a9b8ee.mp4
+https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64c018e876487479d1a9b8ee.mp4
 
 If Ganon Up-B’s early, you have to time the dtilt a bit differently but you can still hit him before he can hug you. Again, this timing comes with practice.
 
@@ -30,7 +30,7 @@ If Ganon goes too low to get onstage, you grab ledge and let him fall to his doo
 
 Now, if he tries recovering high, you still have plenty of answers to that. Here are some examples:
 
-gif:https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64c018e876487479d1a9b8ea.mp4
+https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64c018e876487479d1a9b8ea.mp4
 
 
 These are a bit flashier than necessary, but I’m sure you get the idea.

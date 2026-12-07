@@ -2,7 +2,7 @@ Many characters have learned that Samus is weaker against run up shield because 
 
 This works really well on Falco, but can also get some other characters. 
 
-vid: https://youtu.be/TCgB0HErGnw
+https://youtu.be/TCgB0HErGnw
 
 You have to run and then crouch (run cancel) and press B while continuing to hold straight down. 
 

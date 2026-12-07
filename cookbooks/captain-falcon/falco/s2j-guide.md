@@ -1,2 +1,2 @@
 
-vid:https://www.youtube.com/watch?v=VDI9fJi1gHY
+https://www.youtube.com/watch?v=VDI9fJi1gHY

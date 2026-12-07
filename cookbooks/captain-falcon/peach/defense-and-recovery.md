@@ -1,15 +1,16 @@
 ## **Vs Upthrow Dash Attack Near Ledge**
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad7.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad7.mp4
 
 ## **Vs Peach Uthrow Near Platforms**
  Simply DI near the edge of a platform and tech in place. Then, DSDI. If she uairs, you'll slide off. She doesn't have time to land and grab
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bada.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bada.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bada.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad5.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bada.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad5.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad4.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad4.gif)
 
 ## **Peach Uthrow Chaingrab Info**
 If you get grabbed past 4/5%, DI to centre stage and take their uthrow nair at the 82/86 mark. DI straight up to avoid crossup mixups however you can DI up and in on the nair for a better recovery
@@ -28,17 +29,18 @@ If you get grabbed past 4/5%, DI to centre stage and take their uthrow nair at t
 
 On falcon, Peach doesn't have time to DJ land grab tech in place until higher %s, so these techniques are really good to get out of her punishes.
 
-vid:https://www.youtube.com/watch?v=ZjMY3eLmBGo&ab_channel=Setchi
+https://www.youtube.com/watch?v=ZjMY3eLmBGo&ab_channel=Setchi
 
 If you're unable to get to the end of a platform, a fun thing to try out is spot dodging sometimes. Some outcomes modeled here
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad3.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad6.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad3.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad6.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad8.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01e1076487479d1a9bad8.mp4
 
-vid:https://youtu.be/Rw7BQ2SD5tM
+https://youtu.be/Rw7BQ2SD5tM
 
 ## **Peach dsmash on Falcon shield (read description)**
 
-vid:https://www.youtube.com/watch?v=NP2Q7psl82A&ab_channel=Setchi
+https://www.youtube.com/watch?v=NP2Q7psl82A&ab_channel=Setchi
 

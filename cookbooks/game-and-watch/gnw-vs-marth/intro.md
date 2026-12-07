@@ -24,10 +24,10 @@ For this matchup, it is important to know and work around the most important too
 - Neutral B: Gimmicky kill move. Mostly practical against weak shield and weak edgeguard use, but other moves does the job well enough for Marth.
 Other unlisted moves does not mean they are not important
 
-gif:https://imgur.com/lzM3R0b
+https://i.imgur.com/lzM3R0b.mp4
 
 It is very easy to die off of a single interaction if you don't pay attention to your resources (double jumps, drift) against a Marth that spaces his moves well. Careful maneuvers around the Marth is necessary in neutral, and even more necessary at disadvantage or at high percent.
 
-gif:https://imgur.com/xUf4HPP
+https://i.imgur.com/xUf4HPP.mp4
 
 The Marth doesn't even have to go offstage to make a successful edgeguard most of the time. One wrong upb from GnW is enough for a stock to be erased at mid percent because of downtilt, which sends gnw at an horrible angle.

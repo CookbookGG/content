@@ -4,13 +4,13 @@ First things first, learn to ledge hop nair! The key is to be holding forward as
 
 A lot of people have trouble fast falling to ledge after a reverse ledge dash. Something that makes it much easier is that the fast fall, or down input, buffers for a few frames. This means you can tap down before you’re offstage then have a bunch of time to let go before you go past the ledge so you can grab it
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9ef.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9ef.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9ec.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9ec.mp4
 
 ![](https://cdn.discordapp.com/attachments/730133250109997138/730133569732608142/proxy.png)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9ee.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9ee.mp4
 
 Throws dont affect ur x pos, do u can do throw to pivot drop 
 other moves which dont affect x axis:
@@ -21,7 +21,8 @@ Upsmash
 Downsmash
 Taunt
 All aeria
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9f1.mp4
+
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9f1.mp4
 
 EASY NIL set up for GCCs
 
@@ -32,16 +33,16 @@ EASY NIL set up for GCCs
 5-Drop for 2, fast fall for 2
 6-Drop for 2, fast fall for 3
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9ed.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9ed.mp4
 
-vid:https://cdn.discordapp.com/attachments/798872276245807134/817815991609327697/2021-03-06_12-46-16.mp4
+https://cdn.discordapp.com/attachments/798872276245807134/817815991609327697/2021-03-06_12-46-16.mp4
 
 
 on yoshi's there is WAY more leniancy, if you're gonna do this anywhere do it here
 
-vid:https://cdn.discordapp.com/attachments/798872276245807134/817821272997363762/2021-03-06_13-04-41.mp4
+https://cdn.discordapp.com/attachments/798872276245807134/817821272997363762/2021-03-06_13-04-41.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9f0.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bf676487479d1a9b9f0.mp4
 
 
 same inputs, but almost all of them work and are actionable way sooner

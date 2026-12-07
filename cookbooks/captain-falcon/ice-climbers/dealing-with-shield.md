@@ -9,9 +9,9 @@ If you immediately uthrow Popo, it'll hit Nana before she's able to shield. You 
 
 If you grab Nana though, then you're kinda **ed
 
-vid:https://youtu.be/F7WyRJrHpv8
+https://youtu.be/F7WyRJrHpv8
 
-vid:https://youtu.be/-sq_Xd2fc14
+https://youtu.be/-sq_Xd2fc14
 
-vid:https://youtu.be/w8dvAKvjITc
+https://youtu.be/w8dvAKvjITc
  

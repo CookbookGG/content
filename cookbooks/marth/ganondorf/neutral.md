@@ -12,7 +12,7 @@ Also watch out for tricksies with waveland grab and ftilts and jabs. Learn the s
 
 ASDI Down vs Jab
 
-vid:https://youtu.be/dnuaZkQyokg
+https://youtu.be/dnuaZkQyokg
 
 First attempt shows how Marth's ASDI down causes too much pushback for Marth to be able to grab Ganon out of his jab
 

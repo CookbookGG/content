@@ -6,4 +6,4 @@ It can be kind of fun to downthrow a spacie and then grab their tech roll 4 time
 
 Might have a niche use to have it activated against a Marth that just really loves dashing back. 
 
-vid:https://youtu.be/HN8A_x7Iukg
+https://youtu.be/HN8A_x7Iukg

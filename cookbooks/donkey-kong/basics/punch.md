@@ -3,7 +3,8 @@
 
 Charging punch can be broken down into two parts: the startup and the loop.
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc53.mp4,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc4d.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc53.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc4d.mp4
  
 Every time you charge punch you go through a 8 frame startup animation called SpecialNStartup. Punch cannot be charged during SpecialNStartup. After SpecialNStartup is complete, DK will enter SpecialNLoop. Each loop takes 12 frames, and charges are stored every 12 frames. DK can store a maximum of 10 charges.
 
@@ -44,7 +45,8 @@ To learn more about it's applications, read the Punch Cancels section.
 
 Punches can either be charged or uncharged. Note that uncharged punches don't have invincibility. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc52.gif,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc50.gif
+![](https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc52.gif)
+![](https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc50.gif)
 
  Each level, or wind, of punch has different properties. Fully charged punches also have an aerial version. 
 
@@ -88,7 +90,8 @@ gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc52.
 
 Note that Melee decides whether a punch is aerial or grounded when it hits the opponent. So, if you start punch in the air, land, then hit the opponent, it will have the properties of a grounded punch. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021df76487479d1a9bc5a.mp4,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc4e.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021df76487479d1a9bc5a.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc4e.mp4
 
 ### Miscellaneous
 
@@ -100,11 +103,12 @@ Punch has a foot hitbox for reasons I don't know and dare not question.
 
 ### Tech chasing
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc4f.mp4,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021df76487479d1a9bc58.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc4f.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021df76487479d1a9bc58.mp4
 
 Note that uncharged punches are better for tech chasing because every hitbox is strong which lets you cover more space. This is especially important when it comes to tech chasing on platforms. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc54.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc54.mp4
 
 Tech chasing with punch on platforms is underdeveloped, and more research needs to be done on it's effectiveness, but early tests are promising. 
 
@@ -112,17 +116,19 @@ Tech chasing with punch on platforms is underdeveloped, and more research needs 
 
 DK can combo into fully charged punch. Character specific confirms will be listed in their respective character guides. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc51.mp4,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021df76487479d1a9bc57.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc51.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021df76487479d1a9bc57.mp4
 
 DK can also combo into uncharged punch. They can be much more powerful than a normal punch, but are situational and are harder to time. More research needs to be done into uncharged punch confirms. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc55.mp4,https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc56.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc55.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021de76487479d1a9bc56.mp4
 
 ### Neutral
 
 Punch is great at calling our your opponent's movement whether that be a bad approach, whiffed move, or dash back. It's also one of DK's only good forward facing options. 
 
-gif:https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021df76487479d1a9bc59.mp4
+https://media.cookbook.gg/618998853f42e59ec319e2f1/64c021df76487479d1a9bc59.mp4
 
 I'll post more examples when I find them. 
 

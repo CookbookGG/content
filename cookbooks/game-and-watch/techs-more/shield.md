@@ -15,11 +15,11 @@ Shield angling is a "decent" answer to the most problematic aspect of gnw that i
 ![Shield angled above](https://cdn.discordapp.com/attachments/434937544774385666/1182936199871090798/image.png?ex=6586822f&is=65740d2f&hm=76ac022abefe26d3d5d447a8d011f57171fadfe675a0b7ed8d4ff5a028f731ab&) 
 for example, shield angling above gnw is practical to cover his head temporarily. as you can see, his upper body is completely alright with a normal shield when angled above. It assures a good defensive response against situations like shield drop aerials, landing down airs, or any straight hits from above. In consequence, it can alterate some sequences that are usually worst for GnW, although any positions in which gnw is pressured is a huge deficit for gnw.
 
-gif:https://cdn.discordapp.com/attachments/434937544774385666/1182947683938336829/GnW_Shield_angling_SC1.gif?ex=65868ce1&is=657417e1&hm=26f2c24eab6e096ff6510601827d769f2703001cfda018731e320c3f952c1323&
+![](https://cdn.discordapp.com/attachments/434937544774385666/1182947683938336829/GnW_Shield_angling_SC1.gif?ex=65868ce1&is=657417e1&hm=26f2c24eab6e096ff6510601827d769f2703001cfda018731e320c3f952c1323&)
 
 Shield angled forward/down forward allows you to block direct attacks from the front without being clipped from GnW's hands and feet.
 
-gif:https://cdn.discordapp.com/attachments/434937544774385666/1182940806936547378/Untitled_video_-_Made_with_Clipchamp.gif?ex=6586867a&is=6574117a&hm=0e67dbbd6d3d57783a25ac171a4584de09aea795f4ccb0f2ab5ea99f95c16628&
+![](https://cdn.discordapp.com/attachments/434937544774385666/1182940806936547378/Untitled_video_-_Made_with_Clipchamp.gif?ex=6586867a&is=6574117a&hm=0e67dbbd6d3d57783a25ac171a4584de09aea795f4ccb0f2ab5ea99f95c16628&)
 
 With the use of GnW' normal shield, it enables his out of shield game. This aspect has been ignored because of his primary weaknesses in the subject, but it is as important as any out of shield options. 
 Game & Watch out of shield dtilt and jab are pretty good options out of shield that can be use with grab and up b. The former is enabled with the fact that all characters can wavedash out of shield and Jump cancel to enable his grab out of his shield' range.

@@ -8,5 +8,5 @@
 
 ## Videos
 
-vid:https://www.youtube.com/watch?v=E6PagsL9_hU
+https://www.youtube.com/watch?v=E6PagsL9_hU
  

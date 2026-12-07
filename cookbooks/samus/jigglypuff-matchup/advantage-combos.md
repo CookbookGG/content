@@ -1,6 +1,6 @@
 ## Nair to Chargeshot
 
-vid: https://youtu.be/RJvAg1H7Ucc
+https://youtu.be/RJvAg1H7Ucc
 
 In air-to-air combat, you can fast fall a nair onto a jumping puff, you can jump and chargeshot to hit a puff that does not DI. 
 

@@ -14,4 +14,4 @@ Per IKD, when full DI away dies to usmash:
 Meaning that optimal punish after forcing Marth to land on stage using something like a stall or marth killer probably becomes ledge hop single hit drill shine usmash around 7-8% before this on each of these maps unstaled as single single hit drill shine does about 7-8% 
 
 
-gif: https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0042076487479d1a9b61a.mp4 
+https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0042076487479d1a9b61a.mp4

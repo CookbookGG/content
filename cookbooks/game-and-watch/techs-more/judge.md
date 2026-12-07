@@ -37,7 +37,7 @@ So, how does it work? Well...
 
     (The banned numbers at the start are 1 and 2.)
 
-gif:https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjE5c3ZjMWpvazB1ZHA4ejFqeGEybGF1MW5zazlkcXpodmN6eHQ1bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2PL2rRNZutxKhUE8uj/giphy-downsized-large.gif
+![](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjE5c3ZjMWpvazB1ZHA4ejFqeGEybGF1MW5zazlkcXpodmN6eHQ1bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2PL2rRNZutxKhUE8uj/giphy-downsized-large.gif)
 
 ===================================================================
 
@@ -68,7 +68,7 @@ Note how the numbers shift as they're banned, even though I should be getting th
 
     (Keep in mind that this frozen seed is supposed to result in a 6):
 
-gif:https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHI4MmpiM3g2OWljcTUwYWh3dmh5eDB2aGNhYXR2aHc1MG9mZmQzOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YQpG20Qx2FJiw8QSnr/giphy.gif
+![](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHI4MmpiM3g2OWljcTUwYWh3dmh5eDB2aGNhYXR2aHc1MG9mZmQzOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YQpG20Qx2FJiw8QSnr/giphy.gif)
 
 ===================================================================
 

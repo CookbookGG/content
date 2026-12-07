@@ -6,13 +6,13 @@ Please DO NOT waste time firing off pointless missiles as Peach floats high out 
 
 If Peach is ledge refreshing with her UpB, you have some options:
 
-vid: https://youtu.be/CX-p8C_Q92o
+https://youtu.be/CX-p8C_Q92o
 
 Peach's hand is vulnerable for a few frames above the ledge, and is punishable with DFSmash, Dtilt, Dsmash, etc. This is reactable on audio cue. The hard part is that if you get to close, you could get hit with the UpB startup. So it's better to wavedash back, and then walk forward and Dsmash or DFSmash on reaction.
 
 ## Peach is on ledge
 
-vid:https://youtu.be/Fpk8oCdzcao
+https://youtu.be/Fpk8oCdzcao
 
 A spaced uptilt beats many of Peach's options off of ledge. However, if she lets go and double jumps, you'll miss. 
 
@@ -22,5 +22,5 @@ The only option this doesn't cover is if she rolls. You can hard read with a dai
 
 If Peach is ledge refreshing with her UpB, you have some options:
 
-vid: https://youtu.be/CX-p8C_Q92o
+https://youtu.be/CX-p8C_Q92o
 

@@ -1,4 +1,4 @@
-vid: https://youtu.be/VJOGsXEPqkI
+https://youtu.be/VJOGsXEPqkI
 
 Link's UpB can feel pretty tough to guard, but there are ways to get hits. 
 

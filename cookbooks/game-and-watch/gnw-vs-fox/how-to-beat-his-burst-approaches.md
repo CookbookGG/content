@@ -3,7 +3,7 @@ The first step to gain ground against fox is to beat his approaches. No matter t
 + Short & Full Hop Nair > Shine
 --
 
-gif:https://cdn.discordapp.com/attachments/434937544774385666/1123704526122274856/Cookbook_Fox_ShNairShine_approach.gif
+![](https://cdn.discordapp.com/attachments/434937544774385666/1123704526122274856/Cookbook_Fox_ShNairShine_approach.gif)
 
 This is the most common approach option of all foxes in the game. Fast, set up for tech chases on hit, and shine will always knock down game and watch because of his light weight. With that being said, you could wonder how to beat this consistent option then?
 

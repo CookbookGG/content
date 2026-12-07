@@ -2,13 +2,13 @@ Chaingrabs are an important part of Game & Watch gameplans against fastfallers. 
 
 # Spacies
 
-gif:https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExb20wczBlN2d3Y2lwMGk5NXRybTFnZW5nNzJxOWdoM2c1emx4NHVzZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4mWaQuto7ZY1rbrADG/giphy-downsized-large.gif 
+![](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExb20wczBlN2d3Y2lwMGk5NXRybTFnZW5nNzJxOWdoM2c1emx4NHVzZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4mWaQuto7ZY1rbrADG/giphy-downsized-large.gif)
 
 The goal is to upthrow until you feel comfortable reacting to d-throw, and then D-throw until upthrow nair kills (UpThrow > Dthrow > Upthrow Nair kill confirm)
 Fox - 117%
 Falco - 126%
 
-gif:https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjBkYmxhZmY4MmtsdG1memJpZXU1ZG44bG1mMXJjMnlxMWJlcWU0NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LKQixF5b8IDsDy1dPe/giphy.gif
+![](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjBkYmxhZmY4MmtsdG1memJpZXU1ZG44bG1mMXJjMnlxMWJlcWU0NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LKQixF5b8IDsDy1dPe/giphy.gif)
 
 Upthrow remains real on full away DI until mid 40%, while d-throw is real from 0-death
 

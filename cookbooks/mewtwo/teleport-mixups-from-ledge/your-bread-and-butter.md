@@ -4,7 +4,7 @@ Mewtwo is a bit of a mess when it comes to the ledge - while they don't have a u
 ## **Option 1: Gasp Teleport**
 This is your teleport to center, the main teleport option you want to use. When done optimally, it acts as your main threat against ledge-trapping opponents and serves as a basis for other mix-ups.
 
-gif:https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d1176487479d1a9ba5e.mp4
+https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d1176487479d1a9ba5e.mp4
 
 Teleporting onto the stage results in a very slow landing animation, but teleporting right above the ground then landing gives only one frame of lag, resulting in nearly instant actionability!
 
@@ -30,7 +30,7 @@ Mewtwo's ledgedash is bad. While it is technically possible to shield before run
 
 Mewtwo can uniquely threaten space very far away with teleport. Because of this, opponents have to go far from the ledge to cover that option. This gives you space to ledgedash onto stage for free - it doesn't even have to be that fast!
 
-gif:https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d1176487479d1a9ba5d.mp4
+https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d1176487479d1a9ba5d.mp4
 
 _(PewPewU chooses to cover teleport, letting Zoma ledgedash on the right side)_
 

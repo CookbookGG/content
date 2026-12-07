@@ -87,38 +87,40 @@
 ## Acting out of crouch
 If you're missing CC -> knee/stomp on get up attack, remember you can simply side b! it's a lot easier 
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde7.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde7.gif)
 
 acting out of cc can be super quick
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde8.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde8.gif)
 
 ## Stomp missed tech
 
 To get your stomp on a missed tech to "pop up" the opponent, you have to do it in the first few or the last few frames of their missed tech since they are bouncing (i.e. you just slam them into the ground) in between those times. At first it's a tough timing but eventually becomes second nature!
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde9.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde9.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde5.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde6.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde5.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde6.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bc076487479d1a9b9e5.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde4.mp4 
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bc076487479d1a9b9e5.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0273476487479d1a9bde4.mp4
 
 
 ## Tech animations
 
-gif:https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c02c1ee70413ddee2b9df7.gif
+![](https://media.cookbook.gg/6103fbf880e7bd37811dc225/64c02c1ee70413ddee2b9df7.gif)
 
-gif:https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8c9.gif
+![](https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8c9.gif)
 
-gif:https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8c8.gif
+![](https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8c8.gif)
 
-gif:https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8cc.gif
+![](https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8cc.gif)
 
-gif:https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8ca.gif
+![](https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8ca.gif)
 
-gif:https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8cd.gif
+![](https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8cd.gif)
 
-gif:https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8cb.gif
+![](https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8cb.gif)
 
-gif:https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8c7.gif
+![](https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0189576487479d1a9b8c7.gif)
 

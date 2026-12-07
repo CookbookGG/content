@@ -40,13 +40,13 @@ With proper timing and prediction, all of these tools are useful but NAIR is sti
 
 However, you do not want to only wait and use your moves to edgeguard marth. The universal way to edgeguard marth better is, of course, to grab the ledge before him.
 
-gif:https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNG9zNW03dnE5NjVjemh3cm1kZWl0ZGQ5a2loMGUxNGdnM3l4ZHcxbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HGmdGdXg1cDz8iUK4y/giphy.gif
+![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNG9zNW03dnE5NjVjemh3cm1kZWl0ZGQ5a2loMGUxNGdnM3l4ZHcxbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HGmdGdXg1cDz8iUK4y/giphy.gif)
 
 Although it might be difficult and way harder than other top tiers recovery, Marth upb can still be vulnerable to ledge hog no matter the character. 
 
 Low recoveries can be covered by the aerials mentioned above, but it is mostly useful to use Nair against marth.
 
-gif:https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXNxYmpxODM4dmJxemNmNzdjcnliZ3JwOHVjNGE0enc2eHBtbW9hciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/0wefaHsFwEc1xTileF/giphy-downsized-large.gif
+![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXNxYmpxODM4dmJxemNmNzdjcnliZ3JwOHVjNGE0enc2eHBtbW9hciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/0wefaHsFwEc1xTileF/giphy-downsized-large.gif)
 
 In this case, GIMT cover preeemptive marth upB with Nair. Notice that he gets hit by upb and still hit a nair. That is because he is at low percent, which allows him to pressure marth in his disadvantageous situation. Which brings me to my next advice.
 

@@ -1,4 +1,4 @@
-vid:https://youtu.be/vm1sXiKAh-Q
+https://youtu.be/vm1sXiKAh-Q
 
 On top platform, you can light shield facing away at the edge, and getting attacked will push you off, where you can then back-air immediately. 
 

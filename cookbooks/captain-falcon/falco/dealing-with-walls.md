@@ -14,17 +14,21 @@ common dd grab on ac bair situations shown. For example, it's a good option afte
 
 ![](https://cdn.discordapp.com/attachments/729843637252259971/729843741464068147/bair4.jpg)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0c.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd09.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0c.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd09.mp4
 
 How to punish someone who utilts just outside aerial range when you jump, the most common usage in neutral (neutral jump knee/stomp -> drift forward)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd10.gif,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0e.gif
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd10.gif)
+![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0e.gif)
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0f.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0f.mp4
 
 # Advanced
 stutter step knee, hard callout on walls. good after missed tech chases since sheiks will ftilt, falcos bair/utilt etc 
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0a.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0b.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0a.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0b.mp4
 
-gif:https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd11.mp4,https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0d.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd11.mp4
+https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248f76487479d1a9bd0d.mp4
