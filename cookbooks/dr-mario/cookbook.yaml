@@ -3,7 +3,7 @@ banner: https://cdn.discordapp.com/attachments/245266673551015937/10448760749427
 guides:
   - slug: faq
     title: Faq
-  - slug: meat--potoes
+  - slug: meat-potatoes
     title: Meat Potoes
   - slug: the-spice-cabinet
     title: The Spice Cabinet
@@ -19,7 +19,3 @@ guides:
     title: Jigglypuff
   - slug: captain-falcon
     title: Captain Falcon
-  - slug: peach
-    title: Peach
-  - slug: ice-climbers
-    title: Ice Climbers
