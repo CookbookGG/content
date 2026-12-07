@@ -1,7 +1,10 @@
 {
   "yaml.schemas": {
     "https://raw.githubusercontent.com/CookbookGG/content-tools/v1/schemas/cookbook.schema.json": "cookbooks/*/cookbook.yaml",
-    "https://raw.githubusercontent.com/CookbookGG/content-tools/v1/schemas/item.schema.json": "cookbooks/*/*/*.yaml",
+    "https://raw.githubusercontent.com/CookbookGG/content-tools/v1/schemas/item.schema.json": [
+      "cookbooks/**/*.yaml",
+      "!cookbooks/*/cookbook.yaml"
+    ],
     "https://raw.githubusercontent.com/CookbookGG/content-tools/v1/schemas/redirects.schema.json": "redirects.yaml"
   }
 }
