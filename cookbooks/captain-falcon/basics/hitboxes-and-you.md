@@ -46,8 +46,6 @@ This shows the same stomp covering both roll and dash shffls
 
 This is really important for using stomp to get your hands on otherwise slippery players. Here's an example vs Marth who has just done an AC nair in a spot where Falcon is not able to true punish it from. The same stomp beats dash attack, wd dtilt or dash through. This is just an example, the idea of covering multiple options with the same move is an important concept to understand!
 
-https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9ca.gif https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d1.gif  https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9cb.gif
-
 ![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9ca.gif)
 
 ![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01bad76487479d1a9b9d1.gif)
