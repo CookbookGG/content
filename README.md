@@ -16,6 +16,8 @@ Slugs (folder and file names) are lowercase letters and digits separated by sing
 `cookbook.yaml`:
 - `title` (required)
 - `banner` (URL)
+- `avatar` (URL; square icon shown in the sidebar rail, initials are shown when missing)
+- `hidden` (boolean, default `false`; a hidden cookbook is built and reachable by direct URL but not listed in the sidebar rail, the sitemap, or the root redirect, and is marked `noindex`)
 - `description` (max 300 characters)
 - `guides`: list of `{ slug, title }`
 
