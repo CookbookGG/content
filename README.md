@@ -57,6 +57,18 @@ A listed `title` overrides the folder or page title for root-level items. `order
 
 Unknown yaml fields are errors. A `.yaml` file needs a sibling `.md` page or a folder with the same name.
 
+## Media
+
+- Put a media URL on its own line, with a blank line before and after.
+- Images (`.gif .png .jpg .jpeg .webp .avif .svg`): `![description](url)`.
+- Videos (`.mp4 .webm .mov`): the bare URL. They play muted and looping when scrolled into view.
+- YouTube (`youtube.com/watch`, `youtu.be`, `shorts`): the bare URL. The site shows a thumbnail and loads the player only on click. `t=` and `list=` are kept.
+- Several URLs on consecutive lines, with no blank line between them, are shown together as one group.
+- Any other URL stays a link. Twitter, Twitch and streamable links are not embedded.
+- Prefer `media.cookbook.gg`. Discord CDN links expire.
+- A media failing to load shows a "Media unavailable" placeholder.
+- `gif:`, `vid:` and `tweet:` lines are rejected by the validator.
+
 ## Local development
 
 1. Clone this repo to `~/content`:
