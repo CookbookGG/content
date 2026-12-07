@@ -1,0 +1,11 @@
+title: Donkey Kong
+banner: https://i.imgur.com/fgncuiz.jpeg
+guides:
+  - slug: basics
+    title: Basics
+  - slug: marth
+    title: Marth
+  - slug: puff
+    title: Puff
+  - slug: falco
+    title: Falco
