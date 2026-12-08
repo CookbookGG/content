@@ -53,7 +53,7 @@ terms:
   - term: grab release
     definition: when DK releases an opponent from a normal grab
   - term: cargo
-    definition: the general cargo state
+    definition: the state where DK is carrying an opponent
   - term: grounded cargo release
     definition: when DK releases an opponent from cargo on the ground
   - term: aerial cargo release
