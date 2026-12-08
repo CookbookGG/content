@@ -74,3 +74,7 @@
   to: /fox/falco/chaingrab
 - from: /fox/fox/chaingrab
   to: /fox/falco/chaingrab
+- from: /fox/falcon/nair-in-place
+  to: /fox
+- from: /fox/falcon
+  to: /fox
