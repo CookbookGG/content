@@ -2,6 +2,8 @@
 
 Markdown and YAML for the cookbook site. Every push to `main` triggers a fresh static build.
 
+New here and just want to write a post or guide? Read [CONTRIBUTING.md](CONTRIBUTING.md). The rest of this file is the technical reference.
+
 ## Layout and fields
 
 ```
