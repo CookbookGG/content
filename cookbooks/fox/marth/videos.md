@@ -1,5 +1,7 @@
 ---
-order: 1
+order: 7
+title: Videos
+description: Videos on the Fox vs Marth matchup.
 ---
 https://youtu.be/Rlpm2hLxAwA
 

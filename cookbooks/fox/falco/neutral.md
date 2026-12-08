@@ -1,5 +1,7 @@
 ---
-order: 3
+order: 1
+title: Neutral
+description: 'Neutral vs Falco: approaching, the Goldilocks zone, dealing with uptilt and bair, and using platforms.'
 ---
 
 ## Approaching

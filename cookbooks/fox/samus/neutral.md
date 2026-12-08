@@ -1,5 +1,7 @@
 ---
-order: 2
+order: 1
+title: Neutral
+description: 'Neutral vs Samus: running shield, platforms, down tilt, handling her from above, kill percent and a g00siliak section.'
 ---
 
 ## Running Shield

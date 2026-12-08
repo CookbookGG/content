@@ -1,5 +1,7 @@
 ---
-order: 4
+order: 3
+title: Drills
+description: Drill video and clips on drill resets after missed techs, drilling airborne opponents, no fast fall drill and when not to drill shine.
 ---
 https://www.youtube.com/watch?v=_ctpRdcmDhY
 

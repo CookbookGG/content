@@ -1,5 +1,7 @@
 ---
-order: 6
+order: 2
+title: Frame data
+description: 'Fox move data: total frames, hit windows, IASA and invincibility for tilts, smashes, aerials, specials and movement options.'
 ---
 ## Jab
 

@@ -1,5 +1,7 @@
 ---
-order: 4
+order: 5
+title: Stages
+description: 'Fiction on stage choice vs Sheik: Battlefield, Fountain, Dreamland and more.'
 ---
 ## `Fiction` Stages
 

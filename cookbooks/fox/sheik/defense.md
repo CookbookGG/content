@@ -1,5 +1,7 @@
 ---
-order: 2
+order: 3
+title: Defense
+description: 'Fiction on Fox defense: wake up shine, getting out of the corner and mixing up options.'
 ---
 ## `Fiction` Fox Defense
 

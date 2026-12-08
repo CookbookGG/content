@@ -1,3 +1,8 @@
+---
+order: 1
+title: Neutral
+description: 'Fox ditto neutral: drill and fadeback drill, and why full hop is strong.'
+---
 ## Drill
 
 * Fadeback drill is a nice option to hold space with

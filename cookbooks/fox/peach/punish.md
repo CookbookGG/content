@@ -1,3 +1,8 @@
+---
+order: 2
+title: Punish
+description: 'Fox waveshine flowchart vs Peach by percent: grab, tilts, f smash and up smash kill percents per stage.'
+---
 
 ## Fox Peach Waveshine flowchart
 
