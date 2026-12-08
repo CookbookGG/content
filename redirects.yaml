@@ -68,3 +68,5 @@
   to: /donkey-kong/glossary
 - from: /mewtwo/basics/acronym-guide
   to: /mewtwo/glossary
+- from: /samus/intro-to-samus/acronyms
+  to: /samus/glossary
