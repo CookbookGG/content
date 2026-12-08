@@ -1,0 +1,23 @@
+intro: "Spend any time around melee people on Discord, or anywhere on the internet, and you'll see a LOT of acronyms. Here are some of the more common ones surrounding Samus that may not be universally known:"
+terms:
+  - term: SHFFMC
+    definition: Short Hop Fast Fall Missile Cancel
+  - term: AI
+    definition: Aerial Interrupt
+    caseSensitive: true
+  - term: FHAISD
+    definition: Full Hop Aerial Interrupt Shield Drop
+  - term: SWD
+    definition: Super Wavedash
+  - term: RTC
+    definition: Reaction Tech Chase
+  - term: CC
+    definition: Crouch Cancel
+  - term: NIL
+    definition: Non-Impact Landing
+    caseSensitive: true
+  - term: IDJ
+    definition: Instant Double Jump
+  - term: IG
+    definition: Instant Gravity
+    caseSensitive: true

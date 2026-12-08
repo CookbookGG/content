@@ -6,6 +6,7 @@ Markdown and YAML for the cookbook site. Every push to `main` triggers a fresh s
 
 ```
 cookbooks/<cookbook>/cookbook.yaml
+cookbooks/<cookbook>/glossary.yaml                      (optional glossary, see Glossary)
 cookbooks/<cookbook>/<page>.md                          (page at the cookbook root, optional frontmatter)
 cookbooks/<cookbook>/<folder>/                          (any directory is a folder)
 cookbooks/<cookbook>/<folder>.yaml                      (optional, next to the folder directory)
@@ -21,7 +22,7 @@ Nesting rules:
 - Pages may sit directly at the cookbook root, mixed with folders.
 - A page's URL is its path without `.md`: `cookbooks/fox/basics/shine/intro.md` is `/fox/basics/shine/intro`. A folder's URL, for example `/fox/basics/shine`, shows an overview of its contents.
 - Nesting is limited to 6 levels below the cookbook (folders plus the page file).
-- A folder and a page cannot share a name in the same directory (`shine/` and `shine.md` conflict). The root page name `cookbook` is reserved.
+- A folder and a page cannot share a name in the same directory (`shine/` and `shine.md` conflict). The root page names `cookbook` and `glossary` are reserved.
 
 Slugs (every folder and file name) are lowercase letters and digits separated by single hyphens: `^[a-z0-9]+(-[a-z0-9]+)*$`.
 
@@ -40,6 +41,7 @@ Page frontmatter (an optional `---` block at the top of the page `.md`; every fi
 - `authors` (list of strings)
 - `updated` (`YYYY-MM-DD`)
 - `draft` (`true` hides the page from the built site)
+- `glossaryLinks` (`false` stops glossary terms from being linked on this page)
 
 ```md
 ---
@@ -99,6 +101,7 @@ Frontmatter (unknown fields are errors):
 - `author` (required): a key of `authors.yaml`.
 - `tags`: up to 12 unique tags, default none.
 - `draft` (boolean): `true` hides the post from the built site.
+- `glossaryLinks` (boolean): `false` stops glossary terms from being linked in this post.
 
 ```md
 ---
@@ -127,6 +130,51 @@ Add a post:
 1. Add the author to `authors.yaml` if they are new.
 2. Create `posts/<cookbook>/<yyyy-mm-dd>-<slug>.md` with the frontmatter above and the body.
 3. Run the validator (see Local development) before pushing.
+
+## Glossary
+
+A cookbook can have one glossary: `cookbooks/<cookbook>/glossary.yaml`, next to `cookbook.yaml`. It becomes the page `/<cookbook>/glossary`, and every occurrence of a term in that cookbook's guides and posts becomes a link to its entry. Hovering or focusing a link, or tapping it once on a touch screen, shows the definition. The root names `glossary` (folder or page) are reserved. Cookbooks without a `glossary.yaml` have no glossary page.
+
+```yaml
+intro: Keeping a list of definitions for things I say in the guide.
+terms:
+  - term: SH
+    definition: Short Hop
+  - term: Wiggle
+    definition: You remain in a tumble animation even after exiting hitstun.
+    body: |
+      Longer text, shown only on the glossary page.
+    see: [basics/how-to-land]
+  - term: AI
+    definition: Aerial Interrupt
+    caseSensitive: true
+```
+
+Top-level fields (unknown fields are errors):
+- `intro` (optional, 1 to 600 characters, markdown): shown above the list on the glossary page.
+- `terms` (required, at least one entry).
+
+Fields of each entry:
+- `term` (required, 1 to 60 characters): the display name and the main form that is matched.
+- `aliases` (optional, up to 12 unique strings): other spellings and abbreviations. Irregular plurals go here.
+- `definition` (required, 1 to 280 characters, inline markdown): shown in the tooltip and as the first line on the glossary page. It must be one inline paragraph: no line breaks, no leading list, heading, quote or table marker, and not a bare URL.
+- `body` (optional, markdown): longer text shown only on the glossary page.
+- `see` (optional, up to 6): pages or folders of the same cookbook, written like `basics/how-to-land`. They show as "see also" links.
+- `slug` (optional, lowercase slug): the anchor of the entry. It defaults to the slugified `term`. Set it when a term is renamed, so old links keep working. Anchors must be unique in the cookbook and cannot start with `letter-`.
+- `caseSensitive` (boolean, default `false`): only match the exact spelling of the term and its aliases. Use it for acronyms that are ordinary words in lowercase (`AI`, `IG`, `NIL`).
+- `link` (boolean, default `true`): `false` keeps the entry on the glossary page but never links it in the text.
+
+Matching rules:
+- Whole words only, ignoring case unless `caseSensitive` is set. The longest form wins (`short hop` before `hop`).
+- Plurals are generated for the term and for every alias: `es` after a word ending in s, x, z, ch or sh, otherwise `s`.
+- Every form (term, alias or generated plural) belongs to exactly one entry in a cookbook, ignoring case. The validator reports duplicates.
+- Every occurrence is linked, in guide pages and posts. Text inside headings, links, code, media blocks, captions and image alt text is never linked.
+- A term is never linked on the glossary page itself.
+- Root-relative links (`/fox/basics/shine`) in `intro`, `definition` and `body`, and every `see` entry, must point to an existing cookbook, folder, page or glossary.
+
+Opt-outs: `glossaryLinks: false` in the frontmatter of a page or post, and `link: false` on a term.
+
+Guidelines: add cookbook jargon only (abbreviations and techniques), because every mention is linked. Keep definitions short, put the long explanation in `body`, and use `link: false` for common words that still deserve an entry. Terms that only make sense inside one page belong on that page, not in the glossary.
 
 ## Local development
 
