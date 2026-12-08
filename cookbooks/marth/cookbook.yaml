@@ -1,0 +1,14 @@
+title: Marth
+avatar: https://media.cookbook.gg/melee/marth.png
+hidden: true
+guides:
+  - slug: ganondorf
+    title: Ganondorf
+  - slug: sheik
+    title: Sheik
+  - slug: luigi
+    title: Luigi
+  - slug: falco
+    title: Falco
+  - slug: jigglypuff
+    title: Jigglypuff

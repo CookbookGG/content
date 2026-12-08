@@ -1,0 +1,12 @@
+title: Donkey Kong
+banner: https://i.imgur.com/fgncuiz.jpeg
+avatar: https://media.cookbook.gg/melee/donkey_kong.png
+guides:
+  - slug: basics
+    title: Basics
+  - slug: marth
+    title: Marth
+  - slug: puff
+    title: Puff
+  - slug: falco
+    title: Falco

@@ -1,0 +1,16 @@
+title: Game And Watch
+banner: https://styles.redditmedia.com/t5_3nguwi/styles/profileIcon_ngmz1qe54lz81.jpg?width=256&height=256&crop=256:256,smart&s=07ca25ab339d1d1a03eec14f1444ad1ec78c13be
+avatar: https://media.cookbook.gg/melee/game_and_watch.png
+guides:
+  - slug: basics
+    title: Basics
+  - slug: techs-more
+    title: Techs More
+  - slug: gnw-vs-fox
+    title: Gnw Vs Fox
+  - slug: gnw-vs-falco
+    title: Gnw Vs Falco
+  - slug: gnw-vs-marth
+    title: Gnw Vs Marth
+  - slug: gnw-vs-sheik
+    title: Gnw Vs Sheik

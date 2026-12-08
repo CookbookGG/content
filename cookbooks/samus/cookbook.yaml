@@ -1,0 +1,40 @@
+title: Samus
+banner: https://c.tenor.com/14Nt6WgJu6oAAAAC/samus-metroid.gif
+avatar: https://media.cookbook.gg/melee/samus.png
+guides:
+  - slug: intro-to-samus
+    title: Intro To Samus
+  - slug: samus-techniques
+    title: Samus Techniques
+  - slug: fox-matchup
+    title: Fox Matchup
+  - slug: falco-matchup
+    title: Falco Matchup
+  - slug: captain-falcon-matchup
+    title: Captain Falcon Matchup
+  - slug: sheik-matchup
+    title: Sheik Matchup
+  - slug: marth-matchup
+    title: Marth Matchup
+  - slug: jigglypuff-matchup
+    title: Jigglypuff Matchup
+  - slug: peach-matchup
+    title: Peach Matchup
+  - slug: samus-ditto
+    title: Samus Ditto
+  - slug: yoshi-matchup
+    title: Yoshi Matchup
+  - slug: pikachu-matchup
+    title: Pikachu Matchup
+  - slug: ganondorf-matchup
+    title: Ganondorf Matchup
+  - slug: luigi-matchup
+    title: Luigi Matchup
+  - slug: doctor-mario-matchup
+    title: Doctor Mario Matchup
+  - slug: zelda-matchup
+    title: Zelda Matchup
+  - slug: link-matchup
+    title: Link Matchup
+  - slug: young-link-matchup
+    title: Young Link Matchup

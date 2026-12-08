@@ -1,0 +1,19 @@
+title: Falco
+banner: https://c.tenor.com/2I5LOn1hkvUAAAAC/falco-lombardi.gif
+avatar: https://media.cookbook.gg/melee/falco.png
+hidden: true
+guides:
+  - slug: introduction
+    title: Introduction
+  - slug: basics
+    title: Basics
+  - slug: ditto
+    title: Ditto
+  - slug: vs-peach
+    title: Vs Peach
+  - slug: vs-fox
+    title: Vs Fox
+  - slug: vs-marth
+    title: Vs Marth
+  - slug: theory
+    title: Theory

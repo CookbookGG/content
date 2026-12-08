@@ -1,0 +1,36 @@
+title: Captain Falcon
+banner: https://i.ytimg.com/vi/LUIV9L-MbsE/maxresdefault.jpg
+avatar: https://media.cookbook.gg/melee/falcon.png
+guides:
+  - slug: faqs
+    title: Faqs
+  - slug: basics
+    title: Basics
+  - slug: miscellaneous
+    title: Miscellaneous
+  - slug: fox
+    title: Fox
+  - slug: falco
+    title: Falco
+  - slug: marth
+    title: Marth
+  - slug: sheik
+    title: Sheik
+  - slug: peach
+    title: Peach
+  - slug: falcon
+    title: Falcon
+  - slug: luigi
+    title: Luigi
+  - slug: samus
+    title: Samus
+  - slug: ganon
+    title: Ganon
+  - slug: yoshi
+    title: Yoshi
+  - slug: ice-climbers
+    title: Ice Climbers
+  - slug: pikachu
+    title: Pikachu
+  - slug: jigglypuff
+    title: Jigglypuff

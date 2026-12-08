@@ -1,1 +1,0 @@
-vid:https://youtu.be/sSzA2K5eGaw
