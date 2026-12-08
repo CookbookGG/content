@@ -124,4 +124,4 @@ Folder layout, every field, ordering rules and local development are in [REFEREN
 
 ## Stuck?
 
-Open an issue in this repo and describe what you tried.
+Ask in the [Discord](https://discord.gg/JYbF6uY5cW), or open an issue in this repo and describe what you tried.
