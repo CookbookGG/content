@@ -9,3 +9,9 @@ https://youtu.be/Fu-zkKQ-uS8
 
 https://www.youtube.com/watch?v=gGsxOlV8aBw
  
+
+## See also
+
+- [Marth edge guard](/fox/marth/edge-guard)
+- [KJH Fox Privilege series](/fox/misc/kjh-videos)
+- [Starter guides](/fox/misc/starter-guides)

@@ -204,3 +204,9 @@ Earliest FF: 12
 SH FF air time: 15
 
 ## 2nd jump earliest FF: 21
+
+## See also
+
+- [Drills](/fox/misc/drill-and-you)
+- [Starter guides](/fox/misc/starter-guides)
+- [Falco neutral](/fox/falco/neutral)

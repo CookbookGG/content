@@ -15,3 +15,8 @@ description: 'Fox waveshine flowchart vs Peach by percent: grab, tilts, f smash 
 - infinite shines if u want but this is the most effortless flowchart
 - while still being good
  
+
+## See also
+
+- [Peach neutral](/fox/peach/neutral)
+- [Frame data](/fox/misc/frame-data)

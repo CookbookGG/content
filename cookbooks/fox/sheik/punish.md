@@ -8,3 +8,8 @@ When Fox up throws Sheik to the platforms, he can cover tech in place with fullh
 
 Out of grab, Fox should always up throw upair. Sometimes they will SDI which might make Fox feel like he should bair, but you still should upair. It will work 90% of the time even against Sheiks that SDI, since there are still timing and spacing mixups Fox has. Sheik spamming jump will often get caught, and overall the outcomes from upair are much better for Fox than for Sheik.
  
+
+## See also
+
+- [Sheik neutral](/fox/sheik/neutral)
+- [Sheik defense](/fox/sheik/defense)

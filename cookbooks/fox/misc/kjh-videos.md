@@ -45,3 +45,10 @@ https://youtu.be/aoB2T-HTwjk
 
 https://youtu.be/DydlLxggSQU
  
+
+## See also
+
+- [Starter guides](/fox/misc/starter-guides)
+- [Falco videos](/fox/falco/videos)
+- [Marth videos](/fox/marth/videos)
+- [Samus videos](/fox/samus/videos)

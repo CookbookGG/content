@@ -68,3 +68,9 @@ On the flipside, Fox’s short hop dair in neutral is not as good against Sheik,
 If Fox wants to start a match with lasers, he should do what Fiction calls updown lasers. This just means drop through the platform with a laser, then fullhop double laser back onto the platform, and repeat. This can be infuriating for Fox’s opponent, and is a good tool for Fox when he’s not feeling very aggro. He doesn’t want to react to Sheik, but can just avoid her entirely using platforms. Typically Fox wants to use these lasers to get Sheik to reach a point where 1 is unreactable, and at that point you have your 1 and 3 mixup pattern.
 
 The only thing Sheik can do about this is standing needles, which requires a hard read. If Sheik commits to trying to needle Fox on the platform, Fox can just choose to run under her platform and upair her instead of continuing to laser.
+
+## See also
+
+- [Sheik punish](/fox/sheik/punish)
+- [Sheik defense](/fox/sheik/defense)
+- [Sheik stages](/fox/sheik/stages)

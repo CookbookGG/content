@@ -20,3 +20,8 @@ https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b573.mp4
 https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b574.mp4
 https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b575.mp4
  
+
+## See also
+
+- [Frame data](/fox/misc/frame-data)
+- [KJH Fox Privilege series](/fox/misc/kjh-videos)

@@ -55,3 +55,9 @@ https://media.cookbook.gg/60f48566a9fa0602242693f5/64bff74e76487479d1a9b405.mp4
 aerial on platform -> immediate shield drop bair is really useful. also, if they miss a down hold near the ledge you usually combo them to death, preferably into a below ledge shine
 
 https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0006376487479d1a9b570.mp4
+
+## See also
+
+- [Falco chaingrab](/fox/falco/chaingrab)
+- [Falco videos](/fox/falco/videos)
+- [Frame data](/fox/misc/frame-data)

@@ -17,3 +17,8 @@ Pokemon is Fox’s best stage, Fiction doesn’t spend a lot of time elaborating
 
 Yoshi’s is special, since you have to know the MU specifically on Yoshi’s. It’s great for Fox because he gets upair upair combos, wallride upb, very early kills off the top. He’s got the Moky (at 70% uthrow and if Sheik DIs to the side Fox can fullhop single hit fair up smash on a side platform to kill). However, Fox can’t do updown lasers and play the uninteractive game. On the flipside, the 1 and 3 mixup pattern is even stronger, because the entire stage is an unreactable mixup away.
  
+
+## See also
+
+- [Sheik neutral](/fox/sheik/neutral)
+- [Sheik defense](/fox/sheik/defense)

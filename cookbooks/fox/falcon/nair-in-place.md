@@ -21,3 +21,8 @@ https://media.cookbook.gg/60f48566a9fa0602242693f5/64c025bd76487479d1a9bd96.mp4
 https://media.cookbook.gg/60f48566a9fa0602242693f5/64c025bd76487479d1a9bd95.mp4
 
  
+
+## See also
+
+- [Frame data](/fox/misc/frame-data)
+- [Drills](/fox/misc/drill-and-you)

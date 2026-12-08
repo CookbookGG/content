@@ -68,3 +68,8 @@ when you're in center you can start drift back nairing instead of drift back dri
 When peach is at midish percents and mid air you can start nairing her if you think she's going to remain in float for a while. Follow up with utilt etc.
 grounded Utilt kills around 120ish on most stages. One spot you can use this well is when you're in shield, mainly in corner, wavedash towards utilt works great vs grounded opponents 
  
+
+## See also
+
+- [Peach punish](/fox/peach/punish)
+- [Drills](/fox/misc/drill-and-you)
