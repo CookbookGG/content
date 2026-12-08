@@ -66,3 +66,5 @@
   to: /captain-falcon/glossary
 - from: /donkey-kong/basics/dictionary
   to: /donkey-kong/glossary
+- from: /mewtwo/basics/acronym-guide
+  to: /mewtwo/glossary
