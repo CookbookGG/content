@@ -6,7 +6,7 @@ terms:
     definition: Aerial Interrupt
     caseSensitive: true
   - term: FHAISD
-    definition: Fullhop Aerial Interrupt Shield Drop
+    definition: Full Hop Aerial Interrupt Shield Drop
   - term: SWD
     definition: Super Wavedash
   - term: RTC
