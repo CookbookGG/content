@@ -70,3 +70,11 @@
   to: /mewtwo/glossary
 - from: /samus/intro-to-samus/acronyms
   to: /samus/glossary
+- from: /fox/falco/chaingrab
+  to: /fox/misc/chaingrab
+- from: /fox/fox/chaingrab
+  to: /fox/misc/chaingrab
+- from: /fox/falcon/nair-in-place
+  to: /fox
+- from: /fox/falcon
+  to: /fox

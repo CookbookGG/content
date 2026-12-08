@@ -1,5 +1,7 @@
 ---
-order: 4
+order: 3
+title: Drills
+description: Drill video and clips on drill resets after missed techs, drilling airborne opponents, no fast fall drill and when not to drill shine.
 ---
 https://www.youtube.com/watch?v=_ctpRdcmDhY
 
@@ -22,3 +24,9 @@ Don't default to drill shine in spots where it will just send them to ledge! Ins
 
 https://media.cookbook.gg/60f48566a9fa0602242693f5/64bffffd76487479d1a9b560.mp4
  
+
+## See also
+
+- [Frame data](/fox/misc/frame-data)
+- [Fox ditto neutral](/fox/fox/neutral)
+- [Platform tech chase](/fox/misc/platform-techchase)

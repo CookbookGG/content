@@ -1,3 +1,8 @@
+---
+order: 2
+title: Punish
+description: 'Fox waveshine flowchart vs Peach by percent: grab, tilts, f smash and up smash kill percents per stage.'
+---
 
 ## Fox Peach Waveshine flowchart
 
@@ -10,3 +15,8 @@
 - infinite shines if u want but this is the most effortless flowchart
 - while still being good
  
+
+## See also
+
+- [Peach neutral](/fox/peach/neutral)
+- [Frame data](/fox/misc/frame-data)

@@ -1,3 +1,8 @@
+---
+order: 3
+title: Defense
+description: Beating Puff platform tech traps after up throw by teching early and SDIing the up air.
+---
 ## Tech Traps
 
 Pretty much every spacie has lost to a puff because of her tech trap on platforms, where she up-throws you and either does or doesn’t up-air. If she guesses right, she gets a free low percent rest. If she guesses wrong it doesn’t matter as its very easy to react if you guessed wrong or not. There is a way to get rid of this 50-50 entirely, making it a very similar gimmick to Ice Climbers’ down-throw > down-air.
@@ -15,3 +20,8 @@ https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b573.mp4
 https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b574.mp4
 https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0007576487479d1a9b575.mp4
  
+
+## See also
+
+- [Frame data](/fox/misc/frame-data)
+- [KJH Fox Privilege series](/fox/misc/kjh-videos)

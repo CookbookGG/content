@@ -1,5 +1,7 @@
 ---
-order: 2
+order: 1
+title: Neutral
+description: 'Neutral vs Samus: running shield, platforms, down tilt, handling her from above, kill percent and a g00siliak section.'
 ---
 
 ## Running Shield
@@ -95,3 +97,8 @@ https://media.cookbook.gg/60f48566a9fa0602242693f5/64bffe1076487479d1a9b50f.mp4
 > 
 > https://www.youtube.com/watch?v=Zlq2M5krDk8
  
+
+## See also
+
+- [Samus videos](/fox/samus/videos)
+- [Frame data](/fox/misc/frame-data)

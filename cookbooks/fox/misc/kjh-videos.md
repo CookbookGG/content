@@ -1,5 +1,7 @@
 ---
-order: 5
+order: 6
+title: KJH Fox Privilege series
+description: Playlist link and embedded videos from the Fox Privilege series.
 ---
 ## Fox Privilege Series
 
@@ -43,3 +45,10 @@ https://youtu.be/aoB2T-HTwjk
 
 https://youtu.be/DydlLxggSQU
  
+
+## See also
+
+- [Starter guides](/fox/misc/starter-guides)
+- [Falco videos](/fox/falco/videos)
+- [Marth videos](/fox/marth/videos)
+- [Samus videos](/fox/samus/videos)

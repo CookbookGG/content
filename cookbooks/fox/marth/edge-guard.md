@@ -1,5 +1,7 @@
 ---
-order: 2
+order: 4
+title: Edge guard
+description: Forcing Marth to land on stage at kill percent, with usmash percents per stage.
 ---
 ## Force Marth on Stage
 
@@ -18,3 +20,8 @@ Meaning that optimal punish after forcing Marth to land on stage using something
 
 
 https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0042076487479d1a9b61a.mp4
+
+## See also
+
+- [Marth videos](/fox/marth/videos)
+- [Frame data](/fox/misc/frame-data)
