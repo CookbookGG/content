@@ -1,0 +1,26 @@
+intro: Keeping a list of definitions for things I say in the guide that might be confusing. Let me know any others to clarify and I'll add them in!
+terms:
+  - term: SH
+    definition: Short Hop
+  - term: FH
+    definition: Full Hop
+  - term: IDJ
+    definition: Instant Double jump (jump then immediately jump a second time the moment you are in the air)
+  - term: WD
+    definition: Wavedash
+  - term: FF
+    definition: Fast Fall
+  - term: Cactuar Dash
+    definition: Run -> crouch -> dash out of the crouch
+  - term: JC
+    definition: Jump Cancel
+  - term: CC
+    definition: Crouch Cancel
+  - term: CQC
+    definition: Close Quarters Combat
+  - term: OOS
+    definition: Out of Shield
+  - term: Wiggle
+    definition: You remain in a tumble animation (one that you can “tech” during) even after exiting hitstun.
+    body: |
+      You can jump during this time. If you input left or right during this, you land on your feet or can immediately grab ledge! It’s traditionally called “wiggling” because people go left then right or vice versa to get multiple chances to input it in situations where it’s difficult. This helps escape awkward combos or gimps

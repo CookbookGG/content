@@ -62,3 +62,5 @@
   to: /samus/fox-matchup/general-neutral
 - from: /samus/samus-techniques/super-wavedash---and-related
   to: /samus/samus-techniques/super-wavedash-and-related
+- from: /captain-falcon/basics/definitions
+  to: /captain-falcon/glossary
