@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 5
 title: Platform tech chase
 description: Two videos on tech chasing opponents on platforms.
 ---

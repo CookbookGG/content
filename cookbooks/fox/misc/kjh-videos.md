@@ -1,5 +1,5 @@
 ---
-order: 5
+order: 6
 title: KJH Fox Privilege series
 description: Playlist link and embedded videos from the Fox Privilege series.
 ---

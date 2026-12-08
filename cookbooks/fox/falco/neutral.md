@@ -58,6 +58,6 @@ https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0006376487479d1a9b570.mp4
 
 ## See also
 
-- [Falco chaingrab](/fox/falco/chaingrab)
+- [Chaingrab](/fox/misc/chaingrab)
 - [Falco videos](/fox/falco/videos)
 - [Frame data](/fox/misc/frame-data)

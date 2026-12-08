@@ -1,5 +1,5 @@
 ---
-order: 6
+order: 4
 title: Chaingrab
 description: Final Destination chaingrab options by percent and DI, plus a Pipsqueak punish flowchart from 0 to death.
 ---
