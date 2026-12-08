@@ -47,6 +47,7 @@ terms:
   - term: punch
     definition: neutral special
   - term: nth wind
+    aliases: [1st wind, 2nd wind, 3rd wind, 4th wind, 5th wind, 6th wind, 7th wind, 8th wind, 9th wind, 10th wind]
     definition: n = level of punch charge (1-10)
   - term: grab escape
     definition: when DK mashes out of a grab
