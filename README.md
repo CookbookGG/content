@@ -1,4 +1,4 @@
-# Contributing
+# Cookbook content
 
 You can add posts and edit guides from your browser. You don't need to install anything or use a terminal. You need a free GitHub account.
 
@@ -117,6 +117,10 @@ Don't use Discord links. They expire.
 GitHub runs a check on your pull request. A green check means the files are valid. A red X means something needs fixing. Click **Details** to read the message, fix the file, and commit again.
 
 Someone will review it and merge it. The site updates a few minutes later.
+
+## Technical reference
+
+Folder layout, every field, ordering rules and local development are in [REFERENCE.md](REFERENCE.md).
 
 ## Stuck?
 
