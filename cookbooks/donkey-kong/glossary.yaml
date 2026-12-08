@@ -1,0 +1,60 @@
+intro: Here's a list of all the terms that may come up in my guides. I'll try to keep them consistent with the rest of the website.
+terms:
+  - term: sh
+    definition: short hop
+  - term: fh
+    definition: full hop
+  - term: dj
+    definition: double jump
+  - term: idj
+    definition: instant double jump
+  - term: ff
+    definition: fast fall
+  - term: ps
+    definition: powershield
+  - term: wd
+    definition: wavedash
+  - term: wl
+    definition: waveland
+  - term: uthrow
+    definition: up throw
+  - term: dthrow
+    definition: down throw
+  - term: fthrow
+    definition: forward throw
+  - term: bthrow
+    definition: back throw
+  - term: cupthrow
+    definition: cargo up throw
+  - term: cdthrow
+    definition: cargo down throw
+  - term: cfthrow
+    definition: cargo forward throw
+  - term: cbthrow
+    definition: cargo back throw
+  - term: ssc
+    definition: single swing cancel
+  - term: sst
+    definition: single swing turn
+  - term: zsc
+    definition: zero swing cancel
+  - term: zst
+    definition: zero swing turn
+  - term: fsc
+    definition: full swing turn
+  - term: fst
+    definition: full swing turn
+  - term: punch
+    definition: neutral special
+  - term: nth wind
+    definition: n = level of punch charge (1-10)
+  - term: grab escape
+    definition: when DK mashes out of a grab
+  - term: grab release
+    definition: when DK releases an opponent from a normal grab
+  - term: cargo
+    definition: the general cargo state
+  - term: grounded cargo release
+    definition: when DK releases an opponent from cargo on the ground
+  - term: aerial cargo release
+    definition: when DK releases an opponent from cargo while in the air

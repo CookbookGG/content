@@ -14,11 +14,6 @@ For some ungodly reason DK's grab is the most complex move in the game. I have n
 
 | term                   | definition                                                                                                                                         |
 | :--------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- |
-| grab escape            | when DK mashes out of a grab                                                                                                                       |
-| grab release           | when DK releases an opponent from a normal grab                                                                                                    |
-| cargo                  | the general cargo state                                                                                                                          |
-| grounded cargo release | when DK releases an opponent from cargo on the ground                                                                                              |
-| aerial cargo release   | when DK releases an opponent from cargo while in the air                                                                                           |
 | port order             | port order from highest to lowest: 1, 2, 3, 4                                                                                                      |
 | a / b                  | where a is the frame advantage or hitsun DK has if they have a higher port and b is the frame advantage or hitsun DK has if they have a lower port |
 
