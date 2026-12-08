@@ -15,7 +15,7 @@ For some ungodly reason DK's grab is the most complex move in the game. I have n
 | term                   | definition                                                                                                                                         |
 | :--------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- |
 | port order             | port order from highest to lowest: 1, 2, 3, 4                                                                                                      |
-| a / b                  | where a is the frame advantage or hitsun DK has if they have a higher port and b is the frame advantage or hitsun DK has if they have a lower port |
+| a / b                  | where a is the frame advantage or hitstun DK has if they have a higher port and b is the frame advantage or hitstun DK has if they have a lower port |
 
 ### Port Priority
 
