@@ -112,6 +112,23 @@ Images:
 
 Don't use Discord links. They expire.
 
+## Edit a glossary
+
+Each cookbook can have one glossary, the file `cookbooks/<cookbook>/glossary.yaml`. Every time a term from it appears in that cookbook's guides or posts, it becomes a link, and hovering it shows the definition. Open the file, click the pencil icon and add an entry:
+
+```yaml
+  - term: SH
+    aliases: [short hop]
+    definition: Short Hop
+```
+
+- Add only jargon that readers may not know. Every mention is linked.
+- A definition is one short line of at most 280 characters. Put longer text in `body`.
+- Plurals (`SHs`) are matched automatically. Use `caseSensitive: true` for acronyms that are also normal words, like `AI`.
+- To stop terms being linked on one page or post, add `glossaryLinks: false` to its frontmatter.
+
+The full list of fields is in [REFERENCE.md](REFERENCE.md#glossary).
+
 ## After you submit
 
 GitHub runs a check on your pull request. A green check means the files are valid. A red X means something needs fixing. Click **Details** to read the message, fix the file, and commit again.
