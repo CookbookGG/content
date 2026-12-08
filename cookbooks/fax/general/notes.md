@@ -1,3 +1,6 @@
+---
+order: 5
+---
 * play closer
 * dont get stubborn/ hung up on 1 mixup
 * pay attention to your own percent an what options they want at 0

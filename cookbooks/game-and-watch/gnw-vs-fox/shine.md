@@ -1,3 +1,6 @@
+---
+order: 2
+---
 Fox down b, widely known as shine, is the best move in the game. No questions about it. It deserves its own section.
 Shine is 10 times more difficult for game and watch because it taps onto his underlying weakness: his slow frame data. Although game and watch can work around certain fox's options effectively enough by delaying, preventing, or intercepting them, Fox will always have the advantages of a faster frame data in neutral. Additionally, no matter what the context of any situations they can be, fox can find a way to counter game and watch with his shine and induce some form of disadvantage in neutral.
 

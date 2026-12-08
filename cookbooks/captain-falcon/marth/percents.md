@@ -1,3 +1,6 @@
+---
+order: 3
+---
 ## **Falcon Vs Marth CC Data**
 
 (Incomplete some of this data is still copy pasta from sheik)

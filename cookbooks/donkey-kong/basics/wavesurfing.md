@@ -1,3 +1,6 @@
+---
+order: 10
+---
 
 DK's dash animation is funky. His legs extend backwards and he reels back when transitioning into his running animation.
 

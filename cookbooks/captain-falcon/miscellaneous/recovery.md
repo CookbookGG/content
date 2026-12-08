@@ -1,3 +1,6 @@
+---
+order: 2
+---
 Ledge cancel Up B:
 
 If able to go high, this should be a staple mix up. Up b and slide off the edges of platforms to cancel all lag

@@ -1,3 +1,6 @@
+---
+order: 5
+---
 As a follow up to Tech Chasing 4, we will include examples of Peach using the wavedash to cover all three possible locations that Fox can be after a tech.
 
 In place

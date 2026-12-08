@@ -1,3 +1,6 @@
+---
+order: 1
+---
 Possessing the best and powerful kill options of the game, best grounded speed in the game, excellent frame data, and great neutral tools, it is no surprise to say that fox is the most difficult character to fight against with Game and Watch. This matchup seems like a 10:90 the way it is so polarized to the fact that even with a stock advantage, no GnW players are safe from a large comeback versus any good foxes. Massive fundamental skills and good guesses in neutral, disadvantage, and sometimes punish is required to maximize a consistent chance to win against the best character of the game.
 
 Here are some important and miscellaneous  facts in the matchup:

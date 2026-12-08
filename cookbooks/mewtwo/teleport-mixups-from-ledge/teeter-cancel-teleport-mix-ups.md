@@ -1,3 +1,6 @@
+---
+order: 3
+---
 `work in progress, but here's a copy-pasted discord post in the mean time`
 
 Here's some easy setups for teeter cancel teleports.

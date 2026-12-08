@@ -1,3 +1,6 @@
+---
+order: 1
+---
 # Fthrow Counters
 
 Puff's fthrow keeps DK very low to the ground. This, on top of the fact that you can SDI Puff's fthrow, lets him immediately land on the ground and do some funky defensive counterplay. 

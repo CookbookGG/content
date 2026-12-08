@@ -1,3 +1,6 @@
+---
+order: 1
+---
 * 5 mins dash dancing
 * 5 mins wave dashing
 * 5 mins wave dashing oos (with mixups / up-tilt / shine etc)

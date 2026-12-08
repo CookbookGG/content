@@ -1,3 +1,6 @@
+---
+order: 4
+---
  This is probably the easiest aspect of the MU. All you have to do here is ensure that Ganon cannot sweetspot with his double jump (i.e. getting it back with Down-B) and that he’s too far away from the ledge to tech your fsmash.
 
 

@@ -1,3 +1,6 @@
+---
+order: 1
+---
 Here are some tips from Violence on platform movement against Peaches that don't get flustered by your usual movement tricks:
 
 https://youtu.be/TL8GyfXINfQ

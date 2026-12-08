@@ -1,3 +1,6 @@
+---
+order: 2
+---
 
 Although Game & Watch cannot L cancel three of his aerials, He doesn't receive any landing lag when he rises with his aerials and a full hop. This technique works as a pseudo "Autocancel" for some of his combos or attacking options. All aerials can be done with this technique.
 

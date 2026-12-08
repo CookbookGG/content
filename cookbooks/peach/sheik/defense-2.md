@@ -1,3 +1,6 @@
+---
+order: 5
+---
 One thing that Sheik is particularly adept at is running down a Peach who is trying to leave or escape a situation. Boost grab allows Sheik to cover a lot of distance in very little time and punishes Peach for empty movement and/or holding shield after dashing away. 
 
 Though a lot of this MU is about patience and maintaining space safely, if all Peach does is dash back after a whiffed aerial, she is actually quite vulnerable. In the following clip, we can see an initial recording of Sheik weaving around Peach's fair and then overshoot grabbing her dash back. The subsequent recordings are of potential options for Peach to deal with this overshoot if she is anticipating it.

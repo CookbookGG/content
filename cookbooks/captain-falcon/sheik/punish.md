@@ -1,3 +1,6 @@
+---
+order: 6
+---
 example 0-death
 
 https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64bff83476487479d1a9b42a.mp4

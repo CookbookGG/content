@@ -1,3 +1,6 @@
+---
+order: 10
+---
 
 Turnips can be a great help to Peach in many situations, but unfortunately are locked behind a pretty hefty turnip pull animation. A skill that will often strongly benefit a Peach is the ability to recatch and reuse turnips that have hit an opponent. This can be done either by pressing A without a directional input on the ground, or Z without a direction in the air.  A very crucial example of turnip reuse is when Peach pulls a stitch face.
 

@@ -1,3 +1,6 @@
+---
+order: 1
+---
 To the surprise of no one, it is clear that Marth has a greater advantage against Game and watch in the matchup. With faster frame data, longer disjointed moves, great speed while airborne and grounded, great grab, and one of the greatest (and simplest) edgeguard game, Mr. Game and Watch has to step up a lot of his fundamental prowess to have a chance to beat Marth regularly. It's a battle of two characters with distinct disjointed toolkit, but Marth boaster the exceptional mechanic of tipper that Gnw does not have, and that inherently makes the matchup very polarizing. It accentuate the flaw of GnW, that is to lose stock very early because of his weight.
 
 For this matchup, it is important to know and work around the most important tools that marth uses in neutral and other phases of the game.

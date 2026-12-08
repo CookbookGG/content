@@ -1,3 +1,6 @@
+---
+order: 1
+---
 
 This guide is aimed towards mid-level Sheik players who have moved past the wave of opponents who easily fall prey to getting tilted and grabbed. Players who are realizing that optimal and safe Sheik play is difficult, that every matchup is suddenly harder than it seemed, and that the character does not have unlimited options. Players who have realized that when they play they don’t think, scheme, or plan. Players who don’t recognize specific options and situations that have to do with stage spacing, frame data, and the like. If you find yourself playing Sheik in a brain-dead way, dashing towards the opponent for no reason, throwing out moves without purpose and/or not being able to secure stocks or establish yourself, this guide is for you. 
 

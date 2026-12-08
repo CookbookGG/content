@@ -1,3 +1,6 @@
+---
+order: 3
+---
 Punish should revolve around reading their drift and DJ usage, then setting up uair / fair chains that can convert into fsmash / dair.
 
 Uair is like a vertical dash attack, only use it when you know for sure it would link. Otherwise I’d favor fair / bair more since the hangtime isn’t as bad.

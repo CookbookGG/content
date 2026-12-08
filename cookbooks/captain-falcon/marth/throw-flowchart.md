@@ -1,3 +1,6 @@
+---
+order: 2
+---
 | Percent | Throw | Option   | DI |
 | :--- | :--- | :--- | :--- |
 | `0-9%` | Dthrow | instant dj nair | _in_ |

@@ -1,3 +1,6 @@
+---
+order: 7
+---
 ## **Crouch Cancel Data Chart**
 
 | Move | Percent | 

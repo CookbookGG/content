@@ -1,3 +1,6 @@
+---
+order: 2
+---
 Keeping a list of definitions for things I say in the guide that might be confusing. Let me know any others to clarify and I'll add them in!
 
 | Shortened | Full |

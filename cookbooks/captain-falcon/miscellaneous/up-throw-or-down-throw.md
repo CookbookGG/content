@@ -1,3 +1,6 @@
+---
+order: 4
+---
 When each fast faller begins to land on the platform. This will mess with your tech chases so keep it in mind! 
 
 

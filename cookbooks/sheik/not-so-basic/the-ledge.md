@@ -1,3 +1,6 @@
+---
+order: 6
+---
 ## Misc
 
 when sheik has an opponent in the corner, a lot of the time the opponent is holding shield waiting for missfoot to push them back to the ledge and to get a reset out of disadvantage. Here are some ways to counter this, either getting a combo at mid percent or a kill at higher ones 

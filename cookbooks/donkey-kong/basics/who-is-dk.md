@@ -1,3 +1,6 @@
+---
+order: 1
+---
 In the collective consciousness of Melee players everywhere, DK is just a bad, goofy character who's awful against lasers, and there isn't a lot of good information for those who want to learn more. 
 
 So, who is DK? What are his strengths, his weaknesses, his meta relevancy and hidden potential? I sent out a forum to find out.

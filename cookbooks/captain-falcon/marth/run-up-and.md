@@ -1,3 +1,6 @@
+---
+order: 9
+---
 knee grab example. beats wd oos and shield grab (marth's "best" oos options)
 
 https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01ef576487479d1a9bb2d.mp4

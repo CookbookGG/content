@@ -1,3 +1,6 @@
+---
+order: 5
+---
 https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0211176487479d1a9bc06.mp4
 
 This is a solid DI mix up over side plats. If they DI in, you can uair knee like so. If they DI down and away you can knee. Note this relies on them DIing in (over the platform) in the first place, but that's usually optimal for Puff vs Falcon so it wouldn't be strange.

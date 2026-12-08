@@ -1,3 +1,6 @@
+---
+order: 10
+---
 Watch the videos! It's good stuff
 
 https://www.youtube.com/watch?v=avx6m1cUGS4

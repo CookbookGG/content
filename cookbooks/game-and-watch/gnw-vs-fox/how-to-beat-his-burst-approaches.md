@@ -1,3 +1,6 @@
+---
+order: 3
+---
 The first step to gain ground against fox is to beat his approaches. No matter the player, Fox will have a certain pattern of approaching depending on their habits and what they think you, the other player, will do your next option. Before mixing up whatever you have, to approach any fox you need to know their common routes to counter him. His approaches looks like burst options because he's fast, too fast in my opinion, but he's definitely reactable and beatable if you keep your own patterns confusing.
 
 + Short & Full Hop Nair > Shine

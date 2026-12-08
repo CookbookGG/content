@@ -1,3 +1,6 @@
+---
+order: 1
+---
 
 Doc's aerials are all fairly quick, and make for manageable oos options. With the right DI, they can be hard to combo, but a simple DI mixup can remedy that. Additionally, as doc doesn't have the strongest approach tools in neutral, baiting and careful spacing is very important. Shield stopping (shielding out of dash to stop your momentum in that direction) can open up different aerials oos quickly and let one set up the right spacing / movement baits, and so is a great tool for doctor mario.
 

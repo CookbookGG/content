@@ -1,3 +1,6 @@
+---
+order: 6
+---
 Doc's full up-b is generally not the best move outside of recovery. It has a massive amount of endlag (30 frames), and doc enters special fall if he doesnt land on a platform after the peak. However, it does trade well with attacking opponents, and comes out very quickly - on frame 3! It also has an invincibilty frame the first frame it comes out. So, if not for the weakneeses of the move, it wouldnt be to bad to use here and there, to break combos and escape bad situations. Aha! Becuase doc can edge cancel his up-b that means there are ways to make it useable. Here are some examples:
 
 Here, doc escapes the corner of FOD by drifting after using up-b to the edge of side plat. If you arent sure you can manage an upbc in the moment, full upb is a far easier input, and here it achieves a similar effect.

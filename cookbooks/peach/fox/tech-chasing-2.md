@@ -1,3 +1,6 @@
+---
+order: 2
+---
 
 Now that we've discussed the goals and the end conditions for a tech chase attempt, we can get to the fun part. Unlike many other top tiers, Peach has to start moving for the tech chase quite early. Often the earlier the better, up to and including before Fox touches the ground. In an ideal world, Fox would always miss the tech after a hit, but this is not the case. In the following clip, we'll show an example of the classic dash dance pattern for the tech chase, starting with a dash attack on a missed tech.
 

@@ -1,3 +1,6 @@
+---
+order: 8
+---
 1. can slide off fair here 
 2. even if he dashes back properly and gets the grab it's not TOO threatening 
 3. on a diff map the nair would hit but u hold down and hold shield and the 2nd hit doesn't work (or u slide off to ledge for some reason if u want)

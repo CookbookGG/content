@@ -1,3 +1,6 @@
+---
+order: 6
+---
 ## Missiles
 
 Missiles are a major part of Samus's kit, and one of the main things that makes her special. There are many small, unique mechanics surrounding missiles that make them extremely versatile assets as both projectiles and movement options. 

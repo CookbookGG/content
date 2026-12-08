@@ -1,3 +1,6 @@
+---
+order: 1
+---
 Doctor Mario is a character who has been largely forgotten in the most recent metagame. Due to his lack of top level rep and stagnant metagame, there have been many who write the character off.
 
 However, there are some who choose to believe in the character, and think that he has the tools to contend with the higher tiered characters of melee.

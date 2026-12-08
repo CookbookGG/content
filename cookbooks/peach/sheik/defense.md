@@ -1,3 +1,6 @@
+---
+order: 4
+---
 At lower percents, Peach will often have to interact with Sheik in ways that are very much CCable. If Sheik grabs you after CCing a hit then that's that. However, if she doesn't grab you and instead does something that you can CC, you can punish that like in the clip shown below.
 
 ![](https://i.imgur.com/ejfnmqy.gif)

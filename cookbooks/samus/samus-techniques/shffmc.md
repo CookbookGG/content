@@ -1,3 +1,6 @@
+---
+order: 8
+---
 ## Short Hop Fast Fall Missile Cancel
 
 The mother of all Samus tech. 

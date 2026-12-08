@@ -1,3 +1,6 @@
+---
+order: 6
+---
 The push-off rest is a technique I learned from my stint playing falco, it's similar to the westballz push-off shine in which the falco will push the player off of the platform by dashing through them and shining. Applying this to jigglypuff can be devastating as a mixup on those preparing to DI an RTC grab on a platform. The opponent must hold the stick to the direction of the platform they are on no matter which direction they are facing to avoid being pushed-off, meaning they can either completely miss the DI on uthrow to avoid being pushed off or worst case scenario for the puff DI behind in which links to a bair and then they are off stage. 
 
 Here are some clips of me performing a push-off rest.

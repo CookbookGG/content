@@ -1,3 +1,6 @@
+---
+order: 2
+---
 The first key to understanding how to fight falco is that both of his primary walling options (bair and utilt) have virtually the exact same range. Meaning, if you're spacing for one you're simultaneously spacing for the other. This makes it far simpler to smother him/punish him
 
 https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0248576487479d1a9bd05.mp4

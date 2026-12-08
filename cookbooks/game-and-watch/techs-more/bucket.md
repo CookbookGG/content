@@ -1,3 +1,6 @@
+---
+order: 4
+---
 ### Understanding the States
 
 The move has 4 possible phases: 

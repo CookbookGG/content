@@ -1,3 +1,6 @@
+---
+order: 11
+---
 Similar to the NIL, doing an AI has Samus immediately land on a platform while jumping from below and be actionable with nearly no lag. You just have to do an Up-Air at the exact timing.\
 
 [Spreadsheet for comparing AI to other methods of getting on platforms

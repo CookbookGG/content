@@ -1,3 +1,6 @@
+---
+order: 5
+---
 Your defensive game against Ganon is, as usual, going to be your solid DD game, huge aerials, and using your recovery mixups to avoid getting tipman'd or otherwise hit. 
 
 

@@ -1,3 +1,6 @@
+---
+order: 4
+---
 Chaingrabs are an important part of Game & Watch gameplans against fastfallers. They can stay true as far as kill percents, which makes them potentially the best kill confirms GnW has. Chaingrabs are very potent mainly on Final Destination because of the absence of platforms, meaning there are technically no escape routes from a 0 to death dthrow chaingrab against all fastfallers. It is still possible to chaingrab on all stages very effectively, but tech chase or edgeguard setups are needed for survival DIs especially for upthrow chaingrabs and kill confirms.
 
 # Spacies

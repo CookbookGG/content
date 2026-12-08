@@ -1,3 +1,6 @@
+---
+order: 3
+---
 Game & Watch shield is particular in the sense that is is badly programmed in this game, which is infamously known as the worst shield of melee. Like mentioned in his intro, his full shield only covers the center core of his body, but not the extremities of his head, nose, hands, and feet. It not only actively goes against his defensive game by making him susceptible to shield poke in every situations, it limits his variety of options in most situation for the fact that he has to use his _Light Shield_ to completely be safe from all attacks; that is, with the drawbacks of pushback and suffering more lag while staying on shield for a longer time.
 
 ![Light Shield visual](https://cdn.discordapp.com/attachments/434937544774385666/1182900872393523250/image.png?ex=65866149&is=6573ec49&hm=41d92cb0fa339f4a6d5196d1d18a081f5d5bd65e91a7de81906aa4f84daf0215&)

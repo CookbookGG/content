@@ -1,3 +1,6 @@
+---
+order: 1
+---
 | Acronym | Full |
 | :--- | :---- | 
 | DJC | Double Jump Cancel |

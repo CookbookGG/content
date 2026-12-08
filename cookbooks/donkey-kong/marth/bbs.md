@@ -1,3 +1,6 @@
+---
+order: 1
+---
 # B&Bs
 
 The following tables show the minimum percent a combo kills Marth given a stage, position, direction, and optimal DI (or at least as optimal as I cared to do).

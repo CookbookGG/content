@@ -1,3 +1,6 @@
+---
+order: 3
+---
 ## Instant Double Jump (IDJ)
 immediately jump then double jump the moment you leave the ground
 

@@ -1,3 +1,6 @@
+---
+order: 3
+---
 # Preamble #
 
 Punish game is in no way solved for mewtwo. One of his best aspects is coming up with new ideas and collectively trying them out. Basically, this segment shouldn't be seen as a rigid structure your punishes must follow, but more as a guide to what I have found and developed for this matchup.

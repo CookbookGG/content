@@ -1,3 +1,6 @@
+---
+order: 1
+---
 pika has a 30% chance of dying to knee above 80%
 . . . its the chance pika goes into damageflyroll (the 30%)
 when you're hit at high percents sometimes you go into a reeling animation instead of the normal damage animation"

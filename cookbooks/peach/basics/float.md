@@ -1,3 +1,6 @@
+---
+order: 1
+---
 Float is a mechanic that is unique to Peach. It allows her to halt her vertical momentum completely and stay airborne for up to three seconds. During the first two seconds, sparkles fall from underneath her dress (which can be used as a sort of timer for how long she can remain airborne). It is refreshed upon landing on the stage, but is NOT refreshed upon grabbing the ledge. Float gives Peach a great recovery, but it cannot be used recklessly for this reason.
 
 If Peach holds X, Y, or up on the joystick while jumping, she will float at the peak of her full hop. If held during her double jump, she will float at the top of her double jump. In order to control where Peach floats, one must simply press down (up to and including the lower diagonal notches) while holding X or Y. This allows Peach to set the height of her float at will.

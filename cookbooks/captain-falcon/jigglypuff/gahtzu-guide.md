@@ -1,3 +1,6 @@
+---
+order: 3
+---
 So the way I like to fight puff is to focus on the percent ranges where you can combo into knee and kill her; those being around 40% and 60% onwards:
 
 | Percent | Option | 

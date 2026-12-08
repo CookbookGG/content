@@ -1,3 +1,6 @@
+---
+order: 3
+---
 Peach's down tilt (dtilt) is a very peculiar part of her moveset. Armada coined its usage in the Sheik MU, by utilizing the way it occupies a space Sheik also wants. Dtilt can often be a better launcher than dsmash, and can lead to upair combos. 
 
 The tricky thing about Peach's dtilt is that it contorts Peach's hurtbox allowing her to evade certain hitboxes while attacking a wide range. This allows her to punish Sheik for using max spaced aerials. 

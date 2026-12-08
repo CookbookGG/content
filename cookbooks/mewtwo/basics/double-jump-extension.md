@@ -1,3 +1,6 @@
+---
+order: 5
+---
 If mewtwo uses any normal aerial (or item throw) late into his double jump, he actually gains more height than just letting the double jump finish normally. This is a pivotal technique for getting the most out of mewtwo's already good recovery.
 
 https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c0257d76487479d1a9bd70.mp4

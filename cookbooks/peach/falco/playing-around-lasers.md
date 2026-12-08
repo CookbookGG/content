@@ -1,3 +1,6 @@
+---
+order: 1
+---
 One of the tools that makes Peach such a unique threat to Falco is her ability to float. She can very easily float over lasers, allowing her to take space against Falco quite easily.
 
 ![](https://i.imgur.com/WC9fP9r.gif)

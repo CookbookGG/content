@@ -1,3 +1,6 @@
+---
+order: 22
+---
 This is all of the data you could possibly ask for when cancelling your charge shot. In other editions of Smash, Samus cancelling her charge is a powerful fake-out move. In Melee, this still exists, but costs a lot of frames. 
 
 https://www.youtube.com/watch?v=7JxM_QV2res&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=161

@@ -1,3 +1,6 @@
+---
+order: 9
+---
 ## Misc
  
 You can transform via haxdash double jump and regrab in a beneficial place while remaining actionable in the event that the opponent attempts an edgeguard

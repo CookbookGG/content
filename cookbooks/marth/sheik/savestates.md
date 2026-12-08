@@ -1,3 +1,6 @@
+---
+order: 7
+---
 `You must join the Marth save states discord to access these links!` [Marth Save States Discord](https://discord.gg/sFpqrWn9sv)
 
 # Neutral

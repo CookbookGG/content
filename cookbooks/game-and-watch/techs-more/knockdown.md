@@ -1,3 +1,6 @@
+---
+order: 2
+---
 Thanks to Plue#1411 (Pluasaur), there is a complete GnW complete knockdown list of all his moves against all the characters of melee.
 
 https://docs.google.com/spreadsheets/d/1i6Qnha48RpXTHvsjGtEK9iMl2vTcw4CYf02QQTiRirk/edit#gid=0

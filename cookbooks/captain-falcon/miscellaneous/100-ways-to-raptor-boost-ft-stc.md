@@ -1,3 +1,6 @@
+---
+order: 11
+---
 here's an example of the distances on every stage to side b edgecancel at the ledge
 
 bf - a little behind the line under the side plats

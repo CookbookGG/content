@@ -1,3 +1,6 @@
+---
+order: 4
+---
 Many characters have learned that Samus is weaker against run up shield because of her slow grab. This is an idea to use bomb on shield and go for the shield poke with nair. 
 
 This works really well on Falco, but can also get some other characters. 

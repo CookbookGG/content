@@ -1,3 +1,6 @@
+---
+order: 10
+---
 ## **BEGINNER** 
 
 The most important fundamental skill for dealing with lasers as Falcon is dashing out of laser stun. This basically makes it a mix up where dashing back out of the laser stun beats laser -> aerial but taking the laser and attacking forward beats laser -> laser from Falco. This is roughly how close you can be and still successfully dash out of the way of laser -> dair and then grab it. This is followed by a practical example from a real match

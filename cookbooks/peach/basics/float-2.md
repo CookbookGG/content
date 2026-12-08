@@ -1,3 +1,6 @@
+---
+order: 2
+---
 In the first post about floating, we showed this following clip to display Peach's control over her float heights
 
 https://i.imgur.com/dvKL9rS.mp4

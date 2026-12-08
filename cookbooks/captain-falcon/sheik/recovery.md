@@ -1,3 +1,6 @@
+---
+order: 10
+---
 Several important concepts are shown here. First and foremost is the neutral/slight away DI on the initial f-tilt. This is followed by me jumping directly up in order to dodge the bair's threat zone. Finally, I show a good fast fall mix up in order to get the hug on Jason
 
 https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64bff38176487479d1a9b37a.mp4

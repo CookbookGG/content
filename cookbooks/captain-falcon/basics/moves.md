@@ -1,3 +1,6 @@
+---
+order: 5
+---
 
 
 Side b has an initial "pull back" where Falcon leans backwards to dodge incoming attacks for a moment. This is the primary source of its usefulness and allows for things such as the "Lord" side b or the other usages shown below 

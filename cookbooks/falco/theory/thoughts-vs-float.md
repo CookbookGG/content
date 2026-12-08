@@ -1,3 +1,6 @@
+---
+order: 2
+---
 After understanding the basics vs. float and where you want to be and where you want to threat laser from. Float becomes a new mini-game within the matchup. Float being 3 secs means that you have 180 frames max to whiff something in front of Peach and prep for them to come down with an fc aerial or reset. This is important because you can do things to bait them coming down early, many soft commit options will allow you to poke prod at her fc aerial timings. 
 
 Falco still gains information for every laser shot.

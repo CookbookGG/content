@@ -1,3 +1,6 @@
+---
+order: 2
+---
 # **Falcon Up Throw**
 
 | Percent | Option   | DI |

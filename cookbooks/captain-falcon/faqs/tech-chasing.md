@@ -1,3 +1,6 @@
+---
+order: 2
+---
 > ## Gravy Guide
 > https://smashboards.com/threads/tech-chasing-like-a-man-complete-breakdown.382475/
 >

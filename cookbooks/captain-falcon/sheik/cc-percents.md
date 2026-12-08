@@ -1,3 +1,6 @@
+---
+order: 2
+---
 ## **Falcon Vs Sheik CC Data**
 
 | Percent | Option   | Damage |

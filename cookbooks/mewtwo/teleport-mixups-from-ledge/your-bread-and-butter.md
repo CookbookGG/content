@@ -1,3 +1,6 @@
+---
+order: 1
+---
 ## **Overview**
 Mewtwo is a bit of a mess when it comes to the ledge - while they don't have a useful ledgedash, you've got access to an endless assortment of random tools and gimmicks. Because of this, most Mewtwo players don't know how to reliably get back on stage. This guide will focus on practical options and flowcharts that work against good players.
 

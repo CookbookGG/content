@@ -1,3 +1,6 @@
+---
+order: 10
+---
 Ledge AI's are a powerful ledge option that is still being developed and explored. The idea is that using UpAir will shift Samus's ECB, allowing her to essentially warp onto a ledge and be immediately actionable. Combining this with the invincibility of a ledgegrab gives Samus up to 11 frames of actionable invulnerability (GALINT) in which she can freely attack, crouch, or get a shield up. 
 
 [Ledge AI frame data chart](https://docs.google.com/spreadsheets/d/1VWD_BdnRsatKRskhZw7x3iiccl5TvLP2GrRNhlGVDtM/edit?fbclid=IwAR2ONSqsCpdVbONsl0ZpRV8y2q-Ol9VrJW1hTT4UM5MpBsw9DbxD2BpatMY#gid=0)

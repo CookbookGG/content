@@ -1,3 +1,6 @@
+---
+order: 4
+---
 An interesting attribute of  float is that though it can stop Peach's movement in midair, it can also maintain her momentum (to a point). If Peach is moving horizontally and either begins to float or stops holding a directional input while floating, she will continue moving in that direction.
 
 https://i.imgur.com/tAkIRpO.mp4

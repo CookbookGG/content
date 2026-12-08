@@ -1,3 +1,6 @@
+---
+order: 2
+---
 ![](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTI4aTJ0Y2pnejQ3dzZ4ZzN5Zm1ldnh5YzBsamo3emNzbTF4aWZhMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/owMxPpGQrLg3imC8zc/giphy.gif)
 
 Game and Watch will have to play a strong evasion game between marth range to overcome the weaknesses of this matchup. While we know that Marth Completely outrange gnw' normals, it is not impossible for him to avoid attacks in the neutral game. With clever movement and reads on the timing between Marth's aerials, GnW can retaliate with an option behind what is coming after marth's options.

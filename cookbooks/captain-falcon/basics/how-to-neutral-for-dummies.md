@@ -1,3 +1,6 @@
+---
+order: 12
+---
 Everyone acts like the neutral game in melee is basically incomprehensibly deep, and it maybe is in theory, but all you really need is to understand at least two things you can do in any given situation, if not 3, and specifically choose things that are as many of these 3 things as possible. 1.) Have a good risk reward 2.) Are difficult to punish most of the time even if you are wrong 3.) Between the two of them you can cover any option your opponent could reasonably be expected to do if you choose the right one.
 
 So let's give an example

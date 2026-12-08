@@ -1,3 +1,6 @@
+---
+order: 2
+---
 Although spamming grab oos is tempting, our low traction makes this difficult. Wavedash oos allows us to punish most smash attacks with either grab or d-tilt, but is more commonly used to just escape pressure. Fair and nair are used to counterhit shield pressure, as djc fair can reach quite far forward, and nair is our fastest option to hit people behind us. 
 
 https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01f0f76487479d1a9bb3c.mp4

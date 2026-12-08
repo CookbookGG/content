@@ -1,3 +1,6 @@
+---
+order: 6
+---
 A key aspect of neutral in this MU is maintaining a bubble of Peach's space. Peach cannot afford to simply let Sheik waltz up to her and get grabs, or to be able to throw laggy hitboxes like ftilt for free. Many Sheiks will play with a more grounded playstyle, abusing her burst movement options, as well as her fast and large hitboxes to keep Peach at bay. Given enough space, Peach can pull turnips to gain another neutral tool. However if they are close enough that a turnip pull can be punished or that stage position is being contested, Peach may need a more direct form of interaction. In this case, Peach can also make use of her large and threatening hitboxes (fight fire with fire).
 
 If Peach can set up her float, she can make use of the range of fair or bair to make it especially difficult for Sheik to move in on her. If spaced properly and fast fallen, these hits can lead to positive hits on shield and the ability to bait out options from Sheik.

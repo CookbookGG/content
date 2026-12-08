@@ -1,3 +1,6 @@
+---
+order: 4
+---
 Edgeguarding should have the Marth move for ledge first, then capitalizing on their position for double jump to either hold ledge or dair.
 
 Grab ledge first to avoid fireballs, then you can usually DJ dair them from their lag.

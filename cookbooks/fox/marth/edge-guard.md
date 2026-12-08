@@ -1,3 +1,6 @@
+---
+order: 2
+---
 ## Force Marth on Stage
 
 don't simply rinse repeat bair forever, if you force marth to land on stage at kill %, from marth killer or otherwise, often (single hit dair) wave shine usmash is the play. ledge dash usually not needed!

@@ -1,3 +1,6 @@
+---
+order: 1
+---
 A nice trick I do. Basically, if they stay in shield you ledge cancel nair -> uair and it's safe vs even sheik shield drop fair. If they jump OOS, your ledge cancel gets messed up and you land on the plaform, free to dash and combo her. This can also be used like in the 4th clip. Bit different but still a ledge cancel nair! 
 
 

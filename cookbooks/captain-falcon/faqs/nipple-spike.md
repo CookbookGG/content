@@ -1,3 +1,6 @@
+---
+order: 7
+---
 "The hurtboxes of these characters in hitstun make them very easy to nipple spike: Sheik, Falcon, Doc, Luigi, Mario, Ganon, and Yoshi (especially Yoshi).  These characters are medium difficulty to land it on: Fox, Falco, Puff, Peach, Samus.  Of relevant characters, Marth is by far the most difficult character to nipple spike.
 99% sure about Falco there but I never really go for it against him so there's a tiny chance I'm wrong there
 Sheik has a pancake like shape when she's in hitsun

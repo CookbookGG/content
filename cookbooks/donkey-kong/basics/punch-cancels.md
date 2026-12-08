@@ -1,3 +1,6 @@
+---
+order: 6
+---
 # Punch cancels
 
 > Note: I recommend you read the Punch section before reading this.

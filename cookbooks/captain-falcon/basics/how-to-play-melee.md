@@ -1,3 +1,6 @@
+---
+order: 1
+---
 I know at least 1 person who eventually sees this guide will be confused on how to get into what I consider the coolest, funnest game ever made. It's really simple and all you need is ANY computer (nearly any computer can run the version of Melee called "Diet Melee" as it is even less graphically intensive than the original from 2001!) and an ethernet cable!
 
  https://blippi.gg/

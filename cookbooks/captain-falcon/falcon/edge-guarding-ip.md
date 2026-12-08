@@ -1,3 +1,6 @@
+---
+order: 6
+---
 # Covering options near ledge
 ## Pivot bair concept
 Pivot bair edgecancel fast fall to beat both from ledge and low dj to grab ledge

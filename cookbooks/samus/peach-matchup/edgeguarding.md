@@ -1,3 +1,6 @@
+---
+order: 2
+---
 ## Peach is recovering from high
 
 Please DO NOT waste time firing off pointless missiles as Peach floats high out of range. Samus has no real way to punish or even juggle Peach when she's very high. Use that time to get your charge shot. 

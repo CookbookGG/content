@@ -1,3 +1,6 @@
+---
+order: 5
+---
 Instant gravity is a mechanic when you press an attack immediately after jumping, and Samus doesn't get a true full hop height. 
 
 https://www.youtube.com/watch?v=7yHN6T6BzcA&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=148

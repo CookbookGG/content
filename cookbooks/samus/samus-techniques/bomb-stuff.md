@@ -1,3 +1,6 @@
+---
+order: 23
+---
 
 Bomb shield pressure was all the rage a while back, but there are usually better options. If someone is doggedly determined to lightshield on platforms, a quick succession of bombs can break that shield in a hurry. 
 

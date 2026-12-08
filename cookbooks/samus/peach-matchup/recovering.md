@@ -1,3 +1,6 @@
+---
+order: 3
+---
 ## Turnip Bombing
 
 You can catch a Peach's turnip with z while recovering, then drop the turnip and use it to bomb jump your way to the heavens. 

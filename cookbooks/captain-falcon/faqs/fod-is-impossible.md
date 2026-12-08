@@ -1,3 +1,6 @@
+---
+order: 6
+---
 Quick tip: When u get uthrown and tech on side plat v fox (or other char that pokes your feet well), don’t do buffer shield tilt for a shield drop like usual cuz he usmashes and it shield pokes. Do buffered angle down then stomp oos!
 
 Ik Fod sucks but just get good at it cuz everyone gonna bring you here then when you're good at it they'll pretend it's not a bad map for you anymore? but still pick it? whatever just practice

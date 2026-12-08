@@ -1,3 +1,6 @@
+---
+order: 5
+---
 [Melee Samus R&D Discord Link](https://discord.gg/Zs5JtfKS3z) - This is where most Samus players currently congregate 
 
 [Blippi.gg](https://blippi.gg) -  This is a phenomenal website that has pretty much everything you need for getting started with Melee, learning the game, and getting into mods

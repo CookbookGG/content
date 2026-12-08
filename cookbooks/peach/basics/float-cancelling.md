@@ -1,3 +1,6 @@
+---
+order: 6
+---
 
 Peach's ability to halt her vertical momentum with float allows her to occupy positions for extended periods without having to keep jumping. This is most frequently used to set up for an attack, and in particular to float cancel an aerial. In order to float cancel, Peach simply has to start an aerial while floating, and land during the aerial. Fast falling after starting the aerial makes your aerials significantly faster as well as harder to punish.
 

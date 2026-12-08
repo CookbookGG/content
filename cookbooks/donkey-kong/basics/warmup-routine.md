@@ -1,3 +1,6 @@
+---
+order: 3
+---
 # Warmup Routine
 
 v1.2

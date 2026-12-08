@@ -1,3 +1,6 @@
+---
+order: 5
+---
 Your defensive game against Sheik is going to be your solid dash dance game, abusing your dtilt, and also abusing your massive aerials to swat her from the skies. Of course, this is all easier said than done and, in my opinion, a writeup for this MU is really not all that helpful compared to Fox because a lot of it comes down to testing your spacing, timing, abusing her less effective neutral game, and not getting grabbed. Most of these are things you can only learn via practicing against her, especially since the combo game on Sheik is not as simple as fthrow tech chasing her to a percent where you can get a knockdown with an aerial or getting her to a percent where up throw will lead to some huge damage or possibly a stock.
 
 

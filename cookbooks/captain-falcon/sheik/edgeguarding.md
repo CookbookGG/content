@@ -1,3 +1,6 @@
+---
+order: 7
+---
 ## [Examples](https://falcon.cookbook.gg/?filters=edge%20guard+sheik)
 
 A perfectly timed laudandus recovery will get around the regular getup flowchart

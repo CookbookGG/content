@@ -1,3 +1,6 @@
+---
+order: 2
+---
 If you grab shielding Ice Climbers, Nana will go through a shield dropping animation before being able to act again, e.g shield.
 
 This means that if you can put out something quick enough, you can hit the shield dropping animation.

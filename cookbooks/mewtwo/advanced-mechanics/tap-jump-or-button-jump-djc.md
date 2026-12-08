@@ -1,3 +1,6 @@
+---
+order: 1
+---
 DJCs have 2 effective ways to perform them, either (typically) with claw grip using the jump buttons, or tap jump. However, even when doing a tap jump frame perfectly, you will lose out on a small amount of drift. Both comparisons will do a neutral shorthop and begin their respective inputs on frame 8.
 
 **Button Jump**

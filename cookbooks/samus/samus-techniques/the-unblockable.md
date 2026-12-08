@@ -1,3 +1,6 @@
+---
+order: 18
+---
 Many years ago, Samus players realized that using a down-angled forward smash (Dfsmash) can shield poke. 
 
 In the year 2021, Violence studied and publicized that, after dealing some shield damage with a missile, this attack shield pokes nearly every character in the game. Launch a missile, and if your opponent likes to shield, you can run up and DFSmash them for a powerful hit. Many characters (like Peach) don't even require any shield damage. 

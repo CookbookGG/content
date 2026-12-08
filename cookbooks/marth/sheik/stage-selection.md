@@ -1,3 +1,6 @@
+---
+order: 6
+---
 `Final Destination:` This is probably your best bet stage-wise. Platforms are one of Sheik’s best friends and landing sucks for her on this stage. Removing those (and also removing platforms as a mixup option when she recovers) are both good things for you.
 
 

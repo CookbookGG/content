@@ -1,3 +1,6 @@
+---
+order: 2
+---
 When Falco is at 0% and very low percents, most all of our moves can be crouch cancelled and punished. Dash attack will get you punished every single time, and your Dtilt and even Fsmash can be CC'd.  Dsmash is safe against CC, but can be tough to just fish for it. 
 
 So this early, you need to focus on chip damage. Missile away, run, and try to persuade Falco to shoot lasers at you. You can start powershielding them to add a % at a time. Well spaced Ftilts are good as well. 

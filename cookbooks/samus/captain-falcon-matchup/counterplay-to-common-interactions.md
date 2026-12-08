@@ -1,3 +1,6 @@
+---
+order: 3
+---
 ## Falcon attacks platform with Stomp
 
 Excluding Fountain of Dreams because the platform heights vary... You can crouch while underneath platforms on every stage and be safe from Falcon's stomp clipping you through the platform. Yoshi's Story is the nuanced one. You can be safe on the slope, but you are not safe on the flat section underneath the side platforms

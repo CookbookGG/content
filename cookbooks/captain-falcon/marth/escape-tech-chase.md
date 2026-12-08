@@ -1,3 +1,6 @@
+---
+order: 7
+---
 Dealing with Marth's fthrow tech chase. Shows how to deal with various options. Goal is to set up slide off distance for fthrow so you can get to ledge. Just be warned, he knows you wanna set that distance up and therefore you can easily get predictable with tech patterns/DI and get wrecked 
 
 ![](https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01edf76487479d1a9bb23.gif)

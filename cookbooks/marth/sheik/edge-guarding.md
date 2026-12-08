@@ -1,3 +1,6 @@
+---
+order: 4
+---
 This is probably the toughest part of the MU in my opinion. The onstage game is relatively even, maybe even a bit Marth favored, but Sheik’s edgeguards on you are undoubtedly easier. She has access to stuff like dropzone nair to trade with your Up-B, needles, invincible nair, bair and fair from ledge, and even if you manage to get past her and land onstage, she still has dthrow into whatever she wants (assuming there’s no platform).
 
 

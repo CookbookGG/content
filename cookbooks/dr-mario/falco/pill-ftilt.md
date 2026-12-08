@@ -1,3 +1,6 @@
+---
+order: 5
+---
 Falco side-b is notoriously tough to cover perfectly. One option doc has to cover a side-b on to stage and occasionally also to ledge is to space a grounded pill, and then ftilt. Ftilt comes out frame 4, and is doc's fatest option with solid horiztonal range. Either falco is close enough for the ftilt to hit directly (after the pill hits, or, once in a rare while, if the pill misses), or the pill hits early and the ftilt whiffs. The endlag on ftilt is low enough that this is fine; doc can continue the edgeguard.
 
 

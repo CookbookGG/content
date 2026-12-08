@@ -1,3 +1,6 @@
+---
+order: 8
+---
 One of the easiest ways to deal with Fox's upair is to SDI through Fox. This is made easier by always trying to DI the launcher Fox uses (uptilt, upthrow, upsmash, etc) so that Fox has to come at you from a particular side. 
 
 ![](https://i.imgur.com/2GG3SeB.gif)

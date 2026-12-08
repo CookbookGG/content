@@ -1,3 +1,6 @@
+---
+order: 6
+---
 `Final Destination:` Easily the best stage in the MU in my opinion. Ganon has no mixups with platforms, moving around is difficult for him, you combo and juggle him for days.
 
 

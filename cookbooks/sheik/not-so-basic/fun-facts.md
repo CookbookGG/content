@@ -1,3 +1,6 @@
+---
+order: 2
+---
 ## Misc
 
 Sheik has a triple-frame-perfect setup to t-drop into an actionable aerial state. Dash attack the FoD ledge, then on frame 36: dash back for 2 frames, shield for 1, then jump on the next frame. She edge cancels her jumpsquat with the t-drop momentum.

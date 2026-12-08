@@ -1,3 +1,6 @@
+---
+order: 2
+---
 
 There are many ways to get to each platform in melee, however some are much faster than others. This section won't cover FoD sideplats however, as there are too many different heights.
 The frame data listed is the frame you become actionable.

@@ -1,3 +1,6 @@
+---
+order: 2
+---
 Unlike Fox, Falco does not have a hitbox on his Firebird charging animation. Since it covers less distance, this means that Peach can often reach and interrupt the charge of his Firebird when he's offstage, especially when he's below the ledge. The key things to look for are:
 
 1) Has Falco used or lost his double jump?

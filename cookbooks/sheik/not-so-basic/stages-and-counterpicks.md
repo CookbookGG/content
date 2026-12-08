@@ -1,3 +1,6 @@
+---
+order: 10
+---
 Compared to the rest of the cast, Sheik doesn't really have a "Marth on FD", "Fox on Stadium", or "Puff on Dreamland" type of counterpick. Instead, a lot of her stages come down to personal preferences and which one you'd rather play on, with a few skewed stages in her favor
 
 `Fox` 

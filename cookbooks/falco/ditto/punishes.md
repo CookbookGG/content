@@ -1,3 +1,6 @@
+---
+order: 3
+---
 
 **Punishing Falco's double laser from edge is pretty simple. There are two main options and some tertiary ones.**
 

@@ -1,3 +1,6 @@
+---
+order: 1
+---
 
 When dealing with Sheik's aerial needles, you can decide to float over the needles or dash under. Dash under is good to beat early aerial needles since they cover farther away and continuing to dash gets you under Sheik without getting hit. Floating over needles is good to beat late aerial needles that land right in front of Sheik because late needles will not hit high enough to beat FH float height.
 

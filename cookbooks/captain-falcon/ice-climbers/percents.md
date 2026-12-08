@@ -1,3 +1,6 @@
+---
+order: 1
+---
 ## **Falcon Vs ICs CC Data**
 
 | Percent | Option   | Damage |

@@ -1,3 +1,6 @@
+---
+order: 3
+---
 ## `Fiction` Punish
 When Fox up throws Sheik to the platforms, he can cover tech in place with fullhop instant upair and react to the techroll after. If Fox upairs Sheik’s roll, she can slide off DI, so it’s often better to up air the tech in place and tech chase with grab or up tilt if Sheik doesn’t tech in place.
 

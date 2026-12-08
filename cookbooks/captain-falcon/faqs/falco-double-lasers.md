@@ -1,3 +1,6 @@
+---
+order: 10
+---
 https://youtu.be/1E9P_Rdrvvs
 
 If you run up and crouch in front of him you are able to unreactably read the ledge hop double laser option from roughly the center of FD. This leads to an effectively guaranteed kill as falco will be forced to up b below ledge afterwards 

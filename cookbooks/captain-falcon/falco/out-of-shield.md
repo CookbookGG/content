@@ -1,3 +1,6 @@
+---
+order: 13
+---
 An extremely underused tool vs laser -> aerial from falco is retreating nair out of shield. This is roughly the range that it works best at
 
 https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c0250976487479d1a9bd38.mp4

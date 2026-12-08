@@ -1,3 +1,6 @@
+---
+order: 24
+---
 I won't spend long on this. It's pretty much just a gimmick for Samus, though arguably the most fun gimmick in all of Melee. It's a frame perfect single input that you can only develop from muscle memory, and is generally kind of predictable with what you're doing. 
 
 If you're determined to use it neutral and not be predictable, you have to regularly lay bombs uselessly and bounce around on them while shooting missiles before eventually using an actual SWD. It CAN actually be useful in situtions like if you land a Dsmash on Final Destination and send them all the way to the other side. If you're confident you'll hit the SWD on the first attempt, it is faster than wavedashing all the way. 

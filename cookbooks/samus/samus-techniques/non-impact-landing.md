@@ -1,3 +1,6 @@
+---
+order: 9
+---
 The NIL is essentially when the very tip top of your jump animation has Samus's ECB just above a platform (or ledge), giving you all of 1 frame of lag that you can immediately act out of. 
 
 Potential uses include going from one platform to another (seen in the video below) or as a ledge recovery mixup. 

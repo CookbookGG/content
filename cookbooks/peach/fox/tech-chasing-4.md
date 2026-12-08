@@ -1,3 +1,6 @@
+---
+order: 4
+---
 You may have noticed that in the previous Tech Chasing posts, we've mainly been discussing how to tech chase Fox when the FTL (Fox Tech Location) is close to Peach. Is there anything she can do when it is far away? The answer is yes. For comparison, let's show two situations where Peach covers a tech away where the Fox Tech Location Distance (FTLD) is large. 
 
 https://i.imgur.com/PjbNoec.mp4

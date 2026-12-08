@@ -1,3 +1,6 @@
+---
+order: 2
+---
 Here's a list of all the terms that may come up in my guides. I'll try to keep them consistent with the rest of the website.
 
 | ABBREVIATION | DEFINITION                 |

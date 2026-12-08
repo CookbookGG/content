@@ -1,3 +1,6 @@
+---
+order: 9
+---
 The general idea is, nair 1 -> grab gives you like 14% more (and the throw often leaves them closer to the blast zone) without dealing with as much of a DI mix up as something like going for uair knee. Basically, leads to a close to guaranteed 14% + usually a knee in the end anyways
 
 https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01a9976487479d1a9b97a.mp4

@@ -1,3 +1,6 @@
+---
+order: 3
+---
 Although GnW has a solid vertical recovery and a special property that allows him to snap ledge from a safer range, the edgeguard game is very skewed toward marth's favor. 
 Because Marth has a better range and hitboxes, it can be very easy to mess up and lose a stock from his simple attacks: 
 

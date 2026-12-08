@@ -1,3 +1,6 @@
+---
+order: 4
+---
 *work in progress*
 
 **Upair AI (2 GALINT) - 3 GALINT on Yoshi's**

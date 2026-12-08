@@ -1,3 +1,6 @@
+---
+order: 8
+---
 
 Although it would be lovely if every time Peach hit a person's shield that it was +4, in actual games factors outside of your control may prevent that. Usually getting a +4 aerial requires certain optimizations like fast falling before the aerial comes out or being as close to the ground as possible before the hit. In a situation where this does not occur, Peach players may have to consider other options after their hit on shield.
 

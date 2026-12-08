@@ -1,3 +1,6 @@
+---
+order: 2
+---
 For neutral, I think at a distance Luigi has the ground game advantage with how strong his dsmash is and how upsmash is safe on shield. Marth can attempt to stuff it out but often it clanks and gets easily whiff punished. Can't really whiff punish unless they're at opposite ends of DL. Being grounded vs Luigi is only good if you can stuff out his WD when he’s cornered.
 
 I believe Marth should primarily be in the air to easily dodge those attacks.

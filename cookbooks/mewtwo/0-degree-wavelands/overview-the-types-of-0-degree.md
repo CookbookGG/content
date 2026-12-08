@@ -1,3 +1,6 @@
+---
+order: 1
+---
 0 degree wavelands allow you to get the maximum possible distance from a waveland by holding directly left or right while airdodging, instead of needing to angle it slightly downwards. With mewtwo's stats giving him the 3rd longest wavedash along with the 3rd highest velocity from his wavedashes, 0 degree wavelands have the potential to be extremely powerful on him. Whether you're using them to outmaneuver a slower character such as peach in neutral, or simply used as trickier/faster movement option, 0 degree wavelands can add the extra bit of speed  that is sometimes necessary. Unfortunately, 0 degrees require setup, and this guide intends to simplify these setups to be easily understood and utilized.
 
  ## **The Types of 0 Degree**

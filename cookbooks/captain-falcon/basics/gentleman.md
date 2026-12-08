@@ -1,3 +1,6 @@
+---
+order: 6
+---
 "Press A three times and clench" - my dear friend (and legendary top falcon/supermodel) Edgard "N0ne" Sheleby 
 
 ![](https://cdn.discordapp.com/attachments/729825266108596244/730456168337506414/133965_362210607209939_297445965_o.jpg)

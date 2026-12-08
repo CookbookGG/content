@@ -1,3 +1,6 @@
+---
+order: 5
+---
 Doc's ability to scoot around the stage effectively makes up for some of his more lackluster attributes. One interesting option on stages with low plats is AI upair, and a semi-niche extension of that is AI upair into teeter. Out of teeter, you can do anything!
 
 https://i.imgur.com/PkmXf32.mp4

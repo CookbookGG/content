@@ -1,3 +1,6 @@
+---
+order: 7
+---
 ## Misc
  
 if you have a read that your opponent will start the match dashdancing, you're able to get a free boost grab right off the start

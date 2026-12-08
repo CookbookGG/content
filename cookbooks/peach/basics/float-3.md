@@ -1,3 +1,6 @@
+---
+order: 3
+---
 Again we are going to explore one of the gifs posted in the first Float post, about using float after running off of a ledge.
 
 https://i.imgur.com/22QrEMc.mp4

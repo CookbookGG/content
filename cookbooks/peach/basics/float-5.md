@@ -1,3 +1,6 @@
+---
+order: 5
+---
 As the last follow up to the first Float post, we will talk about holding jump during an animation to automatically float once it ends.
 
 https://i.imgur.com/2bPtZ8t.mp4

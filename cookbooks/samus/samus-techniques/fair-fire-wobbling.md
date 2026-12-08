@@ -1,3 +1,6 @@
+---
+order: 17
+---
 
 In her early years of Melee, many Samus mains treated Fair as a broken move that wasn't a big part of their gameplan. More recently, we've learned that not treating it like a multihit move, but instead a lingering, high damage, low knock back combo starter that can be extremely powerful, particularly against fast fallers. 
 

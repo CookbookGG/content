@@ -1,3 +1,6 @@
+---
+order: 5
+---
 # The Basics
 
 On the surface, it's pretty simple. Do Side B, and you'll display a random number from 1 to 9, each with different effects  

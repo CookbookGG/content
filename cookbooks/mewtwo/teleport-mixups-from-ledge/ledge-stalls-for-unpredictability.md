@@ -1,3 +1,6 @@
+---
+order: 2
+---
 ## **Overview**
 Mewtwo has one of the best ledge stalls in the game. It's fast, consistent, and (when used correctly) quite tricky!
 

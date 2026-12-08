@@ -6,8 +6,7 @@ Markdown and YAML for the cookbook site. Every push to `main` triggers a fresh s
 
 ```
 cookbooks/<cookbook>/cookbook.yaml
-cookbooks/<cookbook>/<page>.md                          (page at the cookbook root)
-cookbooks/<cookbook>/<page>.yaml                        (optional, next to the .md)
+cookbooks/<cookbook>/<page>.md                          (page at the cookbook root, optional frontmatter)
 cookbooks/<cookbook>/<folder>/                          (any directory is a folder)
 cookbooks/<cookbook>/<folder>.yaml                      (optional, next to the folder directory)
 cookbooks/<cookbook>/<folder>/<page>.md                 (pages and folders nest to any depth, up to 6 levels)
@@ -34,13 +33,23 @@ Slugs (every folder and file name) are lowercase letters and digits separated by
 - `description` (max 300 characters)
 - `guides`: list of `{ slug, title }` that sets the order and titles of the root-level items. Each `slug` is a root folder or a root page. The key keeps its original name so existing files stay valid.
 
-Page `.yaml` (every field optional):
+Page frontmatter (an optional `---` block at the top of the page `.md`; every field optional; unknown fields are errors):
 - `title`
 - `order` (integer; lower comes first)
 - `description` (max 160 characters)
 - `authors` (list of strings)
 - `updated` (`YYYY-MM-DD`)
 - `draft` (`true` hides the page from the built site)
+
+```md
+---
+order: 2
+title: Shield pressure
+---
+Page text starts here.
+```
+
+The frontmatter is stripped before the page is rendered. A page without a frontmatter block, or with only one, is valid. Metadata for cookbooks and folders stays in `.yaml` files.
 
 Folder `.yaml` (every field optional, named after the folder and placed next to it, for example `cookbooks/fox/basics.yaml` beside `cookbooks/fox/basics/`):
 - `title` (default: the slug in title case)
@@ -57,7 +66,7 @@ A listed `title` overrides the folder or page title for root-level items. `order
 
 `redirects.yaml` is a list of `{ from, to }` paths.
 
-Unknown yaml fields are errors. A `.yaml` file needs a sibling `.md` page or a folder with the same name.
+Unknown yaml and frontmatter fields are errors. A folder `.yaml` file needs a folder with the same name. A `.yaml` file next to a page `.md` is an error (`legacy-item-yaml`): move its fields into the page frontmatter.
 
 ## Media
 
@@ -69,11 +78,11 @@ Unknown yaml fields are errors. A `.yaml` file needs a sibling `.md` page or a f
 - Any other URL stays a link. Twitter, Twitch and streamable links are not embedded.
 - Prefer `media.cookbook.gg`. Discord CDN links expire.
 - A media failing to load shows a "Media unavailable" placeholder.
-- `gif:`, `vid:` and `tweet:` lines are rejected by the validator.
+- `gif:` and `vid:` lines are rejected by the validator.
 
 ## Posts
 
-Posts are short tagged notes (the clips feed of a cookbook). Guides use a sibling `.yaml` for metadata; posts use frontmatter inside the `.md` file.
+Posts are short tagged notes (the clips feed of a cookbook). Guide pages and posts both use frontmatter inside the `.md` file; cookbook and folder metadata uses `.yaml`.
 
 ```
 posts/<cookbook>/<yyyy-mm-dd>-<slug>.md
@@ -110,7 +119,7 @@ https://media.cookbook.gg/60b13c7c3fa4f786fd2eb1d8/64bff36876487479d1a9b375.mp4
 
 Tags are lowercase slugs: letters and digits separated by single hyphens (`edge-guard`, not `Edge Guard`). They display as `#edge-guard` and each one gets its own listing page.
 
-Media lines follow the Media rules above: a URL on its own line, with a blank line around it. `gif:`, `vid:` and `tweet:` lines are rejected. A post body cannot be empty, and two posts of the same cookbook cannot have the same text.
+Media lines follow the Media rules above: a URL on its own line, with a blank line around it. `gif:` and `vid:` lines are rejected. A post body cannot be empty, and two posts of the same cookbook cannot have the same text.
 
 Order and pagination: posts are listed newest first by `date`, then by file name descending, 20 per page. The landing page of a cookbook with posts is its first page, `/<cookbook>/clips/<n>` the next ones. A cookbook without posts keeps redirecting to its first guide. The root name `clips` is reserved, so no root guide folder or page can be named `clips`.
 
@@ -138,7 +147,7 @@ Add a post:
 
 ### Add a page
 
-Create `cookbooks/<cookbook>/<folders...>/<page>.md`, or `cookbooks/<cookbook>/<page>.md` for a root page. For a custom title, order, description, authors or date, add `<page>.yaml` beside it.
+Create `cookbooks/<cookbook>/<folders...>/<page>.md`, or `cookbooks/<cookbook>/<page>.md` for a root page. For a custom title, order, description, authors or date, add frontmatter at the top of the page.
 
 ### Add a folder
 
@@ -146,4 +155,4 @@ Create the directory `cookbooks/<cookbook>/<folder>/` (nest further as needed) w
 
 ### Rename a slug
 
-Run `git mv` on the folder or the `.md` and its `.yaml`, update `cookbook.yaml` if a listed root item was renamed, and add `{ from, to }` to `redirects.yaml` so old links keep working.
+Run `git mv` on the folder (and its `.yaml`) or the `.md`, update `cookbook.yaml` if a listed root item was renamed, and add `{ from, to }` to `redirects.yaml` so old links keep working.

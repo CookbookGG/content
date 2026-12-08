@@ -1,3 +1,6 @@
+---
+order: 18
+---
 | Percent  | Option   | DI |
 | :--- | :--- | :--- |
 | `40%` |  regrab | _none_ |

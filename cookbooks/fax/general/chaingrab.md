@@ -1,3 +1,6 @@
+---
+order: 2
+---
 ## Final Destination Chaingrab
 
 Chaingrab ends at 73% (Fox can jump out with DI away). 

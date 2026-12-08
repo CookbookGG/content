@@ -1,3 +1,6 @@
+---
+order: 3
+---
 If you have an opponent on a plat, often this is an advantageous situation for you  (depends on stage, plat, and character as always) and it's nice to have different methods of turning it into a hit or grab. One such method for an opponent that's at the edge of a plat is wavelanding on and pushing them off. Doc has a great waveland and can reach low side plats easily. Here are a few examples:
 
 https://i.imgur.com/HLU4Frc.mp4

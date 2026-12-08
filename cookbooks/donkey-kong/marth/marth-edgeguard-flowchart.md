@@ -1,3 +1,6 @@
+---
+order: 3
+---
 ## Intro
 
 No one knows how to properly edgeguard this character. 

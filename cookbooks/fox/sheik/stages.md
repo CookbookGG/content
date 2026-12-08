@@ -1,3 +1,6 @@
+---
+order: 4
+---
 ## `Fiction` Stages
 
 Battlefield is Sheik’s best stage, she will always take Fox to Battlefield. Avoid it if you can.

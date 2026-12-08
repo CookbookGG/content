@@ -1,3 +1,6 @@
+---
+order: 14
+---
 ## **BEGINNER**
 
 Here's an example of a corner escape mix up (without platforms). This isn't gospel! Just an example of a few ways something like this could play out

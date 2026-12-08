@@ -1,3 +1,6 @@
+---
+order: 5
+---
 ## Resources
 
 * [tech chasing](http://portraitinsmash.blogspot.com/2015/09/tech-chasing.html?m=1)

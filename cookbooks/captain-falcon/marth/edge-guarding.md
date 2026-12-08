@@ -1,3 +1,6 @@
+---
+order: 6
+---
 So you decided to stomp? This is an example of coverage vs wall jump tech bair, starts to kill around this % roughly (ie very early). If you're late or otherwise feel you can't land the uair, you can go for drop zone knee like this or try and bair them (or set something else up). I just say uair though since the other stuff isn’t guaranteed but some people are stubborn 
 
 https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c01ed076487479d1a9bb1b.mp4

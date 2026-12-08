@@ -1,3 +1,6 @@
+---
+order: 6
+---
 The OG Samus guide for new players - [Aftermath's Guide to Samus](https://smashboards.com/threads/aftermaths-guide-to-samus.38411/)
 
 Basic guide to comboing by Braveheart:

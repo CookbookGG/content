@@ -1,3 +1,6 @@
+---
+order: 1
+---
 
 Despite the highlights of landing Peach's airborne combos, or the satisfaction of landing a big punish through a chaingrab, a large area of Peach's punish game on Fox comes from tech chasing. It is something that requires practice, a feel for the length of Fox's tech roll, and a plan. To start, we'll emphasize the win conditions of a tech chase. They are not mutually exclusive, but the more you get, the better. 
 

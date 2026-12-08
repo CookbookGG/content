@@ -1,3 +1,6 @@
+---
+order: 7
+---
 Though it can often be beneficial to take a more defensive choice with Peach, sometimes being too defensive will allow your opponent to bulldoze over you and any space you're trying to protect. In that situation, it may be better to fight fire with fire.
 
 One way to do this is to make a read when a Sheik will barely whiff their aerial if you don't move forward, and dtilt it, like so:

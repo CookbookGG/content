@@ -1,3 +1,6 @@
+---
+order: 7
+---
 
 
 ## **Shadow Ball Charge Mechanics**

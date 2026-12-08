@@ -1,3 +1,6 @@
+---
+order: 3
+---
 ## **Important ASDI down %s**
  when Falcon's moves send Peach into tumble/knock Peach down
 

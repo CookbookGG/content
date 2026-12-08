@@ -1,3 +1,6 @@
+---
+order: 8
+---
 **The Standard Flowchart**
 
 The end lag of Sheik's Up B, Vanish, is (thankfully) quite long. Long enough that Peach can do regular get up from ledge and hit Sheik before she is actionable most of the time. 

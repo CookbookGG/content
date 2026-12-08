@@ -1,3 +1,6 @@
+---
+order: 6
+---
 If the tech chase flowchart that we have discussed in these past few posts left no room for ambiguity from Fox, Peach players would take every tech chase to its true end point. Unfortunately, this is not the case. Many times tech chases can start in hectic situations, or start unexpectedly, catching a Peach off guard. This may lead to the Peach player taking a gamble that they don't have to, such as reading a missed tech and dash attacking. 
 
 https://i.imgur.com/CVsXgrI.mp4

@@ -1,3 +1,6 @@
+---
+order: 2
+---
 Marth vs Ganon is a battle of the zoning characters. Ganon of course has huuuuge reach with his beefy limbs and hits like an 18 wheeler. Marth, on the other hand, doesn’t hit all that hard (most of the time) but his combos and punishes on Ganon are very good, despite what people think. Also Marth has big sword. Kek.
 
 Marth’s main goal in this MU (like in many others) is to land a grab. Be it raw grab in neutral, DD grab an aerial, aerial into grab, etc.

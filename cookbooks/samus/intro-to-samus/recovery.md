@@ -1,3 +1,6 @@
+---
+order: 3
+---
 Samus has arguably the best recovery in the game. Not only is she super heavy as well as super floaty, she has bombs. You can drop two bombs and bounce off the first one while offstage to gain some height and work your way back towards the stage slowly. As long as you aren't killed off the blast zone, Samus can almost always recover from anywhere on any stage. 
 
 And it serves the dual purpose of occasionally getting an impatient player to do something stupid while you methodically work your way back. 

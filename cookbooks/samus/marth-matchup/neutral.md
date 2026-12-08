@@ -1,3 +1,6 @@
+---
+order: 1
+---
 ## Marth jabs missile
 
 In years past, Marth being able to jab through our missiles was thought to be a death knell for Samus in the matchup. HOWEVER, creates 14 frames of inactionable lag for Marth. Use it to your advantage. 

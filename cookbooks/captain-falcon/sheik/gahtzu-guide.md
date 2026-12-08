@@ -1,3 +1,6 @@
+---
+order: 1
+---
 > f**k sheik, in tournament where you only have 2-3 games to adapt it's really important you know what scenarios to watch for and general common sheik habits
 
 ## **Neutral**

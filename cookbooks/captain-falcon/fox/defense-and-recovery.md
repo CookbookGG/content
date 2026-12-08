@@ -1,3 +1,6 @@
+---
+order: 3
+---
 # **Uthrow -> Double Usmash**. 
 
 If you DI like this you won't have to tech but don't stay close enough to get comboed. If they nair you can grab them

@@ -1,3 +1,6 @@
+---
+order: 25
+---
 A rite of passage for playing Samus. 
 
 That said, it's pretty much not used in a competitive sense. It adds very little to your game (maybe a really hard read or something), at the expense of having to press extra inputs - both in the setup as well as actually landing a grab. Plus when you have it activated, you're more likely to be thinking about using it than playing normally, and will likely get yourself into trouble.

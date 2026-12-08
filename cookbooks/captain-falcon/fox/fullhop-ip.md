@@ -1,3 +1,6 @@
+---
+order: 4
+---
 # **Nair**
 
 Generally Fox uses his fullhop nair timed to go "over" your short hop fast fall aerials, especially nair. If you simply do not fast fall you can pretty easily outrange the bottom of his nair hitbox with the top of your nair hitbox. If they dair instead it just doesn't do anything as shown in the last gfy

@@ -1,3 +1,6 @@
+---
+order: 2
+---
 # Throw Punishes
 
 ## cuthrow

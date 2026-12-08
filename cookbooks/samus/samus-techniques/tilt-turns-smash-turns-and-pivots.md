@@ -1,3 +1,6 @@
+---
+order: 2
+---
 https://youtu.be/DaCIpCkF-6A
 
 It is important to be able to turn around while wavedashing away from someone, as it lets you face them an be able to punish undershot aerials with downsmash or down tilt. You can buffer holding to the left while wavedashing to the right, and then slam the stick back to the right while in the turning animation to set up a 2nd consecutive wavedash, all without worrying about getting a dash input.

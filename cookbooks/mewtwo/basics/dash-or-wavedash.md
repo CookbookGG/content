@@ -1,3 +1,6 @@
+---
+order: 3
+---
 Players that are newer to mewtwo typically treat him like a worse version of luigi when it comes to utilizing dashes and wavedashes in neutral, and it's pretty easy to see why. Based purely on speed and distance, wavedashes are the clear winner.
 
 **First 20 frames of a perfectly angled WD back compared to first 20 frames of dashback**

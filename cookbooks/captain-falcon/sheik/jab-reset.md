@@ -1,3 +1,6 @@
+---
+order: 9
+---
 ## **Setchi Sheik jab reset counterplay flowchart (pre unstaled jab %s)**
 
 | Percent | Option   |

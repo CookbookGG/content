@@ -1,3 +1,6 @@
+---
+order: 3
+---
 https://media.cookbook.gg/61d4b13e10b4761b0691505d/64c01d5976487479d1a9ba76.mp4
 
 By combining vudu dashes and normal 0 degrees, mewtwo can be nearly as slippery as luigi in neutral while these techniques still improve our punish game and edgeguard game. The rest of this segment will just showcase different examples of utilizing these techniques effectively to hopefully get the ball rolling and give some decent demonstrations.

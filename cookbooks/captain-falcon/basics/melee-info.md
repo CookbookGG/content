@@ -1,3 +1,6 @@
+---
+order: 3
+---
 https://smashboards.com/threads/detailed-throws-techs-and-getups-frame-data.206469/
 
 

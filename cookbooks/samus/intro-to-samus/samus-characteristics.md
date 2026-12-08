@@ -1,3 +1,6 @@
+---
+order: 1
+---
 ## Overview
 
 Samus is a unique character who fits into a weird slot in the SSBM meta. She's a character that has always operated on the fringes of being in the top group of fighters, but has to deal with some key limitations that the top tiers do not. 

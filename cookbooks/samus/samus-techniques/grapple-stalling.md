@@ -1,3 +1,6 @@
+---
+order: 19
+---
 https://youtu.be/ztP-ZZ2C1LQ
 
 This is faster than Hax dashing, and I believe is the fastest ledge refresh in the game. Unfortunately, you only get one shot at it. Still, this is a gamechanger in many matchups, such as when edgeguarding a low Marth.

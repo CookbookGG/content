@@ -1,3 +1,6 @@
+---
+order: 2
+---
 
 In order to avoid dash attacking a Sheik's shield, Peach needs to get up close and personal in Sheik's space.  Unfortunately, this can often lead to this situation:
 

@@ -1,3 +1,6 @@
+---
+order: 1
+---
 ## Needles
 
 Sheik's needles are the main reason why so many Samus players have fallen to this matchup over the years. When you're bomb jumping your way closer to stage and get ready to tether, Sheiks like to hit you with needles to interrupt the zair. 

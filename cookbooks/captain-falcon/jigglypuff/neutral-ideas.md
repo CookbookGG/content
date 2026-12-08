@@ -1,3 +1,6 @@
+---
+order: 8
+---
 ## **Fsmash lean** 
 
 Due to the lean back -> lean in nature of falcon fsmash it'll nearly always dodge -> punish or trade with a puff bair. Note that you need to read the bair happening but it's a gigantic punish if you do get it!

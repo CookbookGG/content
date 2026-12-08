@@ -1,3 +1,6 @@
+---
+order: 1
+---
 Dash-wavedash is Samus's fastest way to get across a stage. Here is some information on doing it:
 
 https://www.youtube.com/watch?v=1BkJwnZKZUA&list=PLaD5cxNYm3ByKcabh8YjMjSafSt4J-Yd6&index=151

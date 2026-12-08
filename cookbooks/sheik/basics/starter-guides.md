@@ -1,3 +1,6 @@
+---
+order: 2
+---
 ## Smash Boards /  Resources
 
 * [foxtrot vs wavedash](https://smashboards.com/threads/sheiks-dashdance-foxtrot-vs-wavedash-a-mini-guide.211205/#post-6131998 )

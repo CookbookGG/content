@@ -1,3 +1,6 @@
+---
+order: 1
+---
 Mr. Game & Watch is the infamous melee Low Tier widely recognized in the general and competitive player base as "the only character that cannot L-cancel all of his aerials." Beside that, his competitive history and character capacity is not really talked about most of the time. This cookbook is made in the hopes of changing that, and why not improve on what info goes under the radar. 
 
 # `Overwiew`

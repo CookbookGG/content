@@ -1,3 +1,6 @@
+---
+order: 9
+---
 We've discussed the ideal case scenario of landing +4 FC aerials on shield, and the possibility of landing less positive hits on shield as well. A new variable to consider is what if your opponent is not shielding?
 
 Some of the optimizations to make an FC aerial as positive as possible on shield include:

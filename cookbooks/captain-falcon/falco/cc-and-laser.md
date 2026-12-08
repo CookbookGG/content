@@ -1,3 +1,6 @@
+---
+order: 11
+---
 CC'ing laser reduces the hit stun from 12 to 7 frames which allows you to act out faster. This example shows how using cc can beat dd lasers in the corner.
 
 https://media.cookbook.gg/60ae98dd749bb3001580a0b6/64c024f476487479d1a9bd2e.mp4

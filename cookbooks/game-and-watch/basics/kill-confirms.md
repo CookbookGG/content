@@ -1,3 +1,6 @@
+---
+order: 3
+---
 There's multiple kill confirms game and watch can effectuate with enough practice depending on the character, percentage, DIs, and staling. Those factors are all important, but the most important ones to keep in mind are percents and DIs because they constantly change in the pacing of a match.
 
 # Throw Kill confirms

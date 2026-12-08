@@ -1,3 +1,6 @@
+---
+order: 4
+---
 The CPU0 Ledge-Grab is a technique in which the puff will run off and immediately either fast fall and then sing or just sing to grab ledge. Invented by CPU0 (<https://x.com/CFCPU0>)
 
 

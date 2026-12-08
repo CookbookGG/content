@@ -1,3 +1,6 @@
+---
+order: 4
+---
 https://www.youtube.com/watch?v=_ctpRdcmDhY
 
 Drill reset works on missed techs. Most people will roll in after due to survival DIing from habit. Keep in mind it’s not unbeatable so don’t rely on it too much

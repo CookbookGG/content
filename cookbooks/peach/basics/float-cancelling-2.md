@@ -1,3 +1,6 @@
+---
+order: 7
+---
 In our first post discussing float cancelling, we mentioned the lack of end lag after her aerials allows Peach to get some very positive (and dangerous!) hits on shield. To further elaborate, we'll explain the concept of shield positivity, also known as frame advantage. 
 
 Most attacks in melee are often quite punishable if you block them. These moves have negative frame advantage. That is to say that the person blocking is able to act after the shieldstun from the hit BEFORE the attacker has finished the lag of their move. L cancelling allows for aerials to have less end lag than normal, making them safer on block. 

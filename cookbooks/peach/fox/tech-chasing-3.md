@@ -1,3 +1,6 @@
+---
+order: 3
+---
 In the first tech chasing post, we discussed how the end of the stage or a platform can prevent Fox from getting the full value of his tech roll. 
 
 https://i.imgur.com/PjbNoec.mp4

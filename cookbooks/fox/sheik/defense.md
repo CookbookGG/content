@@ -1,3 +1,6 @@
+---
+order: 2
+---
 ## `Fiction` Fox Defense
 
 Fiction notes that if Sheik is spacing around Fox’s wake up shine and grabbing to punish the whiffed shine, it means they’re grabbing Fox late and giving him actionable frames. Wake up shine is an execution test, not a decisionmaking test. If they’re waiting for wake up shine, they’re not actually comboing you, they’re winning neutral on wake up. Fox can start doing mixups - you can spot dodge, roll, waveshine, drill, dash - you’re effectively playing neutral. You shouldn’t view grabbing the wakeup shine as the Sheik covering something, you should view it as a hole in their punish.

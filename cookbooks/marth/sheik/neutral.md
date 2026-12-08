@@ -1,3 +1,6 @@
+---
+order: 2
+---
 This MU is a battle of the grappler characters. Both of these characters get very large rewards off of landing a grab on each other, and they’re both relatively weak to CC, so grab is the logical decision for both of them.
 
 

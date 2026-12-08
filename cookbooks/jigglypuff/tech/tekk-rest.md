@@ -1,3 +1,6 @@
+---
+order: 5
+---
 The Tekk rest is a technique in which the puff will SDI in and tech --> double jump inwards on a move and rest the opponent while still in lag/static position from their move. Invented by the titular Tekk (<https://x.com/TheFrenchToast>), a french puff player and friend of mine. First seen in this clip on spanish sheik player OverTriforce.
 
 https://youtu.be/iEcz9oKhj6M

@@ -1,3 +1,6 @@
+---
+order: 9
+---
 Powershielding is a technique where shield is pressed just before an attack hits the player's character. If a physical attack is powershielded, no shield damage is dealt and the player can preform some moves out of shield.  If a projectile is powershielded, the projectile will be reflected, deal half the damage, and the player can act immediately with an out-of-shield option.
 
 ## MECHANICS

@@ -1,3 +1,6 @@
+---
+order: 5
+---
 
 ## Basic Warm-up (10 mins)
 | Set | Mins | 
