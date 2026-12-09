@@ -102,6 +102,7 @@ Frontmatter (unknown fields are errors):
 - `tags`: up to 12 unique tags, default none.
 - `draft` (boolean): `true` hides the post from the built site.
 - `glossaryLinks` (boolean): `false` stops glossary terms from being linked in this post.
+- `source` (optional, 1 to 120 characters, plain text): credit for the clip, shown small and muted under the post.
 
 ```md
 ---
