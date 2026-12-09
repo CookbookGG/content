@@ -1,7 +1,7 @@
 ---
 date: 2026-12-09T14:00:00Z
 author: cookbook-gg
-tags: [recovery, marth]
+tags: [defense, marth]
 source: Cody Schwab vs Zain, Supernova 2026
 ---
 you can air dodge to plats to avoid getting hit by marth's sword
