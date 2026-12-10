@@ -56,6 +56,91 @@ aerial on platform -> immediate shield drop bair is really useful. also, if they
 
 https://media.cookbook.gg/60f48566a9fa0602242693f5/64c0006376487479d1a9b570.mp4
 
+## Quick reference
+
+Based on Cody Schwab's Fox.
+
+| What Falco does | What to do |
+|---|---|
+| Misses an aerial, grab or tilt | Stay just outside it, then run in and up smash |
+| Rolls | Follow the roll and up smash where it ends |
+| Jumps in front of you | Dash dance, then up air him |
+| Holds shield | Shine it, stay on him and cover his jump |
+| Has you in the corner | Jump out over him or get to a platform |
+| Lasers | See [lasers](/fox/falco/lasers) |
+
+## Whiff punishing
+
+Hang just outside his range and keep your feet moving. He has lag after the miss, so you can wait to see it before you go.
+
+### Bair landing
+
+Dash back from the bair, then up smash his landing.
+
+https://media.cookbook.gg/fox/falco/guide/neutral/usmash-his-bair-landing.mp4
+
+### Missed grab
+
+Run away, turn around and up smash while he's still stuck in the grab.
+
+https://media.cookbook.gg/fox/falco/guide/neutral/usmash-his-missed-grab.mp4
+
+### Missed up tilt
+
+Dash dance around it and up smash as soon as you see it miss.
+
+https://media.cookbook.gg/fox/falco/guide/neutral/usmash-his-missed-utilt.mp4
+
+### Roll
+
+Watch where the roll goes and meet him there with up smash.
+
+https://media.cookbook.gg/fox/falco/guide/neutral/usmash-his-roll.mp4
+
+## Catching his jump
+
+If he likes to jump in place at mid range, dash dance until he leaves the ground and then up air him.
+
+https://media.cookbook.gg/fox/falco/guide/neutral/uair-his-jump.mp4
+
+## Shield pressure
+
+Falco usually wants to jump, spot dodge, grab or drop through a platform out of shield. Don't autopilot after the first hit: shine, then watch which one he picks.
+
+### Shine, jump, bair
+
+Jump cancel the shine and bair while he's still in shield.
+
+https://media.cookbook.gg/fox/falco/guide/neutral/shine-his-shield-jump-bair.mp4
+
+### Shine, wavedash, shine
+
+Shine his shield, stay on top of him and shine again as he tries to jump.
+
+https://media.cookbook.gg/fox/falco/guide/neutral/shine-his-shield-twice.mp4
+
+## Cornered
+
+Don't sit in shield at the ledge. Leave over him or go up.
+
+### Jump out and bair
+
+Jump out of shield, stall with a shine in the air, then double jump past him with bair.
+
+https://media.cookbook.gg/fox/falco/guide/neutral/corner-jump-out-bair.mp4
+
+### Platform, then drill
+
+Get on the side platform, shield, and drop through with drill as he comes up after you.
+
+https://media.cookbook.gg/fox/falco/guide/neutral/corner-platform-drop-drill.mp4
+
+## More from the cookbook
+
+- [Falco clips](/fox/clips/tag/falco), including full hop nair over his short hop dair, power shield up tilt and cornering Falco with bair and full hop
+- [Platforms](/fox/falco/platforms)
+- [Defense](/fox/falco/defense) for getting out of his pressure
+
 ## See also
 
 - [Chaingrab](/fox/misc/chaingrab)
