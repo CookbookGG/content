@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, falco]
+tags: [edge-guard, falco, up-b]
 source: Cody Schwab vs Chickenmayne400
 ---
-if he is under you, drop off and up b so your flames catch him
+edge guarding falco up b: if he is under you, drop off and up b so your flames catch him
 
 https://media.cookbook.gg/fox/falco/edgeguard/side-up-b/upb-fire-hits-him.mp4
 

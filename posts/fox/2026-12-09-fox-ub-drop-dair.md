@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, fox]
+tags: [edge-guard, fox, up-b]
 source: Cody Schwab vs LoveStar
 ---
-drop and double jump dair a low up b to knock them back down
+edge guarding fox up b: drop and double jump dair a low up b to knock them back down
 
 https://media.cookbook.gg/fox/fox/edgeguard/side-up-b/ub-drop-dair.mp4
 

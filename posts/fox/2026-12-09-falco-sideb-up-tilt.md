@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, falco]
+tags: [edge-guard, falco, side-b]
 source: Cody Schwab vs boo
 ---
-stand where side b ends and up tilt him
+edge guarding falco side b: stand where side b ends and up tilt him
 
 https://media.cookbook.gg/fox/falco/edgeguard/side-up-b/sideb-up-tilt.mp4
 

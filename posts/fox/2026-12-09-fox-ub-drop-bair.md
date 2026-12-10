@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, fox]
+tags: [edge-guard, fox, up-b]
 source: Cody Schwab vs demon time
 ---
-take the ledge, drop late in the charge and double jump bair them
+edge guarding fox up b: take the ledge, drop late in the charge and double jump bair them
 
 https://media.cookbook.gg/fox/fox/edgeguard/side-up-b/ub-drop-bair.mp4
 

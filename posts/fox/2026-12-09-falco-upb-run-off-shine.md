@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, falco]
+tags: [edge-guard, falco, up-b]
 source: Cody Schwab vs Allan
 ---
-run off and shine him while he charges, then jump out of it
+edge guarding falco up b: run off and shine him while he charges, then jump out of it
 
 https://media.cookbook.gg/fox/falco/edgeguard/side-up-b/upb-run-off-shine.mp4
 

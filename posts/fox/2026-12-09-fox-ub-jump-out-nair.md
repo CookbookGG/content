@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, fox]
+tags: [edge-guard, fox, up-b]
 source: Cody Schwab vs xx02
 ---
-jump out and nair the charge when they start it high
+edge guarding fox up b: jump out and nair the charge when they start it high
 
 https://media.cookbook.gg/fox/fox/edgeguard/side-up-b/ub-jump-out-nair.mp4
 

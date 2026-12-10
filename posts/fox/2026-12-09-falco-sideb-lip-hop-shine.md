@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, falco]
+tags: [edge-guard, falco, side-b]
 source: Cody Schwab vs Allan
 ---
-wait at the edge and hop into shine when he side bs at the lip
+edge guarding falco side b: wait at the edge and hop into shine when he side bs at the lip
 
 https://media.cookbook.gg/fox/falco/edgeguard/side-up-b/sideb-lip-hop-shine.mp4
 

@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, falco]
+tags: [edge-guard, falco, side-b]
 source: Cody Schwab vs Nurok
 ---
-ledge dash on as he side bs and up tilt where he ends up
+edge guarding falco side b: ledge dash on as he side bs and up tilt where he ends up
 
 https://media.cookbook.gg/fox/falco/edgeguard/side-up-b/sideb-ledgedash-utilt.mp4
 

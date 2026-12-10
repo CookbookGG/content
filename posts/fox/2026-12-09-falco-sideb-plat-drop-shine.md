@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, falco]
+tags: [edge-guard, falco, side-b]
 source: Cody Schwab vs DaShizWiz
 ---
-on the side plat, drop through at the edge and shine his side b
+edge guarding falco side b: on the side plat, drop through at the edge and shine his side b
 
 https://media.cookbook.gg/fox/falco/edgeguard/side-up-b/sideb-plat-drop-shine.mp4
 

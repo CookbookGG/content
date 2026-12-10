@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, fox]
+tags: [edge-guard, fox, up-b]
 source: Cody Schwab vs xx02
 ---
-run off, shine to stall, then double jump bair the charge
+edge guarding fox up b: run off, shine to stall, then double jump bair the charge
 
 https://media.cookbook.gg/fox/fox/edgeguard/side-up-b/ub-run-off-bair.mp4
 

@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, falco]
+tags: [edge-guard, falco, side-b]
 source: Cody Schwab vs evil joe
 ---
-if he goes high with side b, ledge dash on and up smash his landing
+edge guarding falco side b: if he goes high with side b, ledge dash on and up smash his landing
 
 https://media.cookbook.gg/fox/falco/edgeguard/side-up-b/sideb-ledgedash-usmash.mp4
 

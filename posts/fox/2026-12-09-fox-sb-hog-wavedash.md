@@ -1,10 +1,10 @@
 ---
-date: 2026-12-09T12:00:00Z
+date: 2026-12-09T20:00:00Z
 author: cookbook-gg
-tags: [edge-guard, fox]
+tags: [edge-guard, fox, side-b]
 source: Cody Schwab vs Ambrose Lu Ten
 ---
-wavedash back to ledge as they side b
+edge guarding fox side b: wavedash back to ledge as they side b
 
 https://media.cookbook.gg/fox/fox/edgeguard/side-up-b/sb-hog-wavedash.mp4
 
