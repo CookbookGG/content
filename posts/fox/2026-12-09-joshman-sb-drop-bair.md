@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, fox, side-b]
 source: Cody Schwab vs Joshman
 ---
-edge guarding fox side b: grab ledge and drop into a bair before he goes
+shield pivot ledge grab example against fox side b
 
 https://media.cookbook.gg/fox/fox/edgeguard/joshman/sb-drop-bair.mp4
 

@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, falco, side-b]
 source: Cody Schwab vs Allan
 ---
-edge guarding falco side b: wait at the edge and hop into shine when he side bs at the lip
+you can double shine to catch fox / falco side b shorten
 
 https://media.cookbook.gg/fox/falco/edgeguard/side-up-b/sideb-lip-hop-shine.mp4
 

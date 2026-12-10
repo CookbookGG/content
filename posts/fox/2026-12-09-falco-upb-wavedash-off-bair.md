@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, falco, up-b]
 source: Cody Schwab vs Nurok
 ---
-edge guarding falco up b: wavedash off the stage, double jump and bair his up b
+shine turn around fast fall to set up for back air
 
 https://media.cookbook.gg/fox/falco/edgeguard/side-up-b/upb-wavedash-off-bair.mp4
 

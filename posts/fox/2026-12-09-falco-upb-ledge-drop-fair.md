@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, falco, up-b]
 source: Cody Schwab vs Anvil
 ---
-edge guarding falco up b: if he up bs over the ledge, drop, double jump and fair him onto stage
+you can fair from ledge to hit fox / falco going to side plat
 
 https://media.cookbook.gg/fox/falco/edgeguard/side-up-b/upb-ledge-drop-fair.mp4
 

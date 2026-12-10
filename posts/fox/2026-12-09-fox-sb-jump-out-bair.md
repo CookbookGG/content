@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, fox, side-b]
 source: Cody Schwab vs Crumbling
 ---
-edge guarding fox side b: jump out and bair them while the side b is starting up
+laser turn around to setup for backflip bair
 
 https://media.cookbook.gg/fox/fox/edgeguard/side-up-b/sb-jump-out-bair.mp4
 

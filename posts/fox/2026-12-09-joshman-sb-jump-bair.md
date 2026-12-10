@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, fox, side-b]
 source: Cody Schwab vs Joshman
 ---
-edge guarding fox side b: drop down, shine stall, then double jump bair through him
+shine stall example to beat fox side b
 
 https://media.cookbook.gg/fox/fox/edgeguard/joshman/sb-jump-bair.mp4
 

@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, fox, up-b]
 source: Cody Schwab vs Joshman
 ---
-edge guarding fox up b: ledgedash, grab his landing, then up smash him on the platform
+you can ledge dash to punish fox / falco up b to stage
 
 https://media.cookbook.gg/fox/fox/edgeguard/joshman/ub-ld-grab.mp4
 

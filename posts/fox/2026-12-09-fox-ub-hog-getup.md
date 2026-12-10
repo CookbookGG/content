@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, fox, up-b]
 source: Cody Schwab vs demon time
 ---
-edge guarding fox up b: grab the ledge as they launch and just get up
+ledge grab from plat example
 
 https://media.cookbook.gg/fox/fox/edgeguard/side-up-b/ub-hog-getup.mp4
 
