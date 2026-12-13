@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs Zain
 ---
-marth ledge drop fair: upsmash early and catch him coming in
+punish example vs late fair from ledge
 
 https://media.cookbook.gg/fox/marth/ledge/drop-fair-usmash.mp4
 

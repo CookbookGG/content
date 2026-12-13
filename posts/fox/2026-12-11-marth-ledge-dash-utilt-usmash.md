@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs zain
 ---
-marth ledgedash up tilt: let it whiff, then upsmash
+marth ledge dash up tilt has a lot of end lag
 
 https://media.cookbook.gg/fox/marth/ledge/dash-utilt-usmash.mp4
 

@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs zain
 ---
-jump over marth's getup attack and come down with bair
+another example vs marth getup attack from ledge
 
 https://media.cookbook.gg/fox/marth/ledge/getup-atk-bair.mp4
 

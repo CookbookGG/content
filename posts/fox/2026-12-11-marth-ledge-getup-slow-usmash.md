@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs Zain
 ---
-marth slow getup is so free, run up and upsmash
+you have a lot of time to punish marth's neutral getup from ledge
 
 https://media.cookbook.gg/fox/marth/ledge/getup-slow-usmash.mp4
 

@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs Zain
 ---
-marth ledge drop up b: down tilt him as he comes up to the lip
+cc downtilt sequence vs marth up b
 
 https://media.cookbook.gg/fox/marth/ledge/drop-upb-dtilt.mp4
 

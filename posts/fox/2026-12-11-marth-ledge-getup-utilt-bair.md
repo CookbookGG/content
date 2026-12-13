@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs tap in
 ---
-marth likes to swing after getup, double jump back at the ledge with a bair
+at kill percent ledge dash up smash to punish marth landing on stage
 
 https://media.cookbook.gg/fox/marth/ledge/getup-utilt-bair.mp4
 

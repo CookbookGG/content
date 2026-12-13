@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs Zain
 ---
-marth ledgedash up tilt: be in the air already and bair him as it starts
+don't let marth ledge dash for free
 
 https://media.cookbook.gg/fox/marth/ledge/dash-utilt-bair.mp4
 

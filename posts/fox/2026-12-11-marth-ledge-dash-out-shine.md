@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs Zain
 ---
-shine marth as he tries to dash out of his ledgedash
+example marth ledge dash punish
 
 https://media.cookbook.gg/fox/marth/ledge/dash-out-shine.mp4
 

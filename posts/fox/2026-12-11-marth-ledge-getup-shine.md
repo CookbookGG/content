@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs Zain
 ---
-marth normal getup: shine him right as he finishes standing up
+marth neutral getup sequence
 
 https://media.cookbook.gg/fox/marth/ledge/getup-shine.mp4
 

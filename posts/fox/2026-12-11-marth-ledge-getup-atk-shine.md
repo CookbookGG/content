@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs DontTestMe
 ---
-marth getup attack: wait it out and shine the end of it
+you can full hop over marth getup attack from ledge
 
 https://media.cookbook.gg/fox/marth/ledge/getup-atk-shine.mp4
 

@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs Zain
 ---
-marth ledge drop up b: drop off and shine him
+getting clipped by marth up b at low percent is scarier for marth than it is for you
 
 https://media.cookbook.gg/fox/marth/ledge/drop-upb-shine.mp4
 

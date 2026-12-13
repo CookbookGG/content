@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs Zain
 ---
-marth neutral air from ledge: stay out of range and grab the landing
+whiff punish practice vs marth neutral air from ledge
 
 https://media.cookbook.gg/fox/marth/ledge/nair-grab.mp4
 

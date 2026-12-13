@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs Zain
 ---
-marth neutral air from ledge: shield it, wavedash back and up tilt his grab try
+punishing marth neutral air from ledge
 
 https://media.cookbook.gg/fox/marth/ledge/nair-utilt.mp4
 

@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs zain
 ---
-upsmash right where marth's ledgedash lands
+upsmash vs marth ledge dash is really good
 
 https://media.cookbook.gg/fox/marth/ledge/dash-land-usmash.mp4
 

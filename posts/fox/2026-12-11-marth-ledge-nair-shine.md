@@ -4,7 +4,7 @@ author: cookbook-gg
 tags: [edge-guard, marth, ledge]
 source: Cody Schwab vs zain
 ---
-marth neutral air from ledge: shield it, wavedash and shine him as he dashes past
+wave shine punish vs marth neutral air from ledge
 
 https://media.cookbook.gg/fox/marth/ledge/nair-shine.mp4
 
