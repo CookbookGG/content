@@ -7,6 +7,7 @@ Markdown and YAML for the cookbook site. Every push to `main` triggers a fresh s
 ```
 cookbooks/<cookbook>/cookbook.yaml
 cookbooks/<cookbook>/glossary.yaml                      (optional glossary, see Glossary)
+cookbooks/<cookbook>/resources.yaml                     (optional resources, see Resources)
 cookbooks/<cookbook>/<page>.md                          (page at the cookbook root, optional frontmatter)
 cookbooks/<cookbook>/<folder>/                          (any directory is a folder)
 cookbooks/<cookbook>/<folder>.yaml                      (optional, next to the folder directory)
@@ -22,7 +23,7 @@ Nesting rules:
 - Pages may sit directly at the cookbook root, mixed with folders.
 - A page's URL is its path without `.md`: `cookbooks/fox/basics/shine/intro.md` is `/fox/basics/shine/intro`. A folder's URL, for example `/fox/basics/shine`, shows an overview of its contents.
 - Nesting is limited to 6 levels below the cookbook (folders plus the page file).
-- A folder and a page cannot share a name in the same directory (`shine/` and `shine.md` conflict). The root page names `cookbook` and `glossary` are reserved.
+- A folder and a page cannot share a name in the same directory (`shine/` and `shine.md` conflict). The root page names `cookbook`, `glossary` and `resources` are reserved.
 
 Slugs (every folder and file name) are lowercase letters and digits separated by single hyphens: `^[a-z0-9]+(-[a-z0-9]+)*$`.
 
@@ -176,6 +177,24 @@ Matching rules:
 Opt-outs: `glossaryLinks: false` in the frontmatter of a page or post, and `link: false` on a term.
 
 Guidelines: add cookbook jargon only (abbreviations and techniques), because every mention is linked. Keep definitions short, put the long explanation in `body`, and use `link: false` for common words that still deserve an entry. Terms that only make sense inside one page belong on that page, not in the glossary.
+
+## Resources
+
+A cookbook can list curated external links in `cookbooks/<cookbook>/resources.yaml`, next to `cookbook.yaml`. It becomes the page `/<cookbook>/resources` and a Resources tab in the cookbook sidebar. The root names `resources` (folder or page) are reserved. Cookbooks without a `resources.yaml` have no resources page.
+
+```yaml
+resources:
+  - title: Cody Schwab on Patreon
+    url: https://www.patreon.com/cw/CodySchwab
+    description: Optional short text.
+```
+
+- `resources` (required, 1 to 50 entries): listed in file order.
+- `title` (required, 1 to 80 characters).
+- `url` (required): must start with `https://`. Each url may appear only once per file.
+- `description` (optional, 1 to 200 characters): plain text shown under the title.
+
+Adding a resource is one new entry of two or three lines.
 
 ## Local development
 
