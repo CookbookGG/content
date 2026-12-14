@@ -129,6 +129,21 @@ Each cookbook can have one glossary, the file `cookbooks/<cookbook>/glossary.yam
 
 The full list of fields is in [REFERENCE.md](REFERENCE.md#glossary).
 
+## Edit resources
+
+Each cookbook can list external links in `cookbooks/<cookbook>/resources.yaml`. Open the file, click the pencil icon and add an entry at the end:
+
+```yaml
+  - title: Cody Schwab on Patreon
+    url: https://www.patreon.com/cw/CodySchwab
+    description: Optional short text.
+```
+
+- The `url` must start with `https://` and appear only once.
+- The `title` is at most 80 characters and the `description` at most 200.
+
+The full list of fields is in [REFERENCE.md](REFERENCE.md#resources).
+
 ## After you submit
 
 GitHub runs a check on your pull request. A green check means the files are valid. A red X means something needs fixing. Click **Details** to read the message, fix the file, and commit again.
